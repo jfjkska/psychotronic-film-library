@@ -1,9 +1,9 @@
 <div class="player" data-player="{{ include.id | escape }}">
   <div class="screen">
     <button type="button" class="player-face face" aria-label="Play {{ include.title | escape }}">
-      <img src="https://i.ytimg.com/vi/{{ include.id }}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
+      <img src="https://i.ytimg.com/vi/{{ include.id | escape }}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
       <b aria-hidden="true">▶</b>
     </button>
   </div>
-  <a class="caption" href="https://www.youtube.com/watch?v={{ include.id }}" target="_blank" rel="noopener" title="{{ include.title | escape }}" aria-label="{{ include.title | escape }} on YouTube">{{ include.caption | default: include.title | escape }}</a>
+  <a class="caption" href="https://www.youtube.com/watch?v={{ include.id | escape }}" target="_blank" rel="noopener" title="{{ include.title | escape }}" aria-label="{{ include.title | escape }} on YouTube">{{ include.caption | default: include.title | escape }}</a>
 </div>
