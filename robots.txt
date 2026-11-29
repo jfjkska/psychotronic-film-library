@@ -1,0 +1,13 @@
+---
+layout: null
+---
+# The genre and search links on review pages (/?genre=..., /?q=...) are the
+# homepage with a filter applied. There are hundreds of them, and crawling
+# them uses up visits that should go to the reviews themselves.
+User-agent: *
+Disallow: /*?genre=
+Disallow: /*?q=
+Disallow: /*&genre=
+Disallow: /*&q=
+
+Sitemap: {{ "/sitemap.xml" | absolute_url }}
