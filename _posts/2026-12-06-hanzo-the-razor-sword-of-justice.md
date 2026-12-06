@@ -13,6 +13,7 @@ runtime: "94 min"
 genres: [japanese exploitation, chanbara, period]
 rating: 3
 verdict: "Nail-hard Edo funk"
+author: Adam Maddox
 poster: /assets/img/posters/hanzo-the-razor-sword-of-justice.jpg
 watch:
   - label: "Eureka! Hanzo the Razor trilogy DVD box set, uncut (UK)"
