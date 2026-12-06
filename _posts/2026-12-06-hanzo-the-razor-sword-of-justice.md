@@ -27,6 +27,10 @@ excerpt: >-
   The hundredth film in the library, picked by co-reviewer Adam Maddox.
   Shintaro Katsu is an Edo-period lawman both corrupt and incorruptible, in a
   wild ride of torture, booby traps and nail-hard Japanese funk.
+imdb: tt0068650
+stills: [/assets/img/stills/hanzo-the-razor-sword-of-justice-1.jpg, /assets/img/stills/hanzo-the-razor-sword-of-justice-2.jpg, /assets/img/stills/hanzo-the-razor-sword-of-justice-3.jpg, /assets/img/stills/hanzo-the-razor-sword-of-justice-4.jpg]
+posters: [/assets/img/posters/hanzo-the-razor-sword-of-justice-alt-1.jpg]
+image: /assets/img/cards/hanzo-the-razor-sword-of-justice.jpg
 ---
 
 The following film marks the one hundredth entry into the Psychotronic Film Library. It has been selected by co-reviewer and good friend Adam Maddox. His collection of films fits perfectly with the raison d'être of this site.
