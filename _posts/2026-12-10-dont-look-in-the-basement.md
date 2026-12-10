@@ -26,6 +26,9 @@ excerpt: >-
   its doctor has taken an axe in the back. A tiny-budget Texas shocker, sold
   on the back of Last House on the Left, that deserves a wider audience.
 imdb: tt0069994
+stills: [/assets/img/stills/dont-look-in-the-basement-1.jpg, /assets/img/stills/dont-look-in-the-basement-2.jpg, /assets/img/stills/dont-look-in-the-basement-3.jpg, /assets/img/stills/dont-look-in-the-basement-4.jpg]
+posters: [/assets/img/posters/dont-look-in-the-basement-alt-1.jpg, /assets/img/posters/dont-look-in-the-basement-alt-2.jpg, /assets/img/posters/dont-look-in-the-basement-alt-3.jpg]
+image: /assets/img/cards/dont-look-in-the-basement.jpg
 ---
 
 There are many advantages to reviewing weird and wonderful films for the library. One of them is searching for forgotten uncut gems that have been overlooked in the annals of grindhouse history. Don't Look in the Basement aka The Forgotten (1973) is one such film. Made on a tiny budget with local actors, it is a feat of determination over competence. Directed and produced by S.F. Brownrigg, it played as a second feature when released in the cinema and freely borrowed from The Last House on the Left, with the poster declaring "To avoid fainting keep repeating, it's only a movie… only a movie… only a movie".
