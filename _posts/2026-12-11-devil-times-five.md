@@ -29,6 +29,9 @@ excerpt: >-
   chalet full of bickering adults. A nasty little killer-kids sleeper with
   no retribution in sight.
 imdb: tt0071413
+stills: [/assets/img/stills/devil-times-five-1.jpg, /assets/img/stills/devil-times-five-2.jpg, /assets/img/stills/devil-times-five-3.jpg, /assets/img/stills/devil-times-five-4.jpg]
+posters: [/assets/img/posters/devil-times-five-alt-1.jpg, /assets/img/posters/devil-times-five-alt-2.jpg, /assets/img/posters/devil-times-five-alt-3.jpg]
+image: /assets/img/cards/devil-times-five.jpg
 ---
 
 Devil Times Five aka People Toys (1974) has been described as "a seldom-seen but thoroughly satisfying horror sleeper with a sardonic sense of morality" (Cavett Binion, AllMovie). It is also known as The Horrible House on the Hill, definitely my favourite title for the film. It was directed by Sean MacGregor, with David Sheldon brought in, uncredited, to shoot extra footage. There is a credit for the executive producer, Jordan M. Wank, not a name that has aged well, then or now.
