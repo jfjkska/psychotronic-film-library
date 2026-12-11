@@ -4,7 +4,7 @@ aka: "The Forgotten / Death Ward #13"
 date: 2026-12-10 12:00:00 +0000
 year: 1973
 tmdb: 24097
-tmdb_poster: /yQy3GHaZbTlD7ETNzv2Y3zHJOc6.jpg
+tmdb_poster: /btz3Zcp8WuzM4ij9lbU0VxaWgg5.jpg
 director: "S.F. Brownrigg"
 country: USA
 starring: "Rosie Holotik, Annabelle Weenick, Bill McGhee, Gene Ross, Camilla Carr, Betty Chandler"
@@ -28,6 +28,7 @@ excerpt: >-
 imdb: tt0069994
 stills: [/assets/img/stills/dont-look-in-the-basement-1.jpg, /assets/img/stills/dont-look-in-the-basement-2.jpg, /assets/img/stills/dont-look-in-the-basement-3.jpg, /assets/img/stills/dont-look-in-the-basement-4.jpg]
 posters: [/assets/img/posters/dont-look-in-the-basement-alt-1.jpg, /assets/img/posters/dont-look-in-the-basement-alt-2.jpg, /assets/img/posters/dont-look-in-the-basement-alt-3.jpg]
+keep_alts: true
 image: /assets/img/cards/dont-look-in-the-basement.jpg
 ---
 
