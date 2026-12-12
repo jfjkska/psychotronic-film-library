@@ -30,6 +30,9 @@ excerpt: >-
   heiress he was hired to kidnap. Eye gouging, skull crushing and the first
   US X rating for violence alone.
 imdb: tt0073756
+stills: [/assets/img/stills/the-street-fighter-1.jpg, /assets/img/stills/the-street-fighter-2.jpg, /assets/img/stills/the-street-fighter-3.jpg, /assets/img/stills/the-street-fighter-4.jpg]
+posters: [/assets/img/posters/the-street-fighter-alt-1.jpg, /assets/img/posters/the-street-fighter-alt-2.jpg, /assets/img/posters/the-street-fighter-alt-3.jpg]
+image: /assets/img/cards/the-street-fighter.jpg
 ---
 
 The Street Fighter (1974) is a Japanese martial arts bloodbath directed by Shigehiro Ozawa. It stars the legendary Sonny Chiba as Takuma Tsurugi, a mercenary karate expert. He is hired to kidnap the daughter of a recently deceased oil tycoon, but reneges on the offer when he realises it is the yakuza and the Hong Kong mafia who want her. He sets out to protect the daughter, Sarai (Yutaka Nakajima). Aided by his loyal sidekick Rakuda (Goichi Yamada), he ends up facing off with the determined enemies.
