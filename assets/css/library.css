@@ -465,8 +465,9 @@ body:not(.home) .banner { max-width: min(440px, 78vw); box-shadow: 0 0 0 3px var
 body:not(.home) .marquee { margin-top: clamp(14px, 2.5vw, 24px); }
 
 /* ── Search from the navigation ──────────────────────────────────────────── */
-.nav-search { display: flex; align-items: center; gap: .4rem; margin-left: auto; }
-.marquee:has(.nav-search) { justify-content: flex-start; align-items: center; }
+.nav-search { display: flex; align-items: center; gap: .4rem; }
+/* Links and search sit together in the middle, matching the homepage's centred menu. */
+.marquee:has(.nav-search) { justify-content: center; align-items: center; }
 .nav-search input { width: 15rem; min-height: 38px; padding: .35em .7em; font: .9rem var(--type); color: var(--ink); background: var(--cream); border: 2px solid var(--black); border-radius: 2px; }
 .nav-search input::placeholder { color: rgba(18, 6, 15, .55); }
 .nav-search button { min-height: 38px; padding: 0 .8em; cursor: pointer; font: .85rem var(--poster); text-transform: uppercase; letter-spacing: .1em; color: var(--ink); background: var(--yellow); border: 2px solid var(--black); border-radius: 2px; }
