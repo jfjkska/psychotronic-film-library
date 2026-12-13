@@ -32,6 +32,7 @@ stills: [/assets/img/stills/hell-comes-to-frogtown-1.jpg, /assets/img/stills/hel
 posters: [/assets/img/posters/hell-comes-to-frogtown-alt-1.jpg, /assets/img/posters/hell-comes-to-frogtown-alt-2.jpg, /assets/img/posters/hell-comes-to-frogtown-alt-3.jpg]
 fetch_posters: false
 keep_alts: true
+image: /assets/img/cards/hell-comes-to-frogtown.jpg
 ---
 
 Hell Comes to Frogtown (1988) is unique in science fiction as the first, and maybe only, frogsploitation film. Directed by Donald G. Jackson and R.J. Kizer, it is set after a nuclear war has left most men dead or sterile, and only a few are virile enough to populate the world with "fertiles". One of those men is Sam Hell (Rowdy Roddy Piper). Yes, this is the other B-movie Piper made in 1988. Whereas John Carpenter set out to capture the B-movie aesthetic in They Live, Jackson and Kizer had no real choice. The film looks like it was made in less than a month, the time it took to choreograph the fight scene in They Live.
