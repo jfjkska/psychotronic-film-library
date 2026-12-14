@@ -33,6 +33,9 @@ excerpt: >-
   shelf: Tomas Milian as a betrayed bandit loose in a town of lynch mobs,
   golden bullets and boiling gold. Possibly the first acid western.
 imdb: tt0062082
+stills: [/assets/img/stills/django-kill-1.jpg, /assets/img/stills/django-kill-2.jpg, /assets/img/stills/django-kill-3.jpg, /assets/img/stills/django-kill-4.jpg]
+posters: [/assets/img/posters/django-kill-alt-1.jpg, /assets/img/posters/django-kill-alt-2.jpg, /assets/img/posters/django-kill-alt-3.jpg]
+image: /assets/img/cards/django-kill.jpg
 ---
 
 The following film is the choice of the second guest contributor to the Psychotronic Film Library, Mark Burnett. Mark is a huge fan of genre films, especially giallo, of which he seems to have an encyclopaedic knowledge. His choice is the first spaghetti western to find a place on the library shelf, although as it is a Spanish/Italian co-production there is a sizeable amount of paella in there too. It was certainly an interesting watch, as he describes, so without further delay, over to Mark...
