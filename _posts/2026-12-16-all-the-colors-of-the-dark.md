@@ -41,6 +41,6 @@ Edwige plays Jane, who is experiencing trauma nightmares after losing her baby i
 
 Jane inexplicably chooses to go to the Satanic occult and gets caught up in all sorts of saucy shenanigans with the high priest while the pasty-faced coven looks on in awe. As you would expect, it all goes wayward with Jane when Mary is sacrificed in a ritual. Jane is still pursued by the blue-eyed Rassimov, who may be the murderer of Jane's mother.
 
-What you get is a stylish occult giallo with Edwige acting suitably anxious and not knowing who to trust. Martino directs with the expert eye you would expect from a man who had directed two previous gialli, this being the second with Edwige Fenech. He keeps it all moving along at a pace, even though there is so much happening that you need to always keep your eye on the prize.
+What you get is a stylish occult giallo with Edwige acting suitably anxious and not knowing who to trust. Martino directs with the expert eye you would expect from a man who had directed two previous gialli, this being the second with Edwige Fenech. He keeps all moving along at a pace, even though there is so much happening, you need to always keep your eye on the prize.
 
 Bruno Nicolai provides the suspenseful soundtrack, as is his trademark in such films. There is a good reason he is asked to score these films. Special kudos to the actress, the wonderfully named Maria Cumani Quasimodo, who has the finest name for an unnamed character in a giallo film.
