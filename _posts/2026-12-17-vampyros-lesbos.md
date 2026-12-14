@@ -4,7 +4,6 @@ aka: "Vampiros Lesbos / Erbin des Dracula / Las vampiras / The Heritage of Dracu
 date: 2026-12-17 12:00:00 +0000
 year: 1971
 tmdb: 17343
-tmdb_poster: /Au1wvdfLabYQ6wOgeCgIKEsqA6Z.jpg
 director: "Jess Franco"
 country: West Germany / Spain
 starring: "Soledad Miranda, Ewa Strömberg, Dennis Price, Heidrun Kussin, Paul Müller, Jess Franco"
@@ -14,6 +13,7 @@ genres: [erotic vampire, eurosleaze]
 rating: 3
 verdict: "Sexadelic"
 poster: /assets/img/posters/vampyros-lesbos.jpg
+fetch_posters: false
 watch:
   - label: "Severin Films UK, 4K UHD + Blu-ray (UK, 2026)"
   - label: "BFI Player (UK, subscription)"
@@ -32,6 +32,9 @@ excerpt: >-
   under the spell of the vampire countess. Jess Franco's series of erotic
   vignettes, scored by the grooviest kraut lounge.
 imdb: tt0066380
+stills: [/assets/img/stills/vampyros-lesbos-1.jpg, /assets/img/stills/vampyros-lesbos-2.jpg, /assets/img/stills/vampyros-lesbos-3.jpg, /assets/img/stills/vampyros-lesbos-4.jpg]
+posters: [/assets/img/posters/vampyros-lesbos-alt-1.jpg, /assets/img/posters/vampyros-lesbos-alt-2.jpg, /assets/img/posters/vampyros-lesbos-alt-3.jpg, /assets/img/posters/vampyros-lesbos-alt-4.jpg]
+keep_alts: true
 ---
 
 Vampyros Lesbos (1971) is probably Jess Franco's most notable film. It stars Soledad Miranda as Countess Nadine Carody, Ewa Strömberg as Linda Westinghouse, Dennis Price as Dr Alwin Seward, Heidrun Kussin as Agra and Franco as the unhinged Memmet. Linda is assigned to execute an inheritance to the Countess from Count Dracula, who took her under his bat wing. Linda falls under Nadine's spell as previously had Agra, who is now in an asylum under the care of Dr Seward.
