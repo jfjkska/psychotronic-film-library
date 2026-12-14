@@ -4,7 +4,7 @@ aka: "Se sei vivo spara / Töte Django"
 date: 2026-12-14 12:00:00 +0000
 year: 1967
 tmdb: 61943
-tmdb_poster: /madR0lpOjfGr7dP7AQGQnDqbudi.jpg
+tmdb_poster: /6aFamqGpI5T7sl9pVKBf7pipeV.jpg
 director: "Giulio Questi"
 country: Italy / Spain
 starring: "Tomas Milian, Marilù Tolo, Piero Lulli, Milo Quesada, Roberto Camardiel, Ray Lovelock"
@@ -35,6 +35,7 @@ excerpt: >-
 imdb: tt0062082
 stills: [/assets/img/stills/django-kill-1.jpg, /assets/img/stills/django-kill-2.jpg, /assets/img/stills/django-kill-3.jpg, /assets/img/stills/django-kill-4.jpg]
 posters: [/assets/img/posters/django-kill-alt-1.jpg, /assets/img/posters/django-kill-alt-2.jpg, /assets/img/posters/django-kill-alt-3.jpg]
+keep_alts: true
 image: /assets/img/cards/django-kill.jpg
 ---
 
