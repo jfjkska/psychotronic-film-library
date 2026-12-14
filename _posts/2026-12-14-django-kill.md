@@ -47,6 +47,6 @@ Django Kill! has been described as possibly the first 'acid western' and is pret
 
 There are plenty of gruesome kills: a group hanging, a suicide, a botched surgery and, most nasty of all, a scalping. This is on top of a grave robbery, a whisky-drinking talking parrot and a character killed by boiling gold. It's got it all!
 
-The more sympathetic characters in the film do not fare much better. One of the two Native Americans who follow 'The Stranger' in the hope of eliciting knowledge of his brush with death is scalped, and the naive young son of Templer commits suicide. The Alderman's imprisoned wife sets the house ablaze and dies in the flames rather than live on in what the Indians call 'The Unhappy Place'.
+The more sympathetic characters in the film do not fare much better. One of the two Native Americans who follow 'The Stranger' in the hope of eliciting knowledge of his brush with death is scalped, and the naive young son of Templer commits suicide. The imprisoned wife of the Alderman also chooses to set fire to herself rather than live on in what the Indians call 'The Unhappy Place'.
 
 It all feels like a film from the end of the 1960s, with a distinct hangover of the decade, despite it being released in early 1967. There is a sense of decay and loss throughout, but that doesn't make the film any less. It is a dreamy, prosaic ode to a west that doesn't exist, or perhaps never did.
