@@ -32,7 +32,7 @@ excerpt: >-
 imdb: tt0078916
 ---
 
-Beyond the Darkness (1979) is a very bizarre horror exploitation from eurosleaze auteur Joe D'Amato. An orphaned taxidermist, Francesco (Kieran Canter), lives with his manipulative housekeeper Iris (Franca Stoppi). She arranges a voodoo ritual to kill Francesco's girlfriend Anna, who is wired to monitors in a hospital bed. Iris wants Francesco and his riches all to herself, and a hospitalised girlfriend is not going to get in her way. Francesco is clearly as unhinged as Iris, as he digs up the dead Anna and uses his taxidermy skills to ensure he has her by his side.
+Beyond the Darkness (1979) is a very bizarre horror exploitation from eurosleaze auteur Joe D'Amato. An orphaned taxidermist, Francesco (Kieran Canter), lives with his manipulative housekeeper Iris (Franca Stoppi). She enacts a voodoo ritual to kill Francesco's girlfriend Anna, who is wired to monitors in a hospital bed. Iris wants Francesco and his riches all to herself, and a hospitalised girlfriend is not going to get in her way. Francesco is clearly as unhinged as Iris, as he digs up the dead Anna and uses his taxidermy skills to ensure he has her by his side.
 
 Add a British hitchhiker ("Hi, I'm Jan from lun-den"), a sleuthing undertaker, an injured jogger and a girl he picks up at a club who serves the purpose of having a bath to add some more nudity, just in case the audience is starting to drift. Finally, we have Anna's twin sister Teodora, who provides the film with its surprise ending.
 
