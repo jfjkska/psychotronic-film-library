@@ -12,7 +12,7 @@ music: "Ivan Vandor"
 runtime: "117 min"
 genres: [spaghetti western, acid western]
 rating: 4
-verdict: "Death cast in gold"
+verdict: "Acid western"
 author: Mark Burnett
 poster: /assets/img/posters/django-kill.jpg
 watch:
