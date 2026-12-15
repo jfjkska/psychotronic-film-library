@@ -36,6 +36,13 @@ jobs:
       # _config.yml, and configure-pages reports the repo path
       # (/psychotronic-film-library) even when the site is served from its own
       # domain at the root. _config.yml holds the right answer: baseurl "".
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate Connections from current reviews
+        run: |
+          python -m pip install --quiet pyyaml
+          python tools/make_connections.py
       - name: Build with Jekyll
         run: bundle exec jekyll build
         env:

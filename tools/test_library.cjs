@@ -35,6 +35,7 @@ assert.equal(visible(home).length, batch);
 assert.equal(home.window.document.querySelector('[data-show-more]').hidden, false, 'Show more is offered');
 assert(home.window.document.querySelector('.rack-more a[href="/shelf/#a-to-z"]'), 'Every review stays reachable without JS');
 home.window.document.querySelector('[data-show-more]').click();
+assert.equal(home.window.document.querySelector('[data-result-count]').textContent, visible(home).length + ' of ' + total + ' films');
 assert.equal(visible(home).length, Math.min(total, batch * 2), 'Show more adds a batch');
 assert.equal(home.window.document.querySelectorAll('[data-rack] .card').length, total, 'All cards present once more is asked for');
 // Scrolling near the end brings in the next batch without a click.

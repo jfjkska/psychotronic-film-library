@@ -6,7 +6,7 @@ name: Fetch posters, stills and cards
 on:
   push:
     branches: [main]
-    paths: ["_posts/**"]
+    paths: ["_posts/**", "assets/img/posters/**", "tools/make_cards.py", "tools/fonts/**"]
   workflow_dispatch:
     inputs:
       force:
@@ -36,7 +36,7 @@ permissions:
 
 concurrency:
   group: posters
-  cancel-in-progress: true
+  queue: max
 
 jobs:
   posters:
@@ -44,11 +44,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          # Queued jobs include artwork already committed by earlier jobs.
+          ref: ${{ github.ref }}
           fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install --quiet pillow
+      - run: pip install --quiet pillow pyyaml
       # An ordinary push only touched the reviews in its own diff; scope the
       # fetch to those slugs so adding one review doesn't re-check all of
       # them against TMDB (that full scan is 30-65 minutes). A dispatch run
@@ -57,9 +59,11 @@ jobs:
       # full-library behaviour rather than fetching nothing.
       - name: Determine touched slugs
         id: touched
+        env:
+          REQUESTED: ${{ inputs.only }}
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            echo "only=${{ inputs.only }}" >> "$GITHUB_OUTPUT"
+            echo "only=$REQUESTED" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           before="${{ github.event.before }}"
@@ -69,27 +73,34 @@ jobs:
             slugs=$(git diff --name-only "$before" "${{ github.sha }}" -- '_posts/*.md' \
               | sed -E 's#^_posts/[0-9]{4}-[0-9]{2}-[0-9]{2}-(.+)\.md$#\1#' \
               | sort -u | tr '\n' ' ')
+            # Poster-only pushes still redraw cards but need no TMDB scan.
+            if [ -z "$slugs" ]; then echo "skip=true" >> "$GITHUB_OUTPUT"; fi
             echo "only=$slugs" >> "$GITHUB_OUTPUT"
           fi
       - name: Fetch posters
+        if: steps.touched.outputs.skip != 'true'
         env:
+          ONLY: ${{ steps.touched.outputs.only }}
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
         run: |
           if [ -z "$TMDB_API_KEY" ]; then
             echo "::warning::TMDB_API_KEY secret is not set; nothing fetched. Add it under Settings → Secrets and variables → Actions."
             exit 0
           fi
-          python tools/fetch_posters.py ${{ inputs.force && '--force' || '' }} ${{ inputs.candidates && '--candidates' || '' }} ${{ inputs.restills && '--restills' || '' }} ${{ inputs.revariants && '--revariants' || '' }} ${{ steps.touched.outputs.only }}
+          read -ra slugs <<< "$ONLY"
+          python tools/fetch_posters.py ${{ inputs.force && '--force' || '' }} ${{ inputs.candidates && '--candidates' || '' }} ${{ inputs.restills && '--restills' || '' }} ${{ inputs.revariants && '--revariants' || '' }} "${slugs[@]}"
       - name: Draw share cards
         run: python tools/make_cards.py
       # Small WebP copies for cards and listings (see tools/make_thumbs.py).
       - name: Make thumbnails
         run: python tools/make_thumbs.py
+      - name: Refresh Connections
+        run: python tools/make_connections.py
       - name: Commit any new posters
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A assets/img/posters assets/img/stills assets/img/cards assets/img/thumbs _posts _poster_candidates
+          git add -A connections/index.html assets/img/posters assets/img/stills assets/img/cards assets/img/thumbs _posts _poster_candidates
           if git diff --cached --quiet; then echo "No poster changes."; exit 0; fi
           git commit -m "Fetch posters from TMDB"
           # A push to main while this was running leaves our commit behind the

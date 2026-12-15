@@ -2,7 +2,7 @@
 
 The page remains unlinked and marked noindex. Local edits do not publish it.
 
-## Rebuild after adding a review
+## Rebuild locally after adding a review
 
 Install PyYAML in your Python environment, then run:
 
@@ -13,8 +13,8 @@ node tools/test_connections.cjs
 ```
 
 The generator reads all published review front matter. It refreshes the counts,
-shared-credit graph and career lines. Commit the generated
-`connections/index.html` alongside its sources when publication is requested.
+shared-credit graph and career lines. CI and Pages regenerate the draft before building. The poster workflow
+commits the refreshed `connections/index.html` after review changes on main.
 
 For a local preview, use `--preview PATH` to write plain HTML without Jekyll
 front matter. Serve it at `/connections/` with the repository's `/assets/`

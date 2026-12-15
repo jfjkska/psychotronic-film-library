@@ -21,6 +21,13 @@ jobs:
         with:
           ruby-version: "3.3"
           bundler-cache: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate Connections from current reviews
+        run: |
+          python -m pip install --quiet pyyaml pillow
+          python tools/make_connections.py
       - name: Build with Jekyll
         run: bundle exec jekyll build
         env:
@@ -34,3 +41,11 @@ jobs:
         run: node tools/test_library.cjs _site "$RUNNER_TEMP/library-tests/node_modules/jsdom"
       - name: Check review search metadata
         run: node tools/test_review_seo.cjs _site "$RUNNER_TEMP/library-tests/node_modules/jsdom"
+      - name: Check local links and fragment targets
+        run: python tools/test_links.py _site
+      - name: Check Connections data and interactions
+        run: |
+          node tools/test_connections.cjs
+          node tools/test_connections_ui.cjs "$RUNNER_TEMP/library-tests/node_modules/jsdom"
+      - name: Check share card updates
+        run: python tools/test_cards.py

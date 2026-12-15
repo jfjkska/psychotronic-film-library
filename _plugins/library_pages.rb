@@ -119,6 +119,17 @@ module PsychotronicLibrary
         url = PsychotronicLibrary.director_names(credit).map { |n| lookup["director"][n] }.compact.first
         lookup["director"][credit] = url if url
       end
+      # Use the same people for the directory and the individual pages.
+      # Preserve old links based on the full credit, including pseudonyms.
+      aliases = Hash.new { |h, name| h[name] = [] }
+      posts.each do |post|
+        credit = post.data["director"].to_s
+        name = PsychotronicLibrary.director_names(credit).first
+        aliases[name] << credit if name && !groups["director"].key?(credit)
+      end
+      site.data["director_directory"] = groups["director"].map do |name, films|
+        { "name" => name, "films" => films.uniq, "aliases" => aliases[name].uniq }
+      end.sort_by { |entry| [-entry["films"].size, entry["name"].downcase] }
       site.data["library_pages"] = lookup
     end
   end
