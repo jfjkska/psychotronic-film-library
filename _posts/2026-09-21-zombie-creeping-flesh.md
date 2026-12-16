@@ -9,7 +9,7 @@ starring: "Margit Evelyn Newton, Franco Garofalo, Selan Karay, Jose Gras"
 music: "Goblin"
 genres: [zombie, italian horror, video nasty]
 rating: 2
-verdict: "Watch it at your peril"
+verdict: "Mattei runs amok"
 trailer: 0AzfFlTLYfI
 tracks:
   - title: "Goblin - the Zombie Creeping Flesh theme"

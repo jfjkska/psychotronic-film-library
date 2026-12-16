@@ -8,7 +8,7 @@ starring: "James Aubrey, Alison Elliott, Mark Burns, Juliet Harmer, Richard Todd
 music: "Jigsaw"
 genres: [british exploitation, drama, sleaze]
 rating: 3
-verdict: "Exploitation dressed as social drama"
+verdict: "Walker gets grim"
 trailer: gau1Crjx8WA
 tracks:
   - title: "Jigsaw – Home Before Midnight (title track)"

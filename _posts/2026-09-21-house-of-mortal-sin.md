@@ -9,7 +9,7 @@ starring: "Anthony Sharp, Susan Penhaligon, Stephanie Beacham, Norman Eshley, Sh
 music: "Stanley Myers"
 genres: [british horror, psycho horror, exploitation]
 rating: 4
-verdict: "Sheila isn't even the maddest"
+verdict: "Unholy orders"
 trailer: 2iu8dquJkgg
 tracks:
   - title: "Stanley Myers – music from House of Mortal Sin"

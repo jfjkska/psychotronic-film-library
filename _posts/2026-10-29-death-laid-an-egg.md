@@ -9,7 +9,7 @@ starring: "Gina Lollobrigida, Jean-Louis Trintignant, Ewa Aulin"
 music: "Bruno Maderna"
 genres: [giallo, arthouse, italian thriller]
 rating: 3
-verdict: "An odd egg"
+verdict: "Fowl Play"
 poster: /assets/img/posters/death-laid-an-egg.jpg
 excerpt: >-
   A surreal, avant-garde giallo set on an industrial chicken farm, with

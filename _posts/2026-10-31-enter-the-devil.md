@@ -11,7 +11,7 @@ music: "Marcello Giombini"
 runtime: "92 min"
 genres: [possession horror, italian horror, sexploitation]
 rating: 4
-verdict: "Exploitation Oscar material"
+verdict: "Sexorcism"
 poster: /assets/img/posters/enter-the-devil.jpg
 trailer: KTyHO-r3d2A
 tracks:

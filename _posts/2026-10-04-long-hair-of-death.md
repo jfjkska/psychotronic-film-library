@@ -9,7 +9,7 @@ starring: "Barbara Steele, George Ardisson, Halina Zalewska, Giuliano Raffaelli"
 music: "Carlo Rustichelli"
 genres: [italian horror, gothic horror, period]
 rating: 3
-verdict: "A worthy footnote to Castle of Blood"
+verdict: "Gothic Steele"
 poster: /assets/img/posters/long-hair-of-death.jpg
 trailer: v0Sw2wii7vc
 tracks:

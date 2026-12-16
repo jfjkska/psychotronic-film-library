@@ -10,7 +10,7 @@ music: "Cy Payne"
 runtime: "84 min"
 genres: [sex comedy, british exploitation]
 rating: 2
-verdict: "A McGillivray misfire"
+verdict: "Comic misfire"
 poster: /assets/img/posters/im-not-feeling-myself-tonight.jpg
 excerpt: >-
   David McGillivray, writer of Frightmare and House of Whipcord, turns to the

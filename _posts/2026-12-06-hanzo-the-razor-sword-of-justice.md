@@ -12,7 +12,7 @@ music: "Kunihiko Murai"
 runtime: "94 min"
 genres: [japanese exploitation, chanbara, period]
 rating: 3
-verdict: "Torture, traps and funk"
+verdict: "Traps and funk"
 author: Adam Maddox
 poster: /assets/img/posters/hanzo-the-razor-sword-of-justice.jpg
 watch:

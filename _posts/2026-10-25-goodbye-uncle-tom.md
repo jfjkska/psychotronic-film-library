@@ -8,7 +8,7 @@ country: Italy
 music: "Riz Ortolani"
 genres: [mondo, documentary, exploitation]
 rating: 3
-verdict: "Grim document"
+verdict: "Grim mondo"
 poster: /assets/img/posters/goodbye-uncle-tom.jpg
 watch:
   - label: "Blue Underground 4-disc limited edition Blu-ray, region free (2024, English and Italian cuts)"

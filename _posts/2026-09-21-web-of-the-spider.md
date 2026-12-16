@@ -9,7 +9,7 @@ starring: "Anthony Franciosa, Michele Mercier, Klaus Kinski, Peter Carsten, Kari
 music: "Riz Ortolani"
 genres: [gothic horror, italian horror, ghost story]
 rating: 2
-verdict: "Watch the original instead"
+verdict: "Pale remake"
 trailer: S-po5MHH-EQ
 tracks:
   - title: "Riz Ortolani – the full Web of the Spider soundtrack"

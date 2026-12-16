@@ -10,7 +10,7 @@ watch:
   - label: "88 Films Blu-ray (UK)"
   - label: "Kino Lorber / Redemption Blu-ray (US)"
 rating: 4
-verdict: "Tasteless gem"
+verdict: "Lakeside lunacy"
 poster: /assets/img/posters/killers-moon.jpg
 trailer: laSBRYepY4I
 excerpt: >-

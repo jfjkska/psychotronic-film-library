@@ -9,7 +9,7 @@ music: "Whitey Thomas"
 runtime: "84 min"
 genres: [horror, occult]
 rating: 4
-verdict: "Occult gem"
+verdict: "Campus coven"
 poster: /assets/img/posters/mark-of-the-witch.jpg
 fetch_posters: false
 keep_alts: true

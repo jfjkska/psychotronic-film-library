@@ -9,7 +9,7 @@ starring: "Jean Sorel, Analia Gade, Maurizio Bonuglia, Rossana Yanni, Tony Kenda
 music: "Piero Piccioni"
 genres: [giallo, erotic thriller, italian thriller]
 rating: 3
-verdict: "Psychological, not brutal"
+verdict: "Mind games"
 trailer: pF8X1ir7mE0
 tracks:
   - title: "Piero Piccioni – music from La volpe dalla coda di velluto"

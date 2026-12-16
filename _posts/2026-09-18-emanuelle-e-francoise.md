@@ -11,7 +11,7 @@ genres: [erotic thriller, eurosleaze, giallo]
 watch:
   - label: "Severin Films Blu-ray (US)"
 rating: 4
-verdict: "Hallucinatory sleaze"
+verdict: "Acid sleaze"
 poster: /assets/img/posters/emanuelle-e-francoise.jpg
 trailer: 7TrPLO_NMyU
 tracks:

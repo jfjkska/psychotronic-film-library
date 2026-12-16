@@ -9,7 +9,7 @@ music: "Opal Butterfly"
 starring: "Esme Johns, Billy Boyle, Donald Sumpter, Richard Shaw, James Beck, Ken Hutchison, Madeleine Collinson, Mary Collinson"
 genres: [british exploitation, sexploitation, drama]
 rating: 3
-verdict: "The grimy end of the scene"
+verdict: "Grubby glamour"
 trailer: pEwneR_9Vx4
 tracks:
   - title: "Opal Butterfly – You're a Groupie Girl"

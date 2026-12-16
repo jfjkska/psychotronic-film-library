@@ -9,7 +9,7 @@ starring: "Nadia Henkowa, Anke Syring, Ulrike Butz, Nico Wolferstetter, Marie Fo
 music: "Rolf-Hans Müller"
 genres: [eurosleaze, erotic vampire, gothic horror]
 rating: 4
-verdict: "A great find"
+verdict: "Sarno bites"
 poster: /assets/img/posters/the-devils-plaything.jpg
 trailer: 2RsiR_wt2Sw
 excerpt: >-

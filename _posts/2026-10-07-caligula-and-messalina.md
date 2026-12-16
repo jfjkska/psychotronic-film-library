@@ -9,7 +9,7 @@ starring: "Vladimir Brajovic, Betty Roland, Françoise Blanchard, Raul Cabrera"
 music: "Albert Minski, Ted Scotto"
 genres: [sword and sandal, eurosleaze, historical]
 rating: 2
-verdict: "For completists only"
+verdict: "Cut-price Rome"
 poster: /assets/img/posters/caligula-and-messalina.jpg
 trailer: wNyYEKZFUPY
 excerpt: >-

@@ -3,15 +3,20 @@ layout: default
 body_class: home
 ---
 <section class="lobby">
-  <div class="lobby-head">
-    <h2 class="display">Latest reviews</h2>
-  </div>
-
   <form class="finder" role="search" data-finder>
-    <label class="sr-only" for="finder-q">Search the library</label>
-    <input id="finder-q" type="search" name="q" placeholder="Search films, directors, actors…" autocomplete="off" data-finder-input aria-controls="film-rack">
+    <div class="line">
+      <h2 class="latest">Latest reviews</h2>
+      <div class="tools">
+        <label><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l7 7"/></svg>
+        <input id="finder-q" type="search" name="q" aria-label="Search reviews" placeholder="Search films or people…" autocomplete="off" data-finder-input aria-controls="film-rack"></label>
+        <button type="button" class="filter" aria-label="Filter and sort" data-filter-toggle aria-expanded="false" aria-controls="finder-panel" hidden>
+          <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" aria-hidden="true"><path d="M1 6h5m4 0h13M1 18h13m4 0h5"/><circle cx="8" cy="6" r="2.5"/><circle cx="16" cy="18" r="2.5"/></svg>
+          <span>Filter &amp; sort<span data-filter-count hidden></span></span>
+        </button>
+      </div>
+    </div>
     <div class="finder-panel" id="finder-panel">
-    <div class="finder-controls" data-finder-controls hidden>
+    <div class="panel" data-finder-controls hidden>
       <label>Genre<select name="genre" data-genre-select><option value="">All genres</option>
       {%- assign all_genres = "" | split: "" -%}
       {%- for post in site.posts -%}{%- for g in post.genres -%}{%- assign all_genres = all_genres | push: g -%}{%- endfor -%}{%- endfor -%}
@@ -24,15 +29,18 @@ body_class: home
       <label>Sort by<select name="sort" data-sort><option value="newest">Newest reviews</option><option value="rating">Highest rated</option><option value="title">Title A–Z</option><option value="year-asc">Oldest films</option><option value="year-desc">Newest films</option></select></label>
     </div>
     </div>
-    <div class="finder-summary" data-finder-summary hidden>
-      <button type="button" class="chip finder-toggle" data-filter-toggle aria-expanded="false" aria-controls="finder-panel" hidden>Filter &amp; sort<span data-filter-count hidden></span></button>
-      <a class="chip" href="{{ site.posts.first.url | relative_url }}" data-dice>Random review</a>
-      <p class="sr-only" role="status" aria-live="polite" aria-atomic="true" data-result-count></p>
-      <button type="button" class="chip" data-reset-finder hidden>Clear filters</button>
+    <div class="chips" data-finder-summary hidden>
+      <div class="quick-links">
+        {% assign quick = 'giallo|british horror|eurosleaze|crime|sci-fi' | split: '|' %}
+        {% for tag in quick %}<a href="/?genre={{ tag | uri_escape }}">{{ tag | replace: "sci-fi", "science fiction" }}</a>{% endfor %}
+      </div>
+      <div class="chosen"></div>
+      <button type="button" data-reset-finder hidden>Clear all</button>
+      <span class="small"><span role="status" aria-live="polite" data-result-count></span> · <a href="/shelf/#a-to-z">A–Z</a></span>
     </div>
   </form>
 
-  {%- assign batch = 24 -%}
+  {%- assign batch = 20 -%}
   <ul class="rack" id="film-rack" data-rack data-batch="{{ batch }}" data-total="{{ site.posts | size }}">
     {% for post in site.posts limit: batch %}{% include card.html post=post %}{% endfor %}
   </ul>
@@ -40,7 +48,7 @@ body_class: home
   <template data-more-cards>{% for post in site.posts offset: batch %}{% include card.html post=post %}{% endfor %}</template>
   <p class="empty" data-empty hidden>Nothing on the shelf matches that. Try another word.</p>
   <div class="rack-more">
-    <button type="button" class="chip" data-show-more hidden>Show more reviews</button>
+    <button type="button" class="extra" data-show-more hidden>Show more reviews</button>
     <p><a href="{{ '/shelf/' | relative_url }}#a-to-z">Browse all {{ site.posts | size }} reviews A–Z</a></p>
   </div>
 </section>

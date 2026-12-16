@@ -10,7 +10,7 @@ music: "Al De Lory"
 runtime: "85 min"
 genres: [occult horror, horror]
 rating: 2
-verdict: "More gloop than fright"
+verdict: "Pure gloop"
 poster: /assets/img/posters/the-devils-rain.jpg
 tmdb_poster: /855mdgEriehXBmjvG5n74CaAjTU.jpg
 keep_alts: true

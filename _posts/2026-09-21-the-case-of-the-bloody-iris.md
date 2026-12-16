@@ -9,7 +9,7 @@ starring: "Edwige Fenech, George Hilton, Paola Quattrini, Annabella Incontrera, 
 music: "Bruno Nicolai"
 genres: [giallo, italian thriller, sleaze]
 rating: 3
-verdict: "Muddled, but watch it for Edwige"
+verdict: "Edwige rules"
 trailer: eSxukg0JRcA
 tracks:
   - title: "Bruno Nicolai – The Case of the Bloody Iris (Main Titles)"

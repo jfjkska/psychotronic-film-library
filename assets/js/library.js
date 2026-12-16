@@ -39,7 +39,7 @@
   }
 
   function norm(s) {
-    return (s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+    return (s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/colours?/g, 'color').replace(/[^a-z0-9]+/g, ' ').trim();
   }
   function countries(s) { return (s || '').split(/\s*[,/;]\s*/).filter(Boolean); }
   function record(card, index) {
@@ -118,7 +118,36 @@
     rack.appendChild(fragment);
     if (showMore) showMore.hidden = !(capped && listed < cards.length);
     if (empty) empty.hidden = shown !== 0;
-    count.textContent = shown + ' of ' + cards.length + ' films';
+    var filtered = !browsing();
+    var heading = finder.querySelector('.latest');
+    heading.textContent = filtered ? 'Search results' : sort.value === 'newest' ? 'Latest reviews' : 'All reviews';
+    count.textContent = (filtered ? shown + ' of ' : '') + cards.length + ' reviews';
+    finder.querySelector('.quick-links').hidden = filtered || sort.value !== 'newest';
+    var chosen = finder.querySelector('.chosen');
+    chosen.replaceChildren();
+    [input, genreSelect, decade, country, rating, sort].forEach(function (field) {
+      if (!field.value || (field === sort && field.value === 'newest')) return;
+      var chip = document.createElement('button');
+      chip.type = 'button';
+      chip.className = 'active';
+      chip.textContent = (field === input ? field.value : field.selectedOptions[0].text) + ' ×';
+      chip.addEventListener('click', function () {
+        if (field === genreSelect) genre = '';
+        field.value = field === sort ? 'newest' : '';
+        apply(true);
+        input.focus();
+      });
+      chosen.appendChild(chip);
+    });
+    var random = document.querySelector('.dice');
+    random.hidden = filtered && !shown;
+    random.querySelector('span').textContent = filtered ? 'Random of ' + shown : 'Random review';
+    random.title = random.textContent.trim();
+    if (filtered) {
+      random.dataset.matches = JSON.stringify(records.filter(function (r) { return r.ok; }).map(function (r) {
+        return r.card.querySelector('a').getAttribute('href');
+      }));
+    } else delete random.dataset.matches;
     if (filterCount) {
       var active = [genre, decade.value, country.value, rating.value, sort.value !== 'newest'].filter(Boolean).length;
       filterCount.textContent = active ? ' (' + active + ')' : '';
@@ -185,30 +214,25 @@
   restore();
 })();
 
-// All links remain available without JS.
-(function () {
-  var toggle = document.querySelector('[data-menu-toggle]');
-  if (!toggle) return;
-  var nav = toggle.closest('nav');
-  nav.classList.add('is-compact');
-  toggle.hidden = false;
-  toggle.addEventListener('click', function () {
-    var open = nav.classList.toggle('is-open');
-    toggle.setAttribute('aria-expanded', String(open));
-  });
-  nav.addEventListener('keydown', function (event) {
-    if (event.key === 'Escape' && nav.classList.contains('is-open') && toggle.getClientRects().length) {
-      nav.classList.remove('is-open');
-      toggle.setAttribute('aria-expanded', 'false');
-      toggle.focus();
-    }
-  });
-})();
-
 // Screening room: swap the thumbnail for a YouTube embed only when pressed.
 (function () {
   var players = document.querySelectorAll('[data-player]');
+  var playback = document.getElementById('playback');
+  if (!playback) return;
+  var opener;
+  playback.querySelector('button').addEventListener('click', function () {
+    playback.querySelector('iframe').remove();
+    playback.hidden = true;
+    opener.focus();
+  });
   Array.prototype.forEach.call(players, function (box) {
+    var thumbnail = box.querySelector('img');
+    function usePoster() {
+      var poster = document.querySelector('.poster-frame img');
+      if (poster) thumbnail.src = poster.currentSrc || poster.src;
+    }
+    if (thumbnail.complete && !thumbnail.naturalWidth) usePoster();
+    else thumbnail.addEventListener('error', usePoster, { once: true });
     var btn = box.querySelector('.player-face');
     if (!btn) return;
     btn.addEventListener('click', function () {
@@ -219,7 +243,12 @@
       f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
       f.setAttribute('allowfullscreen', '');
       f.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
-      box.replaceChild(f, btn);
+      opener = btn;
+      var old = playback.querySelector('iframe');
+      if (old) old.remove();
+      playback.appendChild(f);
+      playback.hidden = false;
+      playback.scrollIntoView({block: 'nearest'});
     });
   });
 })();
@@ -232,12 +261,15 @@
   var urls;
   try { urls = JSON.parse(reel.textContent); } catch (e) { return; }
   if (!urls || !urls.length) return;
-  dice.addEventListener('click', function (e) {
+  document.querySelectorAll('[data-dice]').forEach(function (link) {
+    if (!link.dataset.matches) link.hidden = false;
+    link.addEventListener('click', function (e) {
     e.preventDefault();
     var here = location.pathname.replace(/\/$/, '');
-    var pool = urls.filter(function (u) { return u.replace(/\/$/, '') !== here; });
+    var pool = link.dataset.matches ? JSON.parse(link.dataset.matches) : urls.filter(function (u) { return u.replace(/\/$/, '') !== here; });
     var pick = (pool.length ? pool : urls)[Math.floor(Math.random() * (pool.length ? pool : urls).length)];
     location.href = pick;
+    });
   });
 })();
 
@@ -245,7 +277,13 @@
 (function () {
   var row = document.querySelector('[data-poster-alts]');
   var frame = document.querySelector('.poster-frame img');
-  if (!row || !frame) return;
+  if (!frame) return;
+  var artLabel = document.querySelector('[data-open-poster]');
+  artLabel.addEventListener('click', function (e) {
+    e.preventDefault();
+    document.querySelector('[data-poster-enlarge]').click();
+  });
+  if (!row) return;
   row.addEventListener('click', function (e) {
     var btn = e.target.closest('.alt');
     if (!btn) return;
@@ -253,7 +291,10 @@
     if (source) source.remove();
     frame.src = btn.getAttribute('data-src');
     var enlarge = document.querySelector('[data-poster-enlarge]');
-    if (enlarge) enlarge.href = frame.src;
+    if (enlarge) {
+      enlarge.href = frame.src;
+      if (document.querySelector('dialog.lightbox')) enlarge.click();
+    }
     Array.prototype.forEach.call(row.querySelectorAll('.alt'), function (b) { b.classList.toggle('is-on', b === btn); });
   });
 })();
@@ -292,7 +333,8 @@
   links.forEach(function (link) {
     link.addEventListener('click', function (event) {
       if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-      event.preventDefault(); opener = link;
+      event.preventDefault();
+      opener = document.activeElement.matches('.alt, [data-open-poster]') ? document.activeElement : link;
       if (link.dataset.lightbox === 'posters') {
         var variants = Array.prototype.slice.call(document.querySelectorAll('[data-poster-alts] [data-src]'));
         items = variants.length ? variants.map(function (b, i) { return { src: b.dataset.src, alt: title + ' — poster ' + (i + 1) }; }) : [{ src: link.getAttribute('href'), alt: title + ' — poster' }];
@@ -301,7 +343,7 @@
       }
       var current = items.findIndex(function (item) { return new URL(item.src, location.href).href === link.href; });
       show(current < 0 ? 0 : current);
-      dialog.showModal();
+      if (!dialog.open) dialog.showModal();
       document.documentElement.classList.add('lightbox-open');
       close.focus();
     });
@@ -368,4 +410,16 @@
       navigator.share({ title: title, url: url }).catch(function () {});
     });
   }
+})();
+
+// Keep the route back to a filtered list when arriving from the library.
+(function () {
+  var back = document.querySelector('[data-back]');
+  if (!back || !document.referrer) return;
+  var from = new URL(document.referrer);
+  if (from.origin !== location.origin) return;
+  var labels = { '/shelf/': 'Browse', '/top-shelf/': 'Highly Rated', '/': from.search ? 'Search results' : 'All reviews' };
+  if (!labels[from.pathname]) return;
+  back.href = from.href;
+  back.textContent = '← ' + labels[from.pathname];
 })();

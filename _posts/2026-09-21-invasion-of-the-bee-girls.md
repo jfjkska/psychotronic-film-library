@@ -9,7 +9,7 @@ starring: "William Smith, Anitra Ford, Victoria Vetri, Cliff Osmond, Wright King
 music: "Charles Bernstein"
 genres: [sci-fi, american exploitation, horror]
 rating: 4
-verdict: "Sci-fi nonsense, done well"
+verdict: "Killer queens"
 trailer: 4ItIpMZ-bZY
 tracks:
   - title: "Charles Bernstein – Invasion of the Bee Girls (Original Film Soundtrack)"

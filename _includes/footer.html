@@ -1,5 +1,14 @@
-<footer class="colophon">
-  <p class="follow-link"><a href="{{ '/updates/' | relative_url }}">Get new reviews by email</a></p>
-  <p class="colophon-line">{{ site.title }} &middot; {{ site.posts | size }} film{% if site.posts.size != 1 %}s{% endif %} on the shelf &middot; <a href="{{ '/feed.xml' | relative_url }}">RSS</a></p>
-  <p class="colophon-small">Posters and stills belong to their studios and distributors and appear here for review. Words &copy; {{ site.time | date: "%Y" }} {{ site.author }}.</p>
+<footer>
+  <span>{{ site.title }} · {{ site.posts | size }} reviews by {{ site.author }} and guests</span>
+  <a href="/directors/">Directors</a>
+  <a href="/contact/">Contact</a>
+  <a href="/updates/">Email updates</a>
+  <a href="/feed.xml">RSS</a>
+  <a href="#main">Back to top ↑</a>
+  {% unless page.url == '/' %}
+  <form class="nav-search" action="/" method="get" role="search">
+    <input aria-label="Search the library" name="q" type="search" placeholder="Search films or people…">
+    <button>Search</button>
+  </form>
+  {% endunless %}
 </footer>

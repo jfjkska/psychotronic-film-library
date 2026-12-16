@@ -8,7 +8,7 @@ starring: "David Carradine, Claudia Jennings, Richard Lynch, David McLean, Jesse
 music: "Andrew Stein"
 genres: [post-apocalyptic, american exploitation, sci-fi]
 rating: 3
-verdict: "They don't make them like this"
+verdict: "Biker chaos"
 trailer: HuIFZvcV2NQ
 tracks:
   - title: "Andy Stein – Deathsport (soundtrack)"

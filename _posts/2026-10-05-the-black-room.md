@@ -8,7 +8,7 @@ starring: "Stephen Knight, Cassandra Gava, Jimmy Stathis, Clara Perryman, Linnea
 music: "James Ackley, Art Podell"
 genres: [american horror, erotic horror, vampire]
 rating: 2
-verdict: "A side dish, not a main"
+verdict: "Room to let"
 poster: /assets/img/posters/the-black-room.jpg
 trailer: gBjE7bBKzZo
 excerpt: >-

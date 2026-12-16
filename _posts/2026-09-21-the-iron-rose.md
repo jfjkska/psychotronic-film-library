@@ -9,7 +9,7 @@ starring: "Francoise Pascal, Hugues Quester, Natalie Perrey, Mireille Dargent"
 music: "Pierre Raph"
 genres: [french horror, surreal, gothic]
 rating: 3
-verdict: "A gothic curiosity"
+verdict: "Graveyard date"
 trailer: oiY12wkVNF8
 tracks:
   - title: "Pierre Raph – La Rose de Fer (Générique)"

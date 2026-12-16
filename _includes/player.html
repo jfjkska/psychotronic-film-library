@@ -1,7 +1,9 @@
-{%- assign vid = include.id -%}
-<div class="player" data-player="{{ vid }}">
-  <button class="player-face" type="button" aria-label="Play {{ include.title | escape }}">
-    <img src="https://i.ytimg.com/vi/{{ vid }}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
-    <span class="play-badge" aria-hidden="true">&#9654;</span>
-  </button>
+<div class="player" data-player="{{ include.id | escape }}">
+  <div class="screen">
+    <button type="button" class="player-face face" aria-label="Play {{ include.title | escape }}">
+      <img src="https://i.ytimg.com/vi/{{ include.id }}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
+      <b aria-hidden="true">▶</b>
+    </button>
+  </div>
+  <a class="caption" href="https://www.youtube.com/watch?v={{ include.id }}" target="_blank" rel="noopener">{{ include.title | escape }} ↗</a>
 </div>

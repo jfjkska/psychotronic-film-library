@@ -12,7 +12,7 @@ watch:
   - label: "Treasured Films Blu-ray (UK)"
   - label: "Code Red Blu-ray (US)"
 rating: 5
-verdict: "Grim and great"
+verdict: "Macaroni combat"
 poster: /assets/img/posters/the-last-hunter.jpg
 trailer: hxINKSKaN_E
 tracks:

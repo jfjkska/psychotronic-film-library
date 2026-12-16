@@ -11,7 +11,7 @@ genres: [erotic drama, eurosleaze, psychodrama]
 watch:
   - label: "Shameless Screen Entertainment DVD (UK), as Venus in Furs"
 rating: 2
-verdict: "One more off the list"
+verdict: "The wrong Venus"
 poster: /assets/img/posters/devil-in-the-flesh.jpg
 tracks:
   - title: "Gianfranco Reverberi – Le malizie di Venere (main theme)"

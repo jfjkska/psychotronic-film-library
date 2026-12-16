@@ -10,7 +10,7 @@ music: "Elsio Mancuso, Burt Rexon (Berto Pisano)"
 runtime: "85 min"
 genres: [zombie, italian horror, gore]
 rating: 3
-verdict: "Wheelbarrow loads of offal"
+verdict: "Offal overload"
 poster: /assets/img/posters/burial-ground.jpg
 trailer: n_UNLgcpNKo
 tracks:

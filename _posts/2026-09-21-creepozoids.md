@@ -8,7 +8,7 @@ starring: "Linnea Quigley, Ken Abraham, Michael Aranda, Richard Hawkins, Kim McK
 music: "Guy Moon"
 genres: [sci-fi horror, creature feature, american exploitation]
 rating: 3
-verdict: "Four rooms and a corridor"
+verdict: "Corridor horror"
 trailer: EZhHBKisyT0
 tracks:
   - title: "Guy Moon – Creepozoids Main Theme"

@@ -9,7 +9,7 @@ starring: "Lilli Palmer, Cristina Galbó, John Moulder-Brown, Mary Maude, Maribe
 music: "Waldo de los Ríos"
 genres: [gothic horror, proto-slasher, spanish horror]
 rating: 4
-verdict: "An elegant exercise in evil"
+verdict: "School of fear"
 poster: /assets/img/posters/the-house-that-screamed.jpg
 trailer: _AbS8ZB1lzw
 tracks:

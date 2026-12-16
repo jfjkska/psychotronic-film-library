@@ -208,3 +208,17 @@ const updates = page('updates/index.html');
 assert(updates.window.document.querySelector('a[href="/feed.xml"]'));
 console.log(`PASS: ${total} reviews; search, combined filters, co-productions, sorts, shared URLs, gallery navigation, swipes, focus, recommendations and viewing links.`);
 [home, restored, invalid, review, apaches, updates].forEach(dom => dom.window.close());
+
+// Reader navigation, guest credit, inline media and title spelling.
+const colours = page('index.html', '?q=all+the+colours+of+the+dark').window.document;
+assert(colours.querySelector('.card:not([hidden]) a[href="/reviews/all-the-colors-of-the-dark/"]'));
+assert(colours.querySelector('.primary a[href="/top-shelf/"]').textContent.includes('Highly Rated'));
+const guest = page('reviews/django-kill/index.html').window.document;
+assert(guest.querySelector('.desc + .signature').textContent.includes('Mark Burnett'));
+const cannibal = page('reviews/cannibal-apocalypse/index.html').window.document;
+assert.equal(cannibal.querySelectorAll('#score [data-player]').length, 2);
+assert(cannibal.querySelector('.signature + .next'));
+assert(cannibal.querySelector('.thumbs .alt'));
+const directory = page('shelf/index.html').window;
+directory.eval(fs.readFileSync(path.join(build,'assets/js/browse.js'),'utf8'));
+assert.equal(directory.document.querySelectorAll('#directory .list a').length,total);

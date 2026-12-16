@@ -9,7 +9,7 @@ starring: "Marie-Georges Pascal, Felix Marten, Serge Marquand, Mirella Rancelot,
 music: "Philippe Sissmann"
 genres: [french horror, gore, rural horror]
 rating: 4
-verdict: "Rollin's Crazies, in wine country"
+verdict: "Bad vintage"
 trailer: 9k1qvIVVdoA
 tracks:
   - title: "Philippe Sissmann – Les raisins de la mort (soundtrack)"

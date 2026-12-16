@@ -9,7 +9,7 @@ starring: "Lon Chaney Jr., Carol Ohmart, Quinn Redeker, Beverly Washburn, Jill B
 music: "Ronald Stein"
 genres: [black comedy, american horror, cult]
 rating: 4
-verdict: "The maddest story ever told"
+verdict: "Family madness"
 trailer: vNaJ5qh9Zg0
 tracks:
   - title: "Ronald Stein – Spider Baby (Opening Title Song)"

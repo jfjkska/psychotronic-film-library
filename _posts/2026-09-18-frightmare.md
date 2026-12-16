@@ -11,7 +11,7 @@ watch:
   - label: "Kino Cult Blu-ray (US)"
   - label: "88 Films Pete Walker box set (UK)"
 rating: 4
-verdict: "Bloodthirsty creepie"
+verdict: "Keith bites back"
 poster: /assets/img/posters/frightmare.jpg
 trailer: YmmMxRqcrNQ
 excerpt: >-

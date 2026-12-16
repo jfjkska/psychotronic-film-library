@@ -11,7 +11,7 @@ music: "Brian May"
 runtime: "93 min"
 genres: [ozploitation, sci-fi, exploitation]
 rating: 4
-verdict: "Good taste left at the gate"
+verdict: "Ozploitation"
 poster: /assets/img/posters/turkey-shoot.jpg
 tmdb_poster: /837jSfdQYvhqToMPfAGdci6zszG.jpg
 keep_alts: true

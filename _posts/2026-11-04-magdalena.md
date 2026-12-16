@@ -11,7 +11,7 @@ music: "Hans Martin Majewski"
 runtime: "83 min"
 genres: [possession horror, sexploitation, eurosleaze]
 rating: 3
-verdict: "Potty-mouthed possession"
+verdict: "Potty mouth"
 poster: /assets/img/posters/magdalena.jpg
 trailer: MA1bpU57GAM
 excerpt: >-

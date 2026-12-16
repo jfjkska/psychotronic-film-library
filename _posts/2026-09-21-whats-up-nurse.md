@@ -8,7 +8,7 @@ starring: "Nicholas Field, Felicity Devonshire, Angela Grant"
 music: "Roger Webb"
 genres: [sex comedy, british exploitation]
 rating: 1
-verdict: "No exception to the rule"
+verdict: "Beyond a cure"
 tracks:
   - title: "Tony Burrows – The Love Bug (theme song)"
     youtube: _tMxJBov_LM

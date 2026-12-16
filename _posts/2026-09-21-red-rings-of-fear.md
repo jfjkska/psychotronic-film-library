@@ -9,7 +9,7 @@ starring: "Fabio Testi, Christine Kaufmann, Ivan Desny, Jack Taylor, Fausta Avel
 music: "Riz Ortolani"
 genres: [giallo, poliziottesco, italian thriller]
 rating: 4
-verdict: "One for Italian thriller fans"
+verdict: "Cops and jazz"
 trailer: GuFurwVhGSQ
 excerpt: >-
   Half giallo, half police procedural, if the police is a cop who kidnaps a

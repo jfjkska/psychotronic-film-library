@@ -12,7 +12,7 @@ genres: [poliziottesco, italian crime, thriller]
 watch:
   - label: "Arrow Video Blu-ray"
 rating: 4
-verdict: "Ticks all the boxes"
+verdict: "Milan hits hard"
 poster: /assets/img/posters/milano-calibro-9.jpg
 trailer: LjkJ4GV3KNo
 tracks:

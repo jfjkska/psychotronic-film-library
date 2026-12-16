@@ -11,7 +11,7 @@ music: "Marcello Giombini"
 runtime: "92 min"
 genres: [cannibal, italian horror, video nasty]
 rating: 4
-verdict: "Must watch"
+verdict: "D’Amato gore"
 poster: /assets/img/posters/anthropophagous.jpg
 trailer: 46-Yl0fwlh8
 tracks:

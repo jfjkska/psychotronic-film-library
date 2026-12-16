@@ -9,7 +9,7 @@ starring: "Andrew Prine, Mark Damon, Teresa Gimpera, Patty Shepard, Frank Brana"
 music: "Philip Lambro"
 genres: [vampire, gothic horror, euro horror]
 rating: 2
-verdict: "Ultimately lacks bite"
+verdict: "Lacks bite"
 trailer: aFv642sn6z4
 tracks:
   - title: "Philip Lambro – music from Hannah, Queen of the Vampires"

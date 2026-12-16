@@ -11,7 +11,7 @@ watch:
   - label: "Kino Lorber / Redemption Blu-ray (US)"
   - label: "88 Films Pete Walker box set (UK)"
 rating: 3
-verdict: "Reliable Walker"
+verdict: "Private prison"
 poster: /assets/img/posters/house-of-whipcord.jpg
 trailer: mz6BM9YUecQ
 tracks:

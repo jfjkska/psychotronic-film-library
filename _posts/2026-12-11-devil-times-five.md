@@ -11,7 +11,7 @@ music: "William Loose"
 runtime: "88 min"
 genres: [killer kids, american horror, slasher]
 rating: 3
-verdict: "Playtime's over"
+verdict: "Playtime’s over"
 poster: /assets/img/posters/devil-times-five.jpg
 watch:
   - label: "Vinegar Syndrome 4K UHD + Blu-ray (US, 2024)"

@@ -8,7 +8,7 @@ starring: "Michael Gough, Martin Potter, Candace Glendenning, Barbara Kellerman,
 music: "John Scott"
 genres: [british horror, occult horror, exploitation]
 rating: 3
-verdict: "Not the party she wanted"
+verdict: "Hellish birthday"
 trailer: 4H1WuFEj2wo
 tracks:
   - title: "John Scott – Satan's Slave (Main Titles)"
