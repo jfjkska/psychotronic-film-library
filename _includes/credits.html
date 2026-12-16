@@ -18,7 +18,7 @@
         </dd>
         {% endif %}
         {% if page.genres %}
-        <dt>Filed under</dt>
+        <dt>Genres</dt>
         <dd class="chips">
           {% for g in page.genres %}{% assign tag_key = g | downcase %}<a class="chip" href="{% if site.data.library_pages.tag[tag_key] %}{{ site.data.library_pages.tag[tag_key] | relative_url }}{% else %}{{ '/' | relative_url }}?genre={{ tag_key | uri_escape }}{% endif %}">{{ g }}</a>{% endfor %}
         </dd>

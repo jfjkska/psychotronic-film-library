@@ -5,7 +5,7 @@
   edge can lose it. Set poster_focus: "left" (or a CSS object-position
   value) on that review to crop from the other side instead.
 {% endcomment %}
-<li class="card" data-title="{{ p.title | escape }}" data-aka="{{ p.aka | escape }}" data-cast="{{ p.starring | escape }}" data-music="{{ p.music | escape }}" data-year="{{ p.year }}" data-date="{{ p.date | date: '%s' }}" data-rating="{{ p.rating | default: 0 }}" data-country="{{ p.country | escape }}" data-director="{{ p.director | escape }}" data-genres="{{ p.genres | join: '|' | downcase | escape }}">
+<li class="card" data-title="{{ p.title | escape }}" data-aka="{{ p.aka | escape }}" data-cast="{{ p.starring | escape }}" data-music="{{ p.music | escape }}" data-year="{{ p.year }}" data-date="{{ p.date | date: '%s' }}" data-rating="{{ p.rating | default: 0 }}" data-country="{{ p.country | escape }}" data-director="{{ p.director | escape }}" data-genres="{{ p.genres | join: '|' | downcase | escape }}"{% if p.posters %} data-posters="{{ poster | thumb: 400 | relative_url }}{% for alt in p.posters %}|{{ alt | thumb: 400 | relative_url }}{% endfor %}"{% endif %}>
   <a class="card-link" href="{{ p.url | relative_url }}">
     <figure class="card-poster">
       {%- assign card_srcset = poster | thumb_srcset: "400,600" -%}
