@@ -2475,3 +2475,15 @@ footer span { width: 100%; }
   .signrow { margin-top: 30px; }
   .review .media { margin-top: 44px; }
 }
+
+/* Desktop header: a larger logo on wide screens and a quieter Random review button. Phones are unchanged. */
+@media (min-width: 821px) {
+  .masthead .dice {
+    background: none; color: var(--gold); box-shadow: none;
+    border: 1px solid #ffdf5399; padding: 10px 16px;
+  }
+  .masthead .dice:hover { background: none; color: var(--cream); border-color: var(--cream); }
+}
+@media (min-width: 1200px) {
+  .masthead .logo { width: min(40%, 470px); }
+}
