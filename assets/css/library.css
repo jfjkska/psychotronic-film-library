@@ -2157,14 +2157,6 @@ body:has(dialog[open]) {
 .media .screen img {
   inset: 0;
 }
-.nav-search {
-  display: flex;
-  gap: 8px;
-}
-.nav-search input {
-  max-width: 65vw;
-  padding: 6px;
-}
 .page-body {
   max-width: 760px;
   margin: auto;
