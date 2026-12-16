@@ -8,7 +8,7 @@ country: Spain / West Germany
 starring: "Ursula Buchfellner, Al Cliver, Antonio Mayans, Gisela Hahn, Werner Pochath"
 genres: [cannibal, video nasty, eurosleaze]
 rating: 1
-verdict: "Video waste of time"
+verdict: "Video waste"
 excerpt: >-
   A kidnapped model, an island, and a prowling naked cannibal devil. Banned in
   the UK as a video nasty and the worst Franco I have sat through.

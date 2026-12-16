@@ -9,7 +9,7 @@ genres: [sex comedy, british exploitation]
 watch:
   - label: "Dark Force Entertainment Blu-ray (US, uncut, double bill with Flossie)"
 rating: 4
-verdict: "Must see for fans"
+verdict: "Quick change"
 poster: /assets/img/posters/keep-it-up-jack.jpg
 excerpt: >-
   A quick-change artist inherits a redundant brothel from his dead Auntie and

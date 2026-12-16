@@ -8,7 +8,7 @@ country: Canada
 starring: "Brenda Vaccaro, Don Stroud, Chuck Shamata"
 genres: [home invasion, revenge, video nasty, exploitation]
 rating: 4
-verdict: "Banned, and it still bites"
+verdict: "Still bites"
 poster: /assets/img/posters/death-weekend.jpg
 trailer: Sv5A_rD88Nk
 excerpt: >-

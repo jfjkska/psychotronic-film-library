@@ -9,7 +9,7 @@ starring: "Jean-Loup Philippe, Annie Brilland, Natalie Perrey, Catherine Castel,
 music: "Didier William Lepauw"
 genres: [french horror, vampire, eurosleaze]
 rating: 3
-verdict: "Genius or plain bonkers"
+verdict: "Bonkers Rollin"
 trailer: Um1h2zQVQNg
 tracks:
   - title: "Didier William Lepauw – music from Lips of Blood"

@@ -11,7 +11,7 @@ genres: [sex comedy, british exploitation]
 watch:
   - label: "UK DVD"
 rating: 3
-verdict: "Exploitation curio"
+verdict: "London sleaze"
 poster: /assets/img/posters/cool-it-carol.jpg
 trailer: MfDbaJUCpOg
 tracks:

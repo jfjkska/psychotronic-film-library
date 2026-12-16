@@ -9,7 +9,7 @@ starring: "Linda Miller, Paula Sheppard, Brooke Shields, Mildred Clinton, Rudolp
 music: "Stephen Lawrence"
 genres: [american slasher, giallo-influenced, catholic horror]
 rating: 4
-verdict: "A genuine slasher gem"
+verdict: "Catholic guilt"
 poster: /assets/img/posters/alice-sweet-alice.jpg
 trailer: JOK-GMzWp2g
 tracks:

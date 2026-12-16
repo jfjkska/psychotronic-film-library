@@ -12,7 +12,7 @@ music: "Goblin"
 runtime: "94 min"
 genres: [eurosleaze, italian horror, gore, psycho horror]
 rating: 4
-verdict: "Grand guignol"
+verdict: "Stuffed!"
 poster: /assets/img/posters/beyond-the-darkness.jpg
 watch:
   - label: "88 Films Blu-ray (UK, 2017)"

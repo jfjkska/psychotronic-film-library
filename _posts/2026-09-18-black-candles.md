@@ -15,7 +15,7 @@ watch:
   - label: "Severin Films Blu-ray (US)"
   - label: "Code Red Blu-ray (US, earlier edition)"
 rating: 3
-verdict: "Eye-watering"
+verdict: "Mind the sabre"
 poster: /assets/img/posters/black-candles.jpg
 excerpt: >-
   Carol arrives in England to visit her sister-in-law after her brother's death

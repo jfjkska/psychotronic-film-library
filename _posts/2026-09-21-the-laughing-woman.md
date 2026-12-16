@@ -9,7 +9,7 @@ starring: "Philippe Leroy, Dagmar Lassander, Lorenza Guerrieri, Varo Soleri"
 music: "Stelvio Cipriani"
 genres: [psychosexual thriller, italian thriller, eurosleaze]
 rating: 4
-verdict: "Sexual one-upmanship"
+verdict: "Power games"
 trailer: 6DRUQ0f4dWs
 tracks:
   - title: "Stelvio Cipriani – Femina ridens (Opening Titles)"

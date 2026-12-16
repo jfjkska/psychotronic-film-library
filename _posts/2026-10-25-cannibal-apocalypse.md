@@ -10,7 +10,7 @@ music: "Alexander Blonksteiner"
 runtime: "96 min"
 genres: [cannibal, italian horror, video nasty]
 rating: 4
-verdict: "Tuck in"
+verdict: "Combat cannibals"
 poster: /assets/img/posters/cannibal-apocalypse.jpg
 trailer: bWXvvA4kNFE
 tracks:

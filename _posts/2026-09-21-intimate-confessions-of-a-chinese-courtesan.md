@@ -9,7 +9,7 @@ starring: "Lily Ho, Yueh Hua, Betty Pei Ti"
 music: "Chou Fu-liang"
 genres: [wuxia, erotic drama, hong kong exploitation]
 rating: 4
-verdict: "Revenge through love, not hate"
+verdict: "Deadly devotion"
 trailer: 8Slp6jdu2DA
 tracks:
   - title: "Chou Fu-liang – music from Intimate Confessions of a Chinese Courtesan"

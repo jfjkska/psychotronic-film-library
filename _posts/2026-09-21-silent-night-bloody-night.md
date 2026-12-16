@@ -10,7 +10,7 @@ music: "Gershon Kingsley"
 genres: [proto-slasher, american horror, arthouse]
 poster: /assets/img/posters/silent-night-bloody-night.jpg
 rating: 2
-verdict: "Muddled but influential"
+verdict: "Muddled slasher"
 trailer: LWbjF4GQUaI
 tracks:
   - title: "Gershon Kingsley – music from Silent Night, Bloody Night"

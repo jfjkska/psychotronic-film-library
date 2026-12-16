@@ -10,7 +10,7 @@ music: "David Shapiro"
 runtime: "88 min"
 genres: [post-apocalyptic, american exploitation, sci-fi]
 rating: 3
-verdict: "Eat lead, froggies"
+verdict: "Eat lead!"
 poster: /assets/img/posters/hell-comes-to-frogtown.jpg
 watch:
   - label: "Arrow Video Blu-ray (UK, Region B)"

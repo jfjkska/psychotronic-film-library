@@ -10,7 +10,7 @@ music: "Nick Zesses, Dino Fekaris"
 runtime: "91 min"
 genres: [blaxploitation, zombie, horror]
 rating: 4
-verdict: "Voodoo revenge hits the spot"
+verdict: "Voodoo payback"
 poster: /assets/img/posters/sugar-hill.jpg
 tmdb_poster: /paci5pHKUnalkFIeZ634JxrP0rB.jpg
 keep_alts: true

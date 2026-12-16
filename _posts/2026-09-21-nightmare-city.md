@@ -9,7 +9,7 @@ starring: "Hugo Stiglitz, Laura Trotter, Mel Ferrer, Francisco Rabal, Maria Rosa
 music: "Stelvio Cipriani"
 genres: [zombie, italian horror, exploitation]
 rating: 2
-verdict: "No sense of urgency"
+verdict: "Coffee break"
 trailer: xo5T_FNdqe0
 tracks:
   - title: "Stelvio Cipriani – the full Nightmare City soundtrack"

@@ -12,7 +12,7 @@ watch:
   - label: "Arrow Video Blu-ray (UK)"
   - label: "Scream Factory Collector's Edition Blu-ray (US)"
 rating: 1
-verdict: "Most hated"
+verdict: "Divine mess"
 poster: /assets/img/posters/exorcist-ii-the-heretic.jpg
 trailer: zmMYylgRe4s
 tracks:

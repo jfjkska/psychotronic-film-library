@@ -11,7 +11,7 @@ music: "De Wolfe"
 runtime: "92 min"
 genres: [sexploitation, anthology, british horror]
 rating: 3
-verdict: "Bizarre diversion"
+verdict: "Mummy knows best"
 poster: /assets/img/posters/secrets-of-sex.jpg
 fetch_posters: false
 posters: [/assets/img/posters/secrets-of-sex-alt-1.jpg]

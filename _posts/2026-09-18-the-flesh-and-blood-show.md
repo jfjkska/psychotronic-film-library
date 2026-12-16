@@ -11,7 +11,7 @@ watch:
   - label: "Kino Cult Blu-ray (US)"
   - label: "88 Films Pete Walker box set (UK)"
 rating: 3
-verdict: "Carnage and carnality"
+verdict: "Carnal carnage"
 poster: /assets/img/posters/the-flesh-and-blood-show.jpg
 trailer: m9zXQu8koRU
 tracks:

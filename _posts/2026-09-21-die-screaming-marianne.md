@@ -8,7 +8,7 @@ starring: "Susan George, Barry Evans, Christopher Sandford, Judy Huxtable, Leo G
 music: "Cyril Ornadel"
 genres: [british exploitation, thriller, crime]
 rating: 3
-verdict: "Walker without the punctuation"
+verdict: "Walker goes soft"
 trailer: Du-3OD4YMvs
 tracks:
   - title: "Cyril Ornadel – the opening titles"

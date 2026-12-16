@@ -9,7 +9,7 @@ starring: "Ann Michelle, Vicki Michelle, Patricia Haines, Neil Hallett, Keith Bu
 music: "Ted Dicks"
 genres: [british horror, occult horror, sexploitation]
 rating: 4
-verdict: "Brilliant in its crazy occult way"
+verdict: "British coven"
 poster: /assets/img/posters/the-virgin-witch.jpg
 trailer: MH02XCLBmFk
 tracks:

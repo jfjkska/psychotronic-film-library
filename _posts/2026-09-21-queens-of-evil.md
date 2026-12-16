@@ -9,7 +9,7 @@ starring: "Haydee Politoff, Silvia Monti, Ida Galli, Ray Lovelock, Gianni Santuc
 music: "Angelo Francesco Lavagnino"
 genres: [fantasy horror, eurosleaze, surreal]
 rating: 4
-verdict: "Surreally unique"
+verdict: "Satan in flares"
 trailer: hasjuDbaOUw
 tracks:
   - title: "Angelo Francesco Lavagnino – music from Queens of Evil"

@@ -11,7 +11,7 @@ music: "John Cameron"
 runtime: "91 min"
 genres: [british horror, occult horror, biker]
 rating: 5
-verdict: "Satanic frog masterpiece"
+verdict: "Satanic frogs"
 poster: /assets/img/posters/psychomania.jpg
 tmdb_poster: /698hIkRSMmZzY2trCADbgzvpVXx.jpg
 watch:

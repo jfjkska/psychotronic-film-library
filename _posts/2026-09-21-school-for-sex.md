@@ -7,7 +7,7 @@ country: UK
 starring: "Derek Aylward, Rose Alba, Hugh Latimer, Nosher Powell, Bob Andrews"
 genres: [sexploitation, british exploitation, sex comedy]
 rating: 1
-verdict: "Walker's own worst film"
+verdict: "Walker’s worst"
 trailer: Z7ecWoBLT9U
 excerpt: >-
   A fraudster lord sets up a finishing school to train young women as gold

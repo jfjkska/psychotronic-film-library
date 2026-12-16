@@ -9,7 +9,7 @@ starring: "Jean Sorel, Marisa Mell, Elsa Martinelli, Alberto de Mendoza, John Ir
 music: "Riz Ortolani"
 genres: [giallo, erotic thriller, italian crime]
 rating: 4
-verdict: "Fulci before the gore"
+verdict: "Early Fulci"
 trailer: QZsaaDqxGlI
 tracks:
   - title: "Riz Ortolani – Una sull'altra (main theme)"

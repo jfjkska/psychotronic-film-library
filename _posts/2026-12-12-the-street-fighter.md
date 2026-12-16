@@ -12,7 +12,7 @@ music: "Toshiaki Tsushima"
 runtime: "91 min"
 genres: [martial arts, japanese exploitation]
 rating: 4
-verdict: "Fight dirty"
+verdict: "Chiba unleashed"
 poster: /assets/img/posters/the-street-fighter.jpg
 watch:
   - label: "Arrow Video, The Street Fighter Trilogy Blu-ray (UK, 2023)"

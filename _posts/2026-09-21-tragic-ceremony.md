@@ -9,7 +9,7 @@ starring: "Camille Keaton, Tony Isbert, Maximo Valverde, Luciana Paluzzi, Luigi 
 music: "Stelvio Cipriani"
 genres: [occult horror, giallo, italian horror]
 rating: 3
-verdict: "Interesting if uneven"
+verdict: "Black mass"
 trailer: XXauEwo5_3E
 tracks:
   - title: "Stelvio Cipriani – music from Tragic Ceremony"

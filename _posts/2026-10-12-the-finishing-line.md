@@ -7,7 +7,7 @@ country: UK
 runtime: "21 min"
 genres: [public information film, short film]
 rating: 4
-verdict: "The railway is not the place for games"
+verdict: "Fatal sports day"
 poster: /assets/img/posters/the-finishing-line.jpg
 fetch_posters: false
 stills: [/assets/img/stills/the-finishing-line-1.jpg, /assets/img/stills/the-finishing-line-2.jpg, /assets/img/stills/the-finishing-line-3.jpg, /assets/img/stills/the-finishing-line-4.jpg]

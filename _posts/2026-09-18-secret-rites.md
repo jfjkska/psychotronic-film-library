@@ -12,7 +12,7 @@ watch:
   - label: "BFI Flipside dual format, paired with Legend of the Witches"
   - label: "BFI Player rental"
 rating: 4
-verdict: "Essential viewing"
+verdict: "Coven fever"
 poster: /assets/img/posters/secret-rites.jpg
 excerpt: >-
   A pseudo-documentary in ceremonial robes: sexploitation director Derek Ford

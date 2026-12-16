@@ -9,7 +9,7 @@ starring: "Udo Kier, Linda Hayden, Fiona Richmond, Patsy Smart, Karl Howman"
 music: "Steve Gray"
 genres: [british exploitation, sexploitation, thriller]
 rating: 3
-verdict: "Sleaze with a name cast"
+verdict: "Writer’s block"
 poster: /assets/img/posters/house-on-straw-hill.jpg
 trailer: gP3pOhWA6hg
 excerpt: >-

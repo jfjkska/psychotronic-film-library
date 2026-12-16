@@ -9,7 +9,7 @@ starring: "Mimsy Farmer, Maurizio Bonuglia, Mario Scaccia, Orazio Orlando, Donna
 music: "Nicola Piovani"
 genres: [giallo, psychological horror, italian horror]
 rating: 3
-verdict: "Of interest, not essential"
+verdict: "Occult muddle"
 trailer: xfz548IsnkQ
 tracks:
   - title: "Nicola Piovani - the full soundtrack"

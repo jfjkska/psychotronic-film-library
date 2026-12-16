@@ -13,7 +13,7 @@ runtime: "89 min"
 version: "a scratched print with faded colour"
 genres: [american horror, psycho horror, american exploitation]
 rating: 3
-verdict: "The inmates run the asylum"
+verdict: "Asylum antics"
 poster: /assets/img/posters/dont-look-in-the-basement.jpg
 watch:
   - label: "VCI / Code Red Blu-ray (US, 2018)"

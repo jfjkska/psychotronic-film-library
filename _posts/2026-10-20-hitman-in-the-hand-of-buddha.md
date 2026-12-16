@@ -7,7 +7,7 @@ country: Hong Kong / South Korea
 starring: "Hwang Jang-Lee, Fan Mei-sheng, Eddy Ko, Tino Wong"
 genres: [martial arts]
 rating: 3
-verdict: "Entertaining chop socky"
+verdict: "Hwang kicks off"
 poster: /assets/img/posters/hitman-in-the-hand-of-buddha.jpg
 fetch_posters: false
 keep_alts: true

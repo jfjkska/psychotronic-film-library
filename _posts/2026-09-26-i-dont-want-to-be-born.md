@@ -9,7 +9,7 @@ starring: "Joan Collins, Ralph Bates, Donald Pleasence, Eileen Atkins, Caroline 
 music: "Ron Grainer"
 genres: [british horror, possession horror, exploitation]
 rating: 3
-verdict: "Beware amorous dwarfs"
+verdict: "Hell baby"
 poster: /assets/img/posters/i-dont-want-to-be-born.jpg
 trailer: 6fZ7oZ8rPkk
 excerpt: >-

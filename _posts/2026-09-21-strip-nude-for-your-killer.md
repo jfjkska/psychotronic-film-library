@@ -9,7 +9,7 @@ starring: "Edwige Fenech, Nino Castelnuovo, Femi Benussi, Solvi Stubing, Erna Sc
 music: "Berto Pisano"
 genres: [giallo, sleaze, italian thriller]
 rating: 3
-verdict: "Unabashedly sadistic"
+verdict: "Pure sadism"
 trailer: M_BYFP3uxh4
 tracks:
   - title: "Berto Pisano – the opening titles"

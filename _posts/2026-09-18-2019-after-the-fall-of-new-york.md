@@ -12,7 +12,7 @@ watch:
   - label: "88 Films Blu-ray, Italian Collection no. 26 (UK)"
   - label: "Code Red Blu-ray (US)"
 rating: 3
-verdict: "Absurd and relentless"
+verdict: "Italian fallout"
 poster: /assets/img/posters/2019-after-the-fall-of-new-york.jpg
 trailer: OWFQA6tuiNQ
 tracks:

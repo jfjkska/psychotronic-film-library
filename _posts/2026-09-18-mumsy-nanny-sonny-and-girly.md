@@ -12,7 +12,7 @@ genres: [black comedy, british horror, cult]
 watch:
   - label: "Scorpion Releasing Blu-ray (US, limited run)"
 rating: 4
-verdict: "Sent to the angels"
+verdict: "Family values"
 poster: /assets/img/posters/mumsy-nanny-sonny-and-girly.jpg
 trailer: CWyDlFpo-SU
 tracks:

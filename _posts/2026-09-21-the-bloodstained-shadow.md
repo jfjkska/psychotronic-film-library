@@ -9,7 +9,7 @@ starring: "Lino Capolicchio, Stefania Casini, Craig Hill, Massimo Serato, Juliet
 music: "Stelvio Cipriani, performed by Goblin"
 genres: [giallo, italian thriller, mystery]
 rating: 4
-verdict: "A real giallo gem"
+verdict: "Venice bleeds"
 trailer: 4vuyP6xt_1s
 tracks:
   - title: "Stelvio Cipriani and Goblin – Incubi ricorrenti (opening titles)"

@@ -9,7 +9,7 @@ starring: "Sondra Locke, Colleen Camp, Seymour Cassel"
 music: "Jimmie Haskell"
 genres: [home invasion, psycho thriller, american exploitation]
 rating: 4
-verdict: "A forgotten gem"
+verdict: "Guests from hell"
 trailer: L38IwbXMmUw
 tracks:
   - title: "Jimmie Haskell – Death Game (soundtrack, part 1)"

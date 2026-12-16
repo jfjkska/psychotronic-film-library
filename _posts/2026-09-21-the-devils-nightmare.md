@@ -12,7 +12,7 @@ genres: [eurosleaze, occult horror, gothic]
 watch:
   - label: "Tubi (free, with ads)"
 rating: 4
-verdict: "A diamond in the rough"
+verdict: "Seven sins"
 trailer: hxF6QYqkkPM
 tracks:
   - title: "Alessandro Alessandroni – Devil's Nightmare (main titles)"

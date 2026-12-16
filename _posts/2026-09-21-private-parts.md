@@ -8,7 +8,7 @@ starring: "Ayn Ruymen, Lucille Benson, John Ventantonio, Laurie Main, Stanley Li
 music: "Hugo Friedhofer"
 genres: [psycho horror, exploitation, black comedy]
 rating: 3
-verdict: "Art house meets grindhouse"
+verdict: "Arthouse sleaze"
 trailer: cuLeNq3CCV4
 excerpt: >-
   Paul Bartel's debut, half art house study of gender expectation and half

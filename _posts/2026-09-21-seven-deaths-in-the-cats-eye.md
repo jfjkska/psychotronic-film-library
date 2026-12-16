@@ -10,7 +10,7 @@ music: "Riz Ortolani"
 genres: [giallo, gothic horror, period]
 poster: /assets/img/posters/seven-deaths-in-the-cats-eye.jpg
 rating: 4
-verdict: "Preposterous, and better for it"
+verdict: "Gothic catnip"
 trailer: GfeUBrrlubQ
 excerpt: >-
   A big ginger cat witnesses a Scottish family pile's body count, Serge

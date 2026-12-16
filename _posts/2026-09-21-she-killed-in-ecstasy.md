@@ -9,7 +9,7 @@ starring: "Soledad Miranda, Fred Williams, Howard Vernon, Ewa Stromberg, Paul Mu
 music: "Manfred Hubler, Siegfried Schwab"
 genres: [eurosleaze, revenge, erotic horror]
 rating: 4
-verdict: "Very nearly on target"
+verdict: "Vintage Franco"
 trailer: 2JH9AxmCo54
 tracks:
   - title: "Manfred Hubler and Siegfried Schwab – the opening titles and theme"

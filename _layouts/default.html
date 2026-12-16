@@ -4,10 +4,9 @@
   {% include head.html %}
 </head>
 <body class="{{ page.body_class | default: layout.body_class | default: 'page' }}">
-  <div class="grain" aria-hidden="true"></div>
   <a class="skip" href="#main">Skip to content</a>
   {% include header.html %}
-  <main id="main" class="wrap">
+  <main id="main">
     {{ content }}
   </main>
   {% include footer.html %}
