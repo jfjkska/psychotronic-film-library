@@ -33,6 +33,7 @@ imdb: tt0069390
 stills: [/assets/img/stills/all-the-colors-of-the-dark-1.jpg, /assets/img/stills/all-the-colors-of-the-dark-2.jpg, /assets/img/stills/all-the-colors-of-the-dark-3.jpg, /assets/img/stills/all-the-colors-of-the-dark-4.jpg]
 posters: [/assets/img/posters/all-the-colors-of-the-dark-alt-1.jpg, /assets/img/posters/all-the-colors-of-the-dark-alt-2.jpg, /assets/img/posters/all-the-colors-of-the-dark-alt-3.jpg, /assets/img/posters/all-the-colors-of-the-dark-alt-4.jpg]
 keep_alts: true
+image: /assets/img/cards/all-the-colors-of-the-dark.jpg
 ---
 
 All the Colours of the Dark aka They're Coming to Get You (1972). A Spanish/Italian giallo set in London and directed by the reliable Sergio Martino. Starring King and Queen of the genre, George Hilton and Edwige Fenech. Ably supported by other notable Italian notables: Nieves Navarro, Marina Malfatti and the always sinister Ivan Rassimov as the blue-eyed satanist stalker.
