@@ -25,7 +25,7 @@ excerpt: >-
   scored by Stelvio Cipriani.
 image: /assets/img/cards/whirlpool.jpg
 imdb: tt0065210
-stills: [/assets/img/stills/whirlpool-1.jpg, /assets/img/stills/whirlpool-2.jpg, /assets/img/stills/whirlpool-3.jpg, /assets/img/stills/whirlpool-4.jpg]
+stills: [/assets/img/stills/whirlpool-a6a428c2414d.jpg, /assets/img/stills/whirlpool-ab6ab1618f29.jpg, /assets/img/stills/whirlpool-3.jpg, /assets/img/stills/whirlpool-4.jpg, /assets/img/stills/whirlpool-05ab86d989b3.jpg, /assets/img/stills/whirlpool-f1fb28aa6be6.jpg, /assets/img/stills/whirlpool-1.jpg]
 tmdb_poster: /atym544B2nf0GWCxiAzljJdpD84.jpg
 posters: [/assets/img/posters/whirlpool-alt-1.jpg, /assets/img/posters/whirlpool-alt-2.jpg]
 ---

@@ -28,7 +28,8 @@ excerpt: >-
   Plenty of punch-ups and crash-helmeted henchmen.
 image: /assets/img/cards/hands-of-steel.jpg
 imdb: tt0091166
-stills: [/assets/img/stills/hands-of-steel-1.jpg, /assets/img/stills/hands-of-steel-2.jpg, /assets/img/stills/hands-of-steel-3.jpg, /assets/img/stills/hands-of-steel-4.jpg]
+stills: [/assets/img/stills/hands-of-steel-3.jpg, /assets/img/stills/hands-of-steel-96739fb289de.jpg, /assets/img/stills/hands-of-steel-eecbf9274712.jpg, /assets/img/stills/hands-of-steel-4.jpg, /assets/img/stills/hands-of-steel-4ba4558dfd47.jpg, /assets/img/stills/hands-of-steel-7113cee9915e.jpg]
+wide_art: [/assets/img/stills/hands-of-steel-1.jpg]
 tmdb_poster: /6A5L3i0HAqZUnXtJ5nJEUYWJsmm.jpg
 posters: [/assets/img/posters/hands-of-steel-alt-1.jpg, /assets/img/posters/hands-of-steel-alt-2.jpg, /assets/img/posters/hands-of-steel-alt-3.jpg]
 ---

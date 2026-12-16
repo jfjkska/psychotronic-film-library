@@ -2289,3 +2289,38 @@ footer {
     grid-template-columns: minmax(0, 30%) minmax(0, 1fr);
   }
 }
+
+/* Stills and soundtrack */
+.media {margin-top:22px}
+.media h2 {display:flex;align-items:center;gap:9px;font:15px Anton;letter-spacing:1px;text-transform:uppercase;color:var(--gold);text-shadow:none;margin:0 0 10px;white-space:nowrap}
+.media h2:after {content:'';flex:1;height:1px;background:#a24972}
+.media h2 span {order:2;color:var(--cream);font:14px 'Crimson Pro',serif;letter-spacing:0;text-transform:none;overflow:hidden;text-overflow:ellipsis;max-width:52%}
+.media .gallery {width:fit-content;max-width:100%;background:#120913;padding:10px 3px;position:relative;gap:4px}
+.media .gallery:before,.media .gallery:after {content:'';position:absolute;height:4px;left:4px;right:4px;top:3px;background:repeating-linear-gradient(90deg,#a67a8c 0 6px,transparent 6px 12px)}
+.media .gallery:after {top:auto;bottom:3px}
+.media .gallery a {width:min(22vw,150px);max-width:none}
+.media .gallery a[hidden] {display:none}
+.media .gallery img {width:100%;object-fit:cover}
+.media .player .caption {display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font:15px 'Crimson Pro',serif;margin:6px 0 0}
+#playback strong {display:block;text-align:left;margin-bottom:8px}
+.about-notes .tmdb-credit {font:15px/1.35 'Crimson Pro',serif;color:#ebd8df;margin-top:22px}
+.tmdb-credit img {width:92px;height:auto}
+.tmdb-credit p {margin:8px 0}
+.top-shelf-page .page-head h1 {font-size:clamp(24px,3vw,36px)}
+.top-shelf-page h2 .eye:not(.lit) {display:none}
+.top-shelf-page h2 .eyes {display:flex;margin:0;gap:5px}
+.top-shelf-page h2 .eye {width:23px}
+@media(max-width:650px){
+  .media .clips,.media .tracks {display:flex;gap:10px}
+  .media .score {margin:0}
+  .media .player {display:block;margin:0}
+  .media .screen {width:100%}
+  .media .face b {width:29px;height:29px;font-size:11px}
+  .media .player .caption {font-size:14px}
+  .suggestions .related {display:block}
+  .related .card .card-link {display:grid;grid-template-columns:64px 1fr;gap:14px;align-items:center;padding:11px 0;border:0;border-top:1px solid #98466c;background:none;box-shadow:none}
+  .related .card .inside {padding:0;background:none}
+  .related .badge,.related .director,.related .label {display:none}
+  .related .inside h3 {color:var(--cream);font-size:19px;margin:0}
+  .related .reason {color:#64ede5;margin:5px 0;font-size:13px}
+}

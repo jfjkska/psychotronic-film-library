@@ -12,7 +12,7 @@ poster: /assets/img/posters/hitman-in-the-hand-of-buddha.jpg
 fetch_posters: false
 keep_alts: true
 posters: [/assets/img/posters/hitman-in-the-hand-of-buddha-alt-1.jpg, /assets/img/posters/hitman-in-the-hand-of-buddha-alt-2.jpg]
-stills: [/assets/img/stills/hitman-in-the-hand-of-buddha-1.jpg, /assets/img/stills/hitman-in-the-hand-of-buddha-2.jpg, /assets/img/stills/hitman-in-the-hand-of-buddha-3.jpg, /assets/img/stills/hitman-in-the-hand-of-buddha-4.jpg]
+stills: [/assets/img/stills/hitman-in-the-hand-of-buddha-1.jpg, /assets/img/stills/hitman-in-the-hand-of-buddha-3.jpg, /assets/img/stills/hitman-in-the-hand-of-buddha-2.jpg, /assets/img/stills/hitman-in-the-hand-of-buddha-4.jpg]
 trailer: VqPDG9p-SL8
 image: /assets/img/cards/hitman-in-the-hand-of-buddha.jpg
 imdb: tt0187884

@@ -28,7 +28,8 @@ excerpt: >-
   relentless mondo docudrama. Not recommended viewing, but an important document
   of the form.
 imdb: tt0180396
-stills: [/assets/img/stills/goodbye-uncle-tom-1.jpg, /assets/img/stills/goodbye-uncle-tom-2.jpg, /assets/img/stills/goodbye-uncle-tom-3.jpg, /assets/img/stills/goodbye-uncle-tom-4.jpg]
+stills: [/assets/img/stills/goodbye-uncle-tom-3.jpg, /assets/img/stills/goodbye-uncle-tom-1.jpg, /assets/img/stills/goodbye-uncle-tom-4.jpg]
+wide_art: [/assets/img/stills/goodbye-uncle-tom-2.jpg]
 posters: [/assets/img/posters/goodbye-uncle-tom-alt-1.jpg, /assets/img/posters/goodbye-uncle-tom-alt-2.jpg, /assets/img/posters/goodbye-uncle-tom-alt-3.jpg]
 image: /assets/img/cards/goodbye-uncle-tom.jpg
 ---

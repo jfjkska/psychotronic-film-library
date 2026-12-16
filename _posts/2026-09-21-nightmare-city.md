@@ -18,7 +18,8 @@ excerpt: >-
   A plane full of radioactive, knife-wielding zombies lands and the city goes
   with it. Lenzi is no Fulci, but he does his best.
 imdb: tt0080931
-stills: [/assets/img/stills/nightmare-city-1.jpg, /assets/img/stills/nightmare-city-2.jpg, /assets/img/stills/nightmare-city-3.jpg, /assets/img/stills/nightmare-city-4.jpg]
+stills: [/assets/img/stills/nightmare-city-4.jpg, /assets/img/stills/nightmare-city-cca374e1bf30.jpg, /assets/img/stills/nightmare-city-155a2163a2fd.jpg, /assets/img/stills/nightmare-city-1.jpg, /assets/img/stills/nightmare-city-0713b603ca8a.jpg, /assets/img/stills/nightmare-city-a5a42ddc0082.jpg]
+wide_art: [/assets/img/stills/nightmare-city-2.jpg, /assets/img/stills/nightmare-city-3.jpg, /assets/img/stills/nightmare-city-9c8b495f1bb8.jpg]
 poster: /assets/img/posters/nightmare-city.jpg
 tmdb_poster: /jbOkO2kxxfISyBWPCSKsVJS0MFc.jpg
 posters: [/assets/img/posters/nightmare-city-alt-1.jpg, /assets/img/posters/nightmare-city-alt-2.jpg, /assets/img/posters/nightmare-city-alt-3.jpg]

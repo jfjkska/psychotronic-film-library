@@ -19,7 +19,7 @@ excerpt: >-
   and turns the cat and mouse game on its head. Groovy sets and a Cipriani
   score of psych, jazz and funk.
 imdb: tt0124621
-stills: [/assets/img/stills/the-laughing-woman-1.jpg, /assets/img/stills/the-laughing-woman-2.jpg, /assets/img/stills/the-laughing-woman-3.jpg, /assets/img/stills/the-laughing-woman-4.jpg]
+stills: [/assets/img/stills/the-laughing-woman-1.jpg, /assets/img/stills/the-laughing-woman-ddcccf668bef.jpg, /assets/img/stills/the-laughing-woman-602bff7c9215.jpg, /assets/img/stills/the-laughing-woman-2.jpg, /assets/img/stills/the-laughing-woman-7b62384d5123.jpg, /assets/img/stills/the-laughing-woman-3.jpg, /assets/img/stills/the-laughing-woman-df81be09c9e7.jpg]
 poster: /assets/img/posters/the-laughing-woman.jpg
 tmdb_poster: /cB8dGlml8leFGW6D32jU08d5343.jpg
 posters: [/assets/img/posters/the-laughing-woman-alt-1.jpg, /assets/img/posters/the-laughing-woman-alt-2.jpg, /assets/img/posters/the-laughing-woman-alt-3.jpg]

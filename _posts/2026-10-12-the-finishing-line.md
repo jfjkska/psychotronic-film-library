@@ -10,7 +10,7 @@ rating: 4
 verdict: "Fatal sports day"
 poster: /assets/img/posters/the-finishing-line.jpg
 fetch_posters: false
-stills: [/assets/img/stills/the-finishing-line-1.jpg, /assets/img/stills/the-finishing-line-2.jpg, /assets/img/stills/the-finishing-line-3.jpg, /assets/img/stills/the-finishing-line-4.jpg]
+stills: [/assets/img/stills/the-finishing-line-1.jpg, /assets/img/stills/the-finishing-line-2.jpg]
 imdb: tt1400509
 watch:
   - label: "BFI Player"

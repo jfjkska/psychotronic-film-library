@@ -15,7 +15,7 @@ poster: /assets/img/posters/horror-hospital.jpg
 fetch_posters: false
 keep_alts: true
 posters: [/assets/img/posters/horror-hospital-alt-1.jpg, /assets/img/posters/horror-hospital-alt-2.jpg, /assets/img/posters/horror-hospital-alt-3.jpg]
-stills: [/assets/img/stills/horror-hospital-1.jpg, /assets/img/stills/horror-hospital-2.jpg, /assets/img/stills/horror-hospital-3.jpg, /assets/img/stills/horror-hospital-4.jpg]
+stills: [/assets/img/stills/horror-hospital-1.jpg, /assets/img/stills/horror-hospital-f4d7a8bb8bbc.jpg, /assets/img/stills/horror-hospital-4.jpg, /assets/img/stills/horror-hospital-f77916e6021c.jpg, /assets/img/stills/horror-hospital-2.jpg, /assets/img/stills/horror-hospital-4df0af107ee4.jpg, /assets/img/stills/horror-hospital-3.jpg]
 imdb: tt0070190
 trailer: 4J5UNuqqMmc
 tracks:

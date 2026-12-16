@@ -24,7 +24,7 @@ excerpt: >-
   Rassimov's Satan in this Italian answer to The Exorcist. A messy mix of sexual
   repression and satanic possession, with a revelatory Stella Carnacina.
 imdb: tt0072147
-stills: [/assets/img/stills/enter-the-devil-1.jpg, /assets/img/stills/enter-the-devil-2.jpg, /assets/img/stills/enter-the-devil-3.jpg]
+stills: [/assets/img/stills/enter-the-devil-1.jpg, /assets/img/stills/enter-the-devil-3.jpg, /assets/img/stills/enter-the-devil-2.jpg]
 posters: [/assets/img/posters/enter-the-devil-alt-1.jpg, /assets/img/posters/enter-the-devil-alt-2.jpg, /assets/img/posters/enter-the-devil-alt-3.jpg]
 image: /assets/img/cards/enter-the-devil.jpg
 ---

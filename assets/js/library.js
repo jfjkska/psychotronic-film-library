@@ -246,6 +246,7 @@
       opener = btn;
       var old = playback.querySelector('iframe');
       if (old) old.remove();
+      playback.querySelector('strong').textContent = f.title.replace(/^Play /, '');
       playback.appendChild(f);
       playback.hidden = false;
       playback.scrollIntoView({block: 'nearest'});

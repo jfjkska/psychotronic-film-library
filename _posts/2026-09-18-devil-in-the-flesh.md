@@ -28,7 +28,8 @@ excerpt: >-
   in Catholic Italy, but hard to feel invested.
 image: /assets/img/cards/devil-in-the-flesh.jpg
 imdb: tt0064626
-stills: [/assets/img/stills/devil-in-the-flesh-1.jpg, /assets/img/stills/devil-in-the-flesh-2.jpg, /assets/img/stills/devil-in-the-flesh-3.jpg, /assets/img/stills/devil-in-the-flesh-4.jpg]
+stills: [/assets/img/stills/devil-in-the-flesh-4.jpg, /assets/img/stills/devil-in-the-flesh-8b833e08e43a.jpg, /assets/img/stills/devil-in-the-flesh-3.jpg, /assets/img/stills/devil-in-the-flesh-bd1b89de087f.jpg]
+wide_art: [/assets/img/stills/devil-in-the-flesh-1.jpg, /assets/img/stills/devil-in-the-flesh-2.jpg]
 tmdb_poster: /l4AavcWCszUxGXriYC0PT5oXU18.jpg
 posters: [/assets/img/posters/devil-in-the-flesh-alt-1.jpg, /assets/img/posters/devil-in-the-flesh-alt-2.jpg, /assets/img/posters/devil-in-the-flesh-alt-3.jpg]
 ---

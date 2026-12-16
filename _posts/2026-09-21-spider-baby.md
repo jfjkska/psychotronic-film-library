@@ -19,11 +19,12 @@ excerpt: >-
   of the family turns up wanting the estate. Jill Banner is unforgettable as
   Virginia.
 imdb: tt0058606
-stills: [/assets/img/stills/spider-baby-1.jpg, /assets/img/stills/spider-baby-2.jpg, /assets/img/stills/spider-baby-3.jpg, /assets/img/stills/spider-baby-4.jpg]
+stills: [/assets/img/stills/spider-baby-4.jpg, /assets/img/stills/spider-baby-ee8543b45200.jpg, /assets/img/stills/spider-baby-0ddff45af2b1.jpg, /assets/img/stills/spider-baby-1.jpg, /assets/img/stills/spider-baby-f4e9ca864323.jpg, /assets/img/stills/spider-baby-2.jpg, /assets/img/stills/spider-baby-3.jpg]
 poster: /assets/img/posters/spider-baby.jpg
 tmdb_poster: /pKKJsmTGt5MndLT8gBfl1pMp4fU.jpg
 posters: [/assets/img/posters/spider-baby-alt-1.jpg, /assets/img/posters/spider-baby-alt-2.jpg, /assets/img/posters/spider-baby-alt-3.jpg]
 image: /assets/img/cards/spider-baby.jpg
+wide_art: [/assets/img/stills/spider-baby-f5f945243062.jpg]
 ---
 
 Jack Hill's Spider Baby (1967) is an intriguing and strange film, with Lon

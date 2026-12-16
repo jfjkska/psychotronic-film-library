@@ -28,7 +28,8 @@ excerpt: >-
   and double-crossings across Milan, to a score that veers from lounge to
   freak-flute prog.
 imdb: tt0067429
-stills: [/assets/img/stills/milano-calibro-9-1.jpg, /assets/img/stills/milano-calibro-9-2.jpg, /assets/img/stills/milano-calibro-9-3.jpg, /assets/img/stills/milano-calibro-9-4.jpg]
+stills: [/assets/img/stills/milano-calibro-9-4.jpg, /assets/img/stills/milano-calibro-9-81420a3ba374.jpg, /assets/img/stills/milano-calibro-9-b7786c469555.jpg, /assets/img/stills/milano-calibro-9-3.jpg, /assets/img/stills/milano-calibro-9-9be72b67c335.jpg, /assets/img/stills/milano-calibro-9-ca12ae579d93.jpg]
+wide_art: [/assets/img/stills/milano-calibro-9-1.jpg, /assets/img/stills/milano-calibro-9-2.jpg]
 image: /assets/img/cards/milano-calibro-9.jpg
 posters: [/assets/img/posters/milano-calibro-9-alt-1.jpg, /assets/img/posters/milano-calibro-9-alt-2.jpg, /assets/img/posters/milano-calibro-9-alt-3.jpg]
 ---

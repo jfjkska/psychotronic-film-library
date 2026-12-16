@@ -10,7 +10,7 @@
   <nav class="primary" aria-label="Main">
     <a href="{{ '/' | relative_url }}" {% if page.url == '/' %}aria-current="page"{% endif %}>Reviews</a>
     <a href="{{ '/shelf/' | relative_url }}" {% if page.url == '/shelf/' %}aria-current="page"{% endif %}>Browse</a>
-    <a href="{{ '/top-shelf/' | relative_url }}" {% if page.url == '/top-shelf/' %}aria-current="page"{% endif %}>Highly Rated</a>
+    <a href="{{ '/top-shelf/' | relative_url }}" {% if page.url == '/top-shelf/' %}aria-current="page"{% endif %}>Top Rated</a>
     <a href="{{ '/about/' | relative_url }}" {% if page.url == '/about/' %}aria-current="page"{% endif %}>About</a>
   </nav>
   <button type="button" class="dice" data-dice title="Random review" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M2 5h4c6 0 6 14 12 14h4m-5-4 5 4-5 4M2 19h4c6 0 6-14 12-14h4m-5-4 5 4-5 4"/></svg><span>Random review</span></button>

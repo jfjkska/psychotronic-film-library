@@ -15,7 +15,8 @@ verdict: "Mummy knows best"
 poster: /assets/img/posters/secrets-of-sex.jpg
 fetch_posters: false
 posters: [/assets/img/posters/secrets-of-sex-alt-1.jpg]
-stills: [/assets/img/stills/secrets-of-sex-1.jpg, /assets/img/stills/secrets-of-sex-2.jpg, /assets/img/stills/secrets-of-sex-3.jpg, /assets/img/stills/secrets-of-sex-4.jpg]
+stills: [/assets/img/stills/secrets-of-sex-3.jpg, /assets/img/stills/secrets-of-sex-2.jpg, /assets/img/stills/secrets-of-sex-1.jpg]
+wide_art: [/assets/img/stills/secrets-of-sex-4.jpg]
 imdb: tt0066349
 watch:
   - label: "Synapse DVD via MVD (Region 1)"

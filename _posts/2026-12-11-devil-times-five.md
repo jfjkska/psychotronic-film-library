@@ -29,7 +29,8 @@ excerpt: >-
   chalet full of bickering adults. A nasty little killer-kids sleeper with
   no retribution in sight.
 imdb: tt0071413
-stills: [/assets/img/stills/devil-times-five-1.jpg, /assets/img/stills/devil-times-five-2.jpg, /assets/img/stills/devil-times-five-3.jpg, /assets/img/stills/devil-times-five-4.jpg]
+stills: [/assets/img/stills/devil-times-five-4.jpg, /assets/img/stills/devil-times-five-d1706b12bb56.jpg, /assets/img/stills/devil-times-five-2.jpg, /assets/img/stills/devil-times-five-18a4c977d48b.jpg, /assets/img/stills/devil-times-five-3.jpg]
+wide_art: [/assets/img/stills/devil-times-five-1.jpg]
 posters: [/assets/img/posters/devil-times-five-alt-1.jpg, /assets/img/posters/devil-times-five-alt-2.jpg, /assets/img/posters/devil-times-five-alt-3.jpg]
 image: /assets/img/cards/devil-times-five.jpg
 ---

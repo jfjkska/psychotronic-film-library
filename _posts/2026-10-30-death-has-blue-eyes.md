@@ -18,7 +18,8 @@ excerpt: >-
   from a shady organisation in Nico Mastorakis's debut: eurosleaze, buddy
   comedy, sci-fi horror and espionage thrown into one bubbling Greek pot.
 imdb: tt0236397
-stills: [/assets/img/stills/death-has-blue-eyes-1.jpg, /assets/img/stills/death-has-blue-eyes-2.jpg]
+stills: [/assets/img/stills/death-has-blue-eyes-1.jpg]
+wide_art: [/assets/img/stills/death-has-blue-eyes-2.jpg]
 tmdb_poster: /iaNNNZf4usMH1KRjRB5tzeaIiAD.jpg
 posters: [/assets/img/posters/death-has-blue-eyes-alt-1.jpg, /assets/img/posters/death-has-blue-eyes-alt-2.jpg]
 image: /assets/img/cards/death-has-blue-eyes.jpg

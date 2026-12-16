@@ -14,7 +14,7 @@ excerpt: >-
   diggers. That is really all there is to it. Walker called it his worst film
   and he was not wrong.
 imdb: tt0063564
-stills: [/assets/img/stills/school-for-sex-1.jpg, /assets/img/stills/school-for-sex-2.jpg, /assets/img/stills/school-for-sex-3.jpg, /assets/img/stills/school-for-sex-4.jpg]
+stills: [/assets/img/stills/school-for-sex-3.jpg, /assets/img/stills/school-for-sex-4.jpg, /assets/img/stills/school-for-sex-f0d1d2fab4ae.jpg, /assets/img/stills/school-for-sex-2.jpg, /assets/img/stills/school-for-sex-cdbd22d31eeb.jpg, /assets/img/stills/school-for-sex-1.jpg]
 poster: /assets/img/posters/school-for-sex.jpg
 tmdb_poster: /fEAoSzJ39DZS1K9WwXzWtjx8E3B.jpg
 posters: [/assets/img/posters/school-for-sex-alt-1.jpg]

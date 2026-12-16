@@ -19,7 +19,8 @@ excerpt: >-
   woodland outside Rome. Nobody is convinced, and even the Goblin music is
   borrowed from other films.
 imdb: tt0082559
-stills: [/assets/img/stills/zombie-creeping-flesh-1.jpg, /assets/img/stills/zombie-creeping-flesh-2.jpg, /assets/img/stills/zombie-creeping-flesh-3.jpg, /assets/img/stills/zombie-creeping-flesh-4.jpg]
+stills: [/assets/img/stills/zombie-creeping-flesh-956a081c94f3.jpg, /assets/img/stills/zombie-creeping-flesh-b42f3ead693c.jpg, /assets/img/stills/zombie-creeping-flesh-897eec3eca0c.jpg, /assets/img/stills/zombie-creeping-flesh-2e98a3ec104f.jpg, /assets/img/stills/zombie-creeping-flesh-1.jpg, /assets/img/stills/zombie-creeping-flesh-da84439f044b.jpg, /assets/img/stills/zombie-creeping-flesh-d10bf71d31fd.jpg]
+wide_art: [/assets/img/stills/zombie-creeping-flesh-2.jpg, /assets/img/stills/zombie-creeping-flesh-3.jpg]
 poster: /assets/img/posters/zombie-creeping-flesh.jpg
 tmdb_poster: /4EdvsD13dT5ksDCETpFYi4lgrqI.jpg
 posters: [/assets/img/posters/zombie-creeping-flesh-alt-1.jpg, /assets/img/posters/zombie-creeping-flesh-alt-2.jpg, /assets/img/posters/zombie-creeping-flesh-alt-3.jpg]

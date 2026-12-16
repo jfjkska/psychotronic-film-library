@@ -22,7 +22,7 @@ on:
         type: boolean
         default: false
       restills:
-        description: "Rebuild the gallery images (and the poster rows) even where a review already has them"
+        description: "Refresh numbered stills sheets without replacing published galleries"
         type: boolean
         default: false
       revariants:

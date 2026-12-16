@@ -16,7 +16,8 @@ poster: /assets/img/posters/turkey-shoot.jpg
 tmdb_poster: /837jSfdQYvhqToMPfAGdci6zszG.jpg
 keep_alts: true
 posters: [/assets/img/posters/turkey-shoot-alt-1.jpg, /assets/img/posters/turkey-shoot-alt-3.jpg]
-stills: [/assets/img/stills/turkey-shoot-1.jpg, /assets/img/stills/turkey-shoot-2.jpg, /assets/img/stills/turkey-shoot-3.jpg, /assets/img/stills/turkey-shoot-4.jpg, /assets/img/posters/turkey-shoot-alt-2.jpg]
+stills: [/assets/img/stills/turkey-shoot-1.jpg, /assets/img/stills/turkey-shoot-3fce772f7a3e.jpg, /assets/img/stills/turkey-shoot-3.jpg, /assets/img/stills/turkey-shoot-fae83ef3b3cc.jpg, /assets/img/stills/turkey-shoot-4.jpg]
+wide_art: [/assets/img/posters/turkey-shoot-alt-2.jpg]
 imdb: tt0082338
 trailer: cQ7Hb13GIhU
 tracks:

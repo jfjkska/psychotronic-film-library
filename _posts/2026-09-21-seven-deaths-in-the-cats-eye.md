@@ -17,7 +17,8 @@ excerpt: >-
   Gainsbourg is hilariously cast as a Scottish detective, and Riz Ortolani's
   score does the heavy lifting.
 imdb: tt0068415
-stills: [/assets/img/stills/seven-deaths-in-the-cats-eye-1.jpg, /assets/img/stills/seven-deaths-in-the-cats-eye-2.jpg, /assets/img/stills/seven-deaths-in-the-cats-eye-3.jpg, /assets/img/stills/seven-deaths-in-the-cats-eye-4.jpg]
+stills: [/assets/img/stills/seven-deaths-in-the-cats-eye-4.jpg, /assets/img/stills/seven-deaths-in-the-cats-eye-8fcb548c4231.jpg, /assets/img/stills/seven-deaths-in-the-cats-eye-80de5680702f.jpg]
+wide_art: [/assets/img/stills/seven-deaths-in-the-cats-eye-1.jpg, /assets/img/stills/seven-deaths-in-the-cats-eye-2.jpg, /assets/img/stills/seven-deaths-in-the-cats-eye-3.jpg]
 posters: [/assets/img/posters/seven-deaths-in-the-cats-eye-alt-1.jpg, /assets/img/posters/seven-deaths-in-the-cats-eye-alt-2.jpg, /assets/img/posters/seven-deaths-in-the-cats-eye-alt-3.jpg]
 image: /assets/img/cards/seven-deaths-in-the-cats-eye.jpg
 ---

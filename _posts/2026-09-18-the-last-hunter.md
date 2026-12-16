@@ -26,7 +26,8 @@ excerpt: >-
   seized as a video nasty. Highly recommended.
 image: /assets/img/cards/the-last-hunter.jpg
 imdb: tt0087594
-stills: [/assets/img/stills/the-last-hunter-1.jpg, /assets/img/stills/the-last-hunter-2.jpg, /assets/img/stills/the-last-hunter-3.jpg, /assets/img/stills/the-last-hunter-4.jpg]
+stills: [/assets/img/stills/the-last-hunter-4.jpg, /assets/img/stills/the-last-hunter-bc8efbef462e.jpg, /assets/img/stills/the-last-hunter-fe773f1e4ed7.jpg, /assets/img/stills/the-last-hunter-0b87c2f934ab.jpg]
+wide_art: [/assets/img/stills/the-last-hunter-1.jpg, /assets/img/stills/the-last-hunter-2.jpg, /assets/img/stills/the-last-hunter-3.jpg]
 tmdb_poster: /cfcXvcEkKwHmOXoUUDOO5ApK1pD.jpg
 posters: [/assets/img/posters/the-last-hunter-alt-1.jpg, /assets/img/posters/the-last-hunter-alt-2.jpg, /assets/img/posters/the-last-hunter-alt-3.jpg]
 ---

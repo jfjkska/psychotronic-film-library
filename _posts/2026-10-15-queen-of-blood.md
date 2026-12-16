@@ -14,7 +14,7 @@ verdict: "Cosmic curiosity"
 poster: /assets/img/posters/queen-of-blood.jpg
 fetch_posters: false
 posters: [/assets/img/posters/queen-of-blood-alt-1.jpg]
-stills: [/assets/img/stills/queen-of-blood-1.jpg, /assets/img/stills/queen-of-blood-2.jpg, /assets/img/stills/queen-of-blood-3.jpg, /assets/img/stills/queen-of-blood-4.jpg]
+stills: [/assets/img/stills/queen-of-blood-3.jpg, /assets/img/stills/queen-of-blood-64e14a40f9d9.jpg, /assets/img/stills/queen-of-blood-2.jpg, /assets/img/stills/queen-of-blood-7275b7093984.jpg, /assets/img/stills/queen-of-blood-1.jpg, /assets/img/stills/queen-of-blood-02ba4e4e0e78.jpg]
 imdb: tt0060877
 watch_guide: https://www.justwatch.com/uk/movie/queen-of-blood-1966
 trailer: tFmrynvag2A
@@ -28,6 +28,7 @@ excerpt: >-
   glowing eggs in her wake. Shoddy effects and slow stretches aside,
   Curtis Harrington's sci-fi horror is an interesting chapter in cosmic horror.
 image: /assets/img/cards/queen-of-blood.jpg
+wide_art: [/assets/img/stills/queen-of-blood-0134c762a35a.jpg]
 ---
 
 Queen of Blood (1966) was written and directed by Curtis Harrington. This

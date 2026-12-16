@@ -23,7 +23,8 @@ excerpt: >-
 imdb: tt0069464
 tmdb: 72153
 image: /assets/img/cards/the-virgin-witch.jpg
-stills: [/assets/img/stills/the-virgin-witch-1.jpg, /assets/img/stills/the-virgin-witch-2.jpg, /assets/img/stills/the-virgin-witch-3.jpg, /assets/img/stills/the-virgin-witch-4.jpg]
+stills: [/assets/img/stills/the-virgin-witch-4.jpg, /assets/img/stills/the-virgin-witch-58072eef4453.jpg, /assets/img/stills/the-virgin-witch-ecd70b46d775.jpg, /assets/img/stills/the-virgin-witch-2.jpg, /assets/img/stills/the-virgin-witch-3a8e268b5a35.jpg, /assets/img/stills/the-virgin-witch-97d37d58903a.jpg, /assets/img/stills/the-virgin-witch-76dc34880653.jpg]
+wide_art: [/assets/img/stills/the-virgin-witch-1.jpg]
 tmdb_poster: /i5rj2cZFI2RCYzPVtgCZ8HjeYtX.jpg
 posters: [/assets/img/posters/the-virgin-witch-alt-1.jpg, /assets/img/posters/the-virgin-witch-alt-2.jpg, /assets/img/posters/the-virgin-witch-alt-3.jpg]
 ---

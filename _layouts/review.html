@@ -52,38 +52,35 @@ body_class: review-page
       </details>
       <div class="desc review-body">{{ content }}</div>
       <p class="signature byline">Reviewed by <strong>{{ page.author | default: site.author }}</strong> · {{ page.date | date: "%-d %B %Y" }}</p>
-      {% if ranked.size > 0 %}
-        {% assign choice = ranked.first | split: '|' %}
-        {% assign pick = site.posts | where: 'url', choice[1] | first %}
-        <a class="next" href="{{ pick.url | relative_url }}">
-          <img src="{{ pick.poster | thumb: 400 | relative_url }}" loading="lazy" alt="">
-          <div><span class="label">Read next</span><h3>{{ pick.title | escape }} ({{ pick.year }})</h3><p class="reason">{{ choice[2] | escape }}</p></div><i>→</i>
-        </a>
-      {% endif %}
       <div class="media">
         {% if page.stills.size > 0 %}
-          <h2 id="stills">Film stills</h2>
+          {% assign frames = page.stills.size | at_most: 4 %}
+          {% assign extras = page.stills.size | minus: frames | plus: page.wide_art.size %}
+          <h2 id="stills">Film stills{% if extras > 0 %}<span>+{{ extras }} more</span>{% endif %}</h2>
           <div class="gallery">
             {% for st in page.stills %}
-              <a href="{{ st | relative_url }}" data-lightbox="stills"><img src="{{ st | relative_url }}" alt="{{ page.title | escape }} — still {{ forloop.index }}" loading="lazy"></a>
+              <a href="{{ st | relative_url }}" data-lightbox="stills" {% if forloop.index > 4 %}hidden{% endif %}><img src="{{ st | relative_url }}" alt="{{ page.title | escape }} — still {{ forloop.index }}" loading="lazy"></a>
+            {% endfor %}
+            {% for st in page.wide_art %}
+              <a hidden href="{{ st | relative_url }}" data-lightbox="stills"><img src="{{ st | relative_url }}" alt="{{ page.title | escape }} — artwork {{ forloop.index }}" loading="lazy"></a>
             {% endfor %}
           </div>
         {% endif %}
         <div class="clips">
           {% if page.trailer %}
             <section class="promo"><h2 id="trailer">Trailer</h2>
-              {% include player.html id=page.trailer title=page.title %}
+              {% include player.html id=page.trailer title=page.title caption="Watch trailer" %}
             </section>
           {% endif %}
           {% if page.tracks.size > 0 %}
-            <section class="score" id="score"><h2>From the score</h2>
+            <section class="score" id="score"><h2>From the score{% if page.music %}<span>{{ page.music | escape }}</span>{% endif %}</h2>
               <div class="tracks">
-                {% for t in page.tracks limit:2 %}{% include player.html id=t.youtube title=t.title %}{% endfor %}
+                {% for t in page.tracks limit:2 %}{% assign track = t.title | split: ' – ' | last | split: ' — ' | last %}{% include player.html id=t.youtube title=t.title caption=track %}{% endfor %}
               </div>
             </section>
           {% endif %}
         </div>
-        <div id="playback" hidden><button type="button">Close player ×</button></div>
+        <div id="playback" hidden><button type="button">Close player ×</button><strong></strong></div>
       </div>
       <div class="review-actions" data-share data-share-url="{{ page.url | absolute_url }}" data-share-title="{{ page.title | escape }}{% if page.year %} ({{ page.year }}){% endif %} review">
         <button type="button" class="chip" data-copy-link hidden>Copy link</button>

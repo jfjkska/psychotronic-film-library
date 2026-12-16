@@ -24,7 +24,7 @@ excerpt: >-
   Greek island in Joe D'Amato's video nasty. Gore pushed to its bloody extreme,
   and offal by the bucketload.
 imdb: tt0082479
-stills: [/assets/img/stills/anthropophagous-1.jpg, /assets/img/stills/anthropophagous-2.jpg, /assets/img/stills/anthropophagous-3.jpg, /assets/img/stills/anthropophagous-4.jpg]
+stills: [/assets/img/stills/anthropophagous-b542fb1bc692.jpg, /assets/img/stills/anthropophagous-9c13e33e0285.jpg, /assets/img/stills/anthropophagous-c05a2ad67c0d.jpg, /assets/img/stills/anthropophagous-1.jpg, /assets/img/stills/anthropophagous-9567749cfe32.jpg, /assets/img/stills/anthropophagous-c41d4ab80e6e.jpg, /assets/img/stills/anthropophagous-4.jpg]
 tmdb_poster: /4P6BWMGUPioHSZrFtKvMSH5kXv2.jpg
 posters: [/assets/img/posters/anthropophagous-alt-1.jpg, /assets/img/posters/anthropophagous-alt-2.jpg, /assets/img/posters/anthropophagous-alt-3.jpg]
 image: /assets/img/cards/anthropophagous.jpg
