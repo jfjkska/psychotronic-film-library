@@ -19,7 +19,8 @@ excerpt: >-
   along the way, and ends up on the same beach Rollin always ends up on. Lots
   of nudity, in all weathers.
 imdb: tt0073324
-stills: [/assets/img/stills/lips-of-blood-1.jpg, /assets/img/stills/lips-of-blood-2.jpg, /assets/img/stills/lips-of-blood-3.jpg, /assets/img/stills/lips-of-blood-4.jpg]
+stills: [/assets/img/stills/lips-of-blood-1.jpg, /assets/img/stills/lips-of-blood-dbc2c23bd756.jpg, /assets/img/stills/lips-of-blood-4.jpg, /assets/img/stills/lips-of-blood-68104ea819d5.jpg, /assets/img/stills/lips-of-blood-2.jpg, /assets/img/stills/lips-of-blood-b67b583abf61.jpg]
+wide_art: [/assets/img/stills/lips-of-blood-3.jpg]
 poster: /assets/img/posters/lips-of-blood.jpg
 tmdb_poster: /hAbczLjK3kmKyNvPH7LFf34ODMz.jpg
 posters: [/assets/img/posters/lips-of-blood-alt-1.jpg, /assets/img/posters/lips-of-blood-alt-2.jpg, /assets/img/posters/lips-of-blood-alt-3.jpg]

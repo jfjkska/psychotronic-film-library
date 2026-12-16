@@ -18,7 +18,8 @@ excerpt: >-
   twentieth birthday. Norman J. Warren throws in every satanic trope going and
   a preposterous twist that somehow works.
 imdb: tt0075164
-stills: [/assets/img/stills/satans-slave-1.jpg, /assets/img/stills/satans-slave-2.jpg, /assets/img/stills/satans-slave-3.jpg, /assets/img/stills/satans-slave-4.jpg]
+stills: [/assets/img/stills/satans-slave-2.jpg, /assets/img/stills/satans-slave-4.jpg, /assets/img/stills/satans-slave-bd755428c9f7.jpg, /assets/img/stills/satans-slave-3.jpg, /assets/img/stills/satans-slave-76c4b2e4df55.jpg]
+wide_art: [/assets/img/stills/satans-slave-1.jpg]
 poster: /assets/img/posters/satans-slave.jpg
 tmdb_poster: /oyXTmcc9WedFzdL2YiORU4sx69p.jpg
 posters: [/assets/img/posters/satans-slave-alt-1.jpg, /assets/img/posters/satans-slave-alt-2.jpg, /assets/img/posters/satans-slave-alt-3.jpg]

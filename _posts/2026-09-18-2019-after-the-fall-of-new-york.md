@@ -26,7 +26,8 @@ excerpt: >-
   woman back to Alaska so the good guys can repopulate from space.
 image: /assets/img/cards/2019-after-the-fall-of-new-york.jpg
 imdb: tt0085125
-stills: [/assets/img/stills/2019-after-the-fall-of-new-york-1.jpg, /assets/img/stills/2019-after-the-fall-of-new-york-2.jpg, /assets/img/stills/2019-after-the-fall-of-new-york-3.jpg, /assets/img/stills/2019-after-the-fall-of-new-york-4.jpg]
+stills: [/assets/img/stills/2019-after-the-fall-of-new-york-3.jpg, /assets/img/stills/2019-after-the-fall-of-new-york-0a676b9384a3.jpg, /assets/img/stills/2019-after-the-fall-of-new-york-a69c15d919d8.jpg, /assets/img/stills/2019-after-the-fall-of-new-york-2.jpg, /assets/img/stills/2019-after-the-fall-of-new-york-56a2bc93bd33.jpg, /assets/img/stills/2019-after-the-fall-of-new-york-2e544071978d.jpg]
+wide_art: [/assets/img/stills/2019-after-the-fall-of-new-york-1.jpg]
 posters: [/assets/img/posters/2019-after-the-fall-of-new-york-alt-1.jpg, /assets/img/posters/2019-after-the-fall-of-new-york-alt-2.jpg, /assets/img/posters/2019-after-the-fall-of-new-york-alt-3.jpg]
 ---
 

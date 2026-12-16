@@ -13,7 +13,8 @@ excerpt: >-
   A kidnapped model, an island, and a prowling naked cannibal devil. Banned in
   the UK as a video nasty and the worst Franco I have sat through.
 imdb: tt0080486
-stills: [/assets/img/stills/devil-hunter-1.jpg, /assets/img/stills/devil-hunter-2.jpg, /assets/img/stills/devil-hunter-3.jpg, /assets/img/stills/devil-hunter-4.jpg]
+stills: [/assets/img/stills/devil-hunter-3.jpg, /assets/img/stills/devil-hunter-016262078494.jpg, /assets/img/stills/devil-hunter-2.jpg, /assets/img/stills/devil-hunter-6e012e70c657.jpg, /assets/img/stills/devil-hunter-55b35c15f959.jpg]
+wide_art: [/assets/img/stills/devil-hunter-1.jpg, /assets/img/stills/devil-hunter-4.jpg]
 poster: /assets/img/posters/devil-hunter.jpg
 tmdb_poster: /bD0zC3e2UZ19iwEUVAkUjK2hyhA.jpg
 posters: [/assets/img/posters/devil-hunter-alt-1.jpg, /assets/img/posters/devil-hunter-alt-2.jpg, /assets/img/posters/devil-hunter-alt-3.jpg]

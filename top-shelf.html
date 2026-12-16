@@ -1,18 +1,18 @@
 ---
 layout: default
-title: Highly Rated
+title: Top Rated
 permalink: /top-shelf/
 body_class: top-shelf
 ---
 <section class="top-shelf-page">
   <header class="page-head">
-    <h1 class="display">Highly Rated</h1>
-  <p class="intro">Four- and five-eye reviews from Darren Evanson and guests.</p>
+    <h1 class="display">Top Rated</h1>
+
   </header>
   {% assign five = site.posts | where: "rating", 5 %}
   {% assign four = site.posts | where: "rating", 4 %}
   {% if five.size > 0 %}
-  <h2 class="rule">Five eyes</h2>
+  <h2 class="rule">{% include rating.html rating=5 %}</h2>
   <ul class="rack">{% for post in five %}{% assign reason = nil %}
     {% case post.slug %}
       {% when 'psychomania' %}{% assign reason = 'For undead bikers and British black humour.' %}
@@ -22,7 +22,7 @@ body_class: top-shelf
     {% include card.html post=post reason=reason %}{% endfor %}</ul>
   {% endif %}
   {% if four.size > 0 %}
-  <h2 class="rule">Four eyes</h2>
+  <h2 class="rule">{% include rating.html rating=4 %}</h2>
   <ul class="rack">{% for post in four %}{% include card.html post=post %}{% endfor %}</ul>
   {% endif %}
 </section>

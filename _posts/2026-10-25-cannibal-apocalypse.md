@@ -24,7 +24,8 @@ excerpt: >-
   Margheriti takes the cannibal film out of the jungle and onto the streets of
   Georgia. A messy, bizarre and bloody ride for those with a taste for it.
 imdb: tt0080379
-stills: [/assets/img/stills/cannibal-apocalypse-1.jpg, /assets/img/stills/cannibal-apocalypse-2.jpg, /assets/img/stills/cannibal-apocalypse-3.jpg, /assets/img/stills/cannibal-apocalypse-4.jpg]
+stills: [/assets/img/stills/cannibal-apocalypse-2.jpg, /assets/img/stills/cannibal-apocalypse-952f0f51c473.jpg, /assets/img/stills/cannibal-apocalypse-2a8318b387d1.jpg, /assets/img/stills/cannibal-apocalypse-3.jpg, /assets/img/stills/cannibal-apocalypse-0dbfb5fed9e9.jpg, /assets/img/stills/cannibal-apocalypse-4.jpg]
+wide_art: [/assets/img/stills/cannibal-apocalypse-1.jpg]
 fetch_posters: false
 keep_alts: true
 posters: [/assets/img/posters/cannibal-apocalypse-alt-1.jpg, /assets/img/posters/cannibal-apocalypse-alt-2.jpg, /assets/img/posters/cannibal-apocalypse-alt-3.jpg]

@@ -18,7 +18,7 @@ excerpt: >-
   A giallo in style but without the stalk and slash, all plotting and
   counter-plotting at a sun-drenched villa. One killing in the whole film.
 imdb: tt0067520
-stills: [/assets/img/stills/the-fox-with-the-velvet-tail-1.jpg, /assets/img/stills/the-fox-with-the-velvet-tail-2.jpg, /assets/img/stills/the-fox-with-the-velvet-tail-3.jpg, /assets/img/stills/the-fox-with-the-velvet-tail-4.jpg]
+stills: [/assets/img/stills/the-fox-with-the-velvet-tail-1.jpg, /assets/img/stills/the-fox-with-the-velvet-tail-d2ef7049f1ca.jpg, /assets/img/stills/the-fox-with-the-velvet-tail-2.jpg, /assets/img/stills/the-fox-with-the-velvet-tail-c1e3e5d30261.jpg, /assets/img/stills/the-fox-with-the-velvet-tail-00507b545ddc.jpg, /assets/img/stills/the-fox-with-the-velvet-tail-31cf8fc25c35.jpg, /assets/img/stills/the-fox-with-the-velvet-tail-74ccb45da659.jpg]
 poster: /assets/img/posters/the-fox-with-the-velvet-tail.jpg
 tmdb_poster: /83AVqazlvS77SXJsnTx7VJavvHl.jpg
 posters: [/assets/img/posters/the-fox-with-the-velvet-tail-alt-1.jpg, /assets/img/posters/the-fox-with-the-velvet-tail-alt-2.jpg, /assets/img/posters/the-fox-with-the-velvet-tail-alt-3.jpg]

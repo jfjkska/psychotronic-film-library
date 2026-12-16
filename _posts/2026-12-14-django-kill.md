@@ -33,7 +33,8 @@ excerpt: >-
   shelf: Tomas Milian as a betrayed bandit loose in a town of lynch mobs,
   golden bullets and boiling gold. Possibly the first acid western.
 imdb: tt0062082
-stills: [/assets/img/stills/django-kill-1.jpg, /assets/img/stills/django-kill-2.jpg, /assets/img/stills/django-kill-3.jpg, /assets/img/stills/django-kill-4.jpg]
+stills: [/assets/img/stills/django-kill-2.jpg, /assets/img/stills/django-kill-fa9551703305.jpg, /assets/img/stills/django-kill-4.jpg, /assets/img/stills/django-kill-faa24540fdaf.jpg, /assets/img/stills/django-kill-f0f375377558.jpg, /assets/img/stills/django-kill-3.jpg]
+wide_art: [/assets/img/stills/django-kill-1.jpg]
 posters: [/assets/img/posters/django-kill-alt-1.jpg, /assets/img/posters/django-kill-alt-2.jpg, /assets/img/posters/django-kill-alt-3.jpg]
 keep_alts: true
 image: /assets/img/cards/django-kill.jpg

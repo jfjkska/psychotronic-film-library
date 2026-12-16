@@ -15,7 +15,7 @@ poster: /assets/img/posters/sugar-hill.jpg
 tmdb_poster: /paci5pHKUnalkFIeZ634JxrP0rB.jpg
 keep_alts: true
 posters: [/assets/img/posters/sugar-hill-alt-1.jpg, /assets/img/posters/sugar-hill-alt-2.jpg]
-stills: [/assets/img/stills/sugar-hill-1.jpg, /assets/img/stills/sugar-hill-2.jpg, /assets/img/stills/sugar-hill-3.jpg, /assets/img/stills/sugar-hill-4.jpg]
+stills: [/assets/img/stills/sugar-hill-1.jpg, /assets/img/stills/sugar-hill-91eb051eb4d8.jpg, /assets/img/stills/sugar-hill-2.jpg, /assets/img/stills/sugar-hill-b16d5e41537c.jpg, /assets/img/stills/sugar-hill-4.jpg, /assets/img/stills/sugar-hill-8791d6095715.jpg]
 imdb: tt0072225
 trailer: pjSxal7RxWg
 tracks:

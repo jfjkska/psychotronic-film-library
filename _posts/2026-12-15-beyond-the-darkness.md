@@ -30,7 +30,7 @@ excerpt: >-
   not stay buried. Joe D'Amato's gloriously deranged grand guignol, scored by
   Goblin.
 imdb: tt0078916
-stills: [/assets/img/stills/beyond-the-darkness-1.jpg, /assets/img/stills/beyond-the-darkness-2.jpg, /assets/img/stills/beyond-the-darkness-3.jpg, /assets/img/stills/beyond-the-darkness-4.jpg]
+stills: [/assets/img/stills/beyond-the-darkness-4.jpg, /assets/img/stills/beyond-the-darkness-aca993d0c300.jpg, /assets/img/stills/beyond-the-darkness-b361d8c5fcfc.jpg, /assets/img/stills/beyond-the-darkness-3.jpg, /assets/img/stills/beyond-the-darkness-731b6b004d2f.jpg, /assets/img/stills/beyond-the-darkness-1.jpg]
 posters: [/assets/img/posters/beyond-the-darkness-alt-1.jpg, /assets/img/posters/beyond-the-darkness-alt-2.jpg, /assets/img/posters/beyond-the-darkness-alt-3.jpg]
 image: /assets/img/cards/beyond-the-darkness.jpg
 ---

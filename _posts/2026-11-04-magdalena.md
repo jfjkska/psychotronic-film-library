@@ -19,7 +19,7 @@ excerpt: >-
   girl is possessed by a demonic buzzing. The plot is thin, but Dagmar Hedrich
   plays innocent and evil with enthusiasm and aplomb.
 imdb: tt0071795
-stills: [/assets/img/stills/magdalena-1.jpg, /assets/img/stills/magdalena-2.jpg, /assets/img/stills/magdalena-3.jpg]
+stills: [/assets/img/stills/magdalena-1.jpg, /assets/img/stills/magdalena-8f16a51ac2f7.jpg, /assets/img/stills/magdalena-eb9d58627d5a.jpg, /assets/img/stills/magdalena-3.jpg, /assets/img/stills/magdalena-7a861c10a539.jpg]
 tmdb_poster: /lJVLTLeZuwmLoJnYmUykBnpr4Jk.jpg
 keep_alts: true
 posters: [/assets/img/posters/magdalena-alt-1.jpg, /assets/img/posters/magdalena-alt-2.jpg, /assets/img/posters/magdalena-alt-3.jpg]

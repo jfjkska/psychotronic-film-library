@@ -20,7 +20,8 @@ excerpt: >-
   slime that mutates into bug-eyed tentacled monsters. Shoot them and they
   multiply. Cheap, ridiculous, and impossible not to love.
 imdb: tt0064393
-stills: [/assets/img/stills/the-green-slime-1.jpg, /assets/img/stills/the-green-slime-2.jpg, /assets/img/stills/the-green-slime-3.jpg, /assets/img/stills/the-green-slime-4.jpg]
+stills: [/assets/img/stills/the-green-slime-2.jpg, /assets/img/stills/the-green-slime-cfb1fe03e147.jpg, /assets/img/stills/the-green-slime-0a8e584120a0.jpg, /assets/img/stills/the-green-slime-3.jpg, /assets/img/stills/the-green-slime-4.jpg, /assets/img/stills/the-green-slime-3fdd2c102079.jpg]
+wide_art: [/assets/img/stills/the-green-slime-1.jpg, /assets/img/stills/the-green-slime-e7cefa8fc0c9.jpg]
 tmdb_poster: /3MWnOwcLeySNqPtHpxqr7bJTZE5.jpg
 keep_alts: true                            # hand-picked alternates; the fetch must not rebuild them
 posters: [/assets/img/posters/the-green-slime-alt-1.jpg, /assets/img/posters/the-green-slime-alt-2.jpg, /assets/img/posters/the-green-slime-alt-3.jpg, /assets/img/posters/the-green-slime-alt-4.jpg]

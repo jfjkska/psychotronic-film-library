@@ -26,7 +26,7 @@ excerpt: >-
   its doctor has taken an axe in the back. A tiny-budget Texas shocker, sold
   on the back of Last House on the Left, that deserves a wider audience.
 imdb: tt0069994
-stills: [/assets/img/stills/dont-look-in-the-basement-1.jpg, /assets/img/stills/dont-look-in-the-basement-2.jpg, /assets/img/stills/dont-look-in-the-basement-3.jpg, /assets/img/stills/dont-look-in-the-basement-4.jpg]
+stills: [/assets/img/stills/dont-look-in-the-basement-1.jpg, /assets/img/stills/dont-look-in-the-basement-4.jpg, /assets/img/stills/dont-look-in-the-basement-05145a47e3a4.jpg, /assets/img/stills/dont-look-in-the-basement-2.jpg, /assets/img/stills/dont-look-in-the-basement-5ba491f145cf.jpg]
 posters: [/assets/img/posters/dont-look-in-the-basement-alt-1.jpg, /assets/img/posters/dont-look-in-the-basement-alt-2.jpg, /assets/img/posters/dont-look-in-the-basement-alt-3.jpg]
 keep_alts: true
 image: /assets/img/cards/dont-look-in-the-basement.jpg

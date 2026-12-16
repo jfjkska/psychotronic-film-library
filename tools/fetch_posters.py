@@ -13,6 +13,7 @@ https://www.themoviedb.org/settings/api).
 """
 import io, os, re, sys, json, glob, urllib.parse, urllib.request
 from PIL import Image
+from still_choices import prepare, select
 
 API = "https://api.themoviedb.org/3"
 IMG = "https://image.tmdb.org/t/p/original"
@@ -21,7 +22,7 @@ MIN_WIDTH = 1100   # a supplied poster is kept only when it is at least this wid
 FORCE = "--force" in sys.argv
 CANDIDATES = "--candidates" in sys.argv
 RESTILLS = "--restills" in sys.argv   # rebuild the stills strip even if a post has one
-REVARIANTS = "--revariants" in sys.argv or RESTILLS   # rebuild the row of other posters
+REVARIANTS = "--revariants" in sys.argv   # rebuild the row of other posters
 MAX_VARIANTS = 3
 ONLY = [a for a in sys.argv[1:] if not a.startswith("--")]
 
@@ -200,7 +201,7 @@ def set_field(text, fm, name, value):
     return "---\n" + fm2 + "\n---\n" + text.split("\n---\n", 1)[1], fm2
 
 def extras(slug, movie, path):
-    """Stills (up to 4 TMDB backdrops) and the IMDb id, added to the post."""
+    """Stills (approved picks only) and the IMDb id, added to the post."""
     text = open(path, encoding="utf-8").read()
     fm, _ = front_matter(text)
     changed_here = False
@@ -211,29 +212,23 @@ def extras(slug, movie, path):
                 text, fm = set_field(text, fm, "imdb", det["imdb_id"]); changed_here = True
         except Exception as e:
             print(f"  imdb {slug}: {e}")
-    if RESTILLS or not re.search(r"^stills:", fm, re.M):
-        try:
-            bds = (api(f"/movie/{movie['id']}/images").get("backdrops") or [])
-            bds.sort(key=lambda b: (b.get("vote_count", 0), b.get("vote_average", 0)), reverse=True)
-            paths, seen = [], []
-            os.makedirs("assets/img/stills", exist_ok=True)
-            for old in glob.glob(f"assets/img/stills/{slug}-*.jpg"): os.remove(old)
-            for b in bds[:10]:
-                if len(paths) == 4: break
-                im = Image.open(io.BytesIO(get(IMG + b["file_path"]))).convert("RGB")
-                # skip the same picture at another crop or scale
-                if any(looks_same(prev, im) for prev in seen): continue
-                seen.append(im)
-                w = min(1280, im.width)
-                im = im.resize((w, round(w * im.height / im.width)), Image.LANCZOS)
-                out = f"assets/img/stills/{slug}-{len(paths)+1}.jpg"
-                im.save(out, quality=82, optimize=True, progressive=True)
-                paths.append("/" + out)
-            if paths:
-                text, fm = set_field(text, fm, "stills", "[" + ", ".join(paths) + "]"); changed_here = True
-                print(f"stills {slug}: {len(paths)}")
-        except Exception as e:
-            print(f"  stills {slug}: {e}")
+    def download(size, image_path):
+        return get(f"https://image.tmdb.org/t/p/{size}{image_path}")
+
+    choices = field(fm, "still_picks")
+    if choices:
+        fields = {"stills": choices}
+        if field(fm, "art_picks"):
+            fields["wide_art"] = field(fm, "art_picks")
+        selected = select(slug, movie["id"], fields, download)
+        for key, files in selected.items():
+            text, fm = set_field(text, fm, key, "[" + ", ".join(files) + "]")
+        fm = re.sub(r"^(still_picks|art_picks):[^\n]*\n?", "", fm, flags=re.M)
+        text = "---\n" + fm.rstrip() + "\n---\n" + text.split("\n---\n", 1)[1]
+        changed_here = True
+    elif RESTILLS or (not re.search(r"^stills:", fm, re.M) and
+                      not os.path.exists(f"_poster_candidates/{slug}-stills.json")):
+        prepare(slug, movie["id"], api(f"/movie/{movie['id']}/images").get("backdrops") or [], download)
     if changed_here:
         open(path, "w", encoding="utf-8").write(text)
     return changed_here
@@ -264,7 +259,7 @@ for path in sorted(glob.glob("_posts/*.md")):
         try: w0, h0 = Image.open(current).size; ratio = w0 / h0
         except Exception: ratio = 1.0
     pinned = field(fm, "tmdb_poster")
-    need_extras = RESTILLS or REVARIANTS or not field(fm, "imdb") or not re.search(r"^stills:", fm, re.M) or not re.search(r"^posters:", fm, re.M) or not pinned
+    need_extras = field(fm, "still_picks") or RESTILLS or REVARIANTS or not field(fm, "imdb") or not re.search(r"^stills:", fm, re.M) or not re.search(r"^posters:", fm, re.M) or not pinned
     if width >= MIN_WIDTH and ratio < 0.8 and not FORCE and not pinned and not CANDIDATES and not need_extras:
         print(f"skip  {slug}: already {width}px wide"); continue
     skip_poster = width >= MIN_WIDTH and ratio < 0.8 and not FORCE and not pinned
@@ -284,6 +279,7 @@ for path in sorted(glob.glob("_posts/*.md")):
         if CANDIDATES:
             candidate_sheet(slug, movie); continue
         if extras(slug, movie, path): changed.append(slug + " (extras)")
+        if RESTILLS and not REVARIANTS and not FORCE: continue
         posters_all = all_posters(movie["id"])
         # A TMDB movie's own image gallery can carry a mis-tagged poster (wrong
         # film entirely). `tmdb_exclude:` names file_paths to never offer again,
@@ -340,10 +336,11 @@ for path in sorted(glob.glob("_posts/*.md")):
         print(f"fetch {slug}: {movie.get('title')} ({movie.get('release_date','')[:4]}) -> {w}px wide")
         changed.append(slug)
         # `keep_alts: true` marks a hand-picked alternates row the fetch must not rebuild
-        # (an explicit --revariants / --restills run still does).
+        # (an explicit --revariants run still does).
         keep_alts = field(fm, "keep_alts") in ("true", "yes", "1") and not REVARIANTS
         if not keep_alts and variants(slug, movie, path, im, posters_all, sent=sent): changed.append(slug + " (variants)")
     except Exception as e:
-        print(f"error {slug}: {e}")
+        print(f"::warning::Artwork failed for {slug}: {type(e).__name__}")
+        if field(fm, "still_picks"): sys.exit(f"Could not apply still choices for {slug}")
 
 print(f"\n{len(changed)} poster(s) updated: {', '.join(changed) or 'none'}")

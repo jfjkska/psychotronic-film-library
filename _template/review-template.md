@@ -17,6 +17,9 @@ genres: [giallo, horror]                    # one or more, in square brackets
 rating: 3                                   # 0 to 5 eyes (0 hides the rating)
 verdict: "Two-word verdict"                 # optional, stamped on the poster
 poster: /assets/img/posters/film-title.jpg  # optional, drop the image in that folder
+# Choose from the numbered stills sheet after the first artwork run.
+# still_picks: [3, 1, 2, 5, 6]
+# art_picks: [4]  # wide artwork goes last
 watch:                                      # optional: where it can be seen
   - label: "88 Films Blu-ray"
     url: https://example.com                # url is optional

@@ -110,9 +110,9 @@ doc.querySelector('.lightbox-close').click();
 assert.equal(dialog.open, false);
 assert.equal(doc.activeElement, poster, 'Focus returns to the opener');
 doc.querySelectorAll('[data-lightbox="stills"]')[2].click();
-assert(doc.querySelector('.lightbox-caption').textContent.includes('3 of 4'));
+assert(doc.querySelector('.lightbox-caption').textContent.includes('3 of 7'));
 dialog.dispatchEvent(new review.window.KeyboardEvent('keydown', { key: 'ArrowLeft', bubbles: true }));
-assert(doc.querySelector('.lightbox-caption').textContent.includes('2 of 4'));
+assert(doc.querySelector('.lightbox-caption').textContent.includes('2 of 7'));
 const img = doc.querySelector('.lightbox-image');
 function touchEvent(type, x, y) {
   const event = new review.window.Event(type);
@@ -120,9 +120,9 @@ function touchEvent(type, x, y) {
   img.dispatchEvent(event);
 }
 touchEvent('touchstart', 200, 100); touchEvent('touchend', 80, 105);
-assert(doc.querySelector('.lightbox-caption').textContent.includes('3 of 4'), 'Horizontal swipe advances');
+assert(doc.querySelector('.lightbox-caption').textContent.includes('3 of 7'), 'Horizontal swipe advances');
 touchEvent('touchstart', 200, 100); touchEvent('touchend', 195, 220);
-assert(doc.querySelector('.lightbox-caption').textContent.includes('3 of 4'), 'Vertical gestures do not change image');
+assert(doc.querySelector('.lightbox-caption').textContent.includes('3 of 7'), 'Vertical gestures do not change image');
 doc.querySelector('.lightbox-close').click();
 assert(!doc.documentElement.classList.contains('lightbox-open'));
 const connections = [...doc.querySelectorAll('.related .card')];
@@ -211,13 +211,21 @@ console.log(`PASS: ${total} reviews; search, combined filters, co-productions, s
 // Reader navigation, guest credit, inline media and title spelling.
 const colours = page('index.html', '?q=all+the+colours+of+the+dark').window.document;
 assert(colours.querySelector('.card:not([hidden]) a[href="/reviews/all-the-colors-of-the-dark/"]'));
-assert(colours.querySelector('.primary a[href="/top-shelf/"]').textContent.includes('Highly Rated'));
+assert(colours.querySelector('.primary a[href="/top-shelf/"]').textContent.includes('Top Rated'));
 const guest = page('reviews/django-kill/index.html').window.document;
 assert(guest.querySelector('.desc + .signature').textContent.includes('Mark Burnett'));
 const cannibal = page('reviews/cannibal-apocalypse/index.html').window.document;
 assert.equal(cannibal.querySelectorAll('#score [data-player]').length, 2);
-assert(cannibal.querySelector('.signature + .next'));
+assert(!cannibal.querySelector('.signature + .next'));
+assert(cannibal.querySelector('.signature + .media'));
 assert(cannibal.querySelector('.thumbs .alt'));
 const directory = page('shelf/index.html').window;
 directory.eval(fs.readFileSync(path.join(build,'assets/js/browse.js'),'utf8'));
 assert.equal(directory.document.querySelectorAll('#directory .list a').length,total);
+const wide = page('reviews/turkey-shoot/index.html').window.document;
+assert.equal(wide.querySelectorAll('.gallery a:not([hidden])').length,4);
+wide.querySelectorAll('.gallery a')[3].click();
+wide.querySelector('.lightbox-next').click();
+assert.match(wide.querySelector('.lightbox-caption').textContent,/still 5 · 5 of 6/);
+wide.querySelector('.lightbox-next').click();
+assert.match(wide.querySelector('.lightbox-caption').textContent,/artwork 1 · 6 of 6/);

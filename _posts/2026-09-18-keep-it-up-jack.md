@@ -17,7 +17,7 @@ excerpt: >-
   a champagne-soaked threesome and an a cappella chorus to remind him.
 image: /assets/img/cards/keep-it-up-jack.jpg
 imdb: tt0130808
-stills: [/assets/img/stills/keep-it-up-jack-1.jpg, /assets/img/stills/keep-it-up-jack-2.jpg, /assets/img/stills/keep-it-up-jack-3.jpg, /assets/img/stills/keep-it-up-jack-4.jpg]
+stills: [/assets/img/stills/keep-it-up-jack-3.jpg, /assets/img/stills/keep-it-up-jack-2.jpg, /assets/img/stills/keep-it-up-jack-1.jpg, /assets/img/stills/keep-it-up-jack-4.jpg, /assets/img/stills/keep-it-up-jack-cc4c4fbec29b.jpg]
 tmdb_poster: /iqcHsUsz7cj6OKR2AfnuCzxuyBR.jpg
 posters: [/assets/img/posters/keep-it-up-jack-alt-1.jpg, /assets/img/posters/keep-it-up-jack-alt-2.jpg]
 ---

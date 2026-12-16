@@ -21,7 +21,7 @@ excerpt: >-
   his house party. Slow, muddy, crumbling zombies, plentiful gore, and
   Peter Bark as a 25-year-old playing a child.
 imdb: tt0081248
-stills: [/assets/img/stills/burial-ground-1.jpg, /assets/img/stills/burial-ground-2.jpg, /assets/img/stills/burial-ground-3.jpg, /assets/img/stills/burial-ground-4.jpg]
+stills: [/assets/img/stills/burial-ground-2.jpg, /assets/img/stills/burial-ground-fa2b298bb590.jpg, /assets/img/stills/burial-ground-3e6e04c23bbc.jpg, /assets/img/stills/burial-ground-c153d7573d8c.jpg, /assets/img/stills/burial-ground-4.jpg, /assets/img/stills/burial-ground-1.jpg]
 tmdb_poster: /4FgFYrzmRrMdzEyDq1O09A4k4Vn.jpg
 keep_alts: true                            # hand-picked alternates; the fetch must not rebuild them
 posters: [/assets/img/posters/burial-ground-alt-1.jpg, /assets/img/posters/burial-ground-alt-2.jpg, /assets/img/posters/burial-ground-alt-3.jpg, /assets/img/posters/burial-ground-alt-4.jpg]

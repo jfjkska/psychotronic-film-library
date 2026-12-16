@@ -18,7 +18,8 @@ excerpt: >-
   chequebook as to Clarke's direction. Banned uncut for years; restored by
   Severin from two prints.
 imdb: tt0072960
-stills: [/assets/img/stills/house-on-straw-hill-1.jpg, /assets/img/stills/house-on-straw-hill-2.jpg, /assets/img/stills/house-on-straw-hill-3.jpg, /assets/img/stills/house-on-straw-hill-4.jpg]
+stills: [/assets/img/stills/house-on-straw-hill-4.jpg, /assets/img/stills/house-on-straw-hill-819fc2b9e2f8.jpg, /assets/img/stills/house-on-straw-hill-34daa391e85e.jpg, /assets/img/stills/house-on-straw-hill-6bb0acedf463.jpg, /assets/img/stills/house-on-straw-hill-2.jpg, /assets/img/stills/house-on-straw-hill-1a551967363f.jpg]
+wide_art: [/assets/img/stills/house-on-straw-hill-1.jpg]
 tmdb_poster: /7bEV13lR9QrVTpx7RVYk3ea1hkR.jpg
 posters: [/assets/img/posters/house-on-straw-hill-alt-1.jpg, /assets/img/posters/house-on-straw-hill-alt-2.jpg, /assets/img/posters/house-on-straw-hill-alt-3.jpg]
 image: /assets/img/cards/house-on-straw-hill.jpg

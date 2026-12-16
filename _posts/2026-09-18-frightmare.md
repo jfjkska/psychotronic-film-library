@@ -20,7 +20,8 @@ excerpt: >-
   Insanity, cannibalism, family strife and 1970s British fashion choices.
 image: /assets/img/cards/frightmare.jpg
 imdb: tt0071523
-stills: [/assets/img/stills/frightmare-1.jpg, /assets/img/stills/frightmare-2.jpg, /assets/img/stills/frightmare-3.jpg]
+stills: [/assets/img/stills/frightmare-3.jpg, /assets/img/stills/frightmare-ce8a02519f9f.jpg, /assets/img/stills/frightmare-93bdafa3e24d.jpg, /assets/img/stills/frightmare-47c6fc593f86.jpg, /assets/img/stills/frightmare-1.jpg, /assets/img/stills/frightmare-8ad465781734.jpg, /assets/img/stills/frightmare-a17417a76635.jpg]
+wide_art: [/assets/img/stills/frightmare-2.jpg]
 tmdb_poster: /3oave4IRYxELkje7fIqkYnS7IxV.jpg
 posters: [/assets/img/posters/frightmare-alt-1.jpg, /assets/img/posters/frightmare-alt-2.jpg, /assets/img/posters/frightmare-alt-3.jpg]
 ---

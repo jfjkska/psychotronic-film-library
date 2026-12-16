@@ -14,7 +14,8 @@ poster: /assets/img/posters/mark-of-the-witch.jpg
 fetch_posters: false
 keep_alts: true
 posters: [/assets/img/posters/mark-of-the-witch-alt-1.jpg, /assets/img/posters/mark-of-the-witch-alt-2.jpg]
-stills: [/assets/img/stills/mark-of-the-witch-1.jpg, /assets/img/stills/mark-of-the-witch-2.jpg, /assets/img/stills/mark-of-the-witch-3.jpg, /assets/img/stills/mark-of-the-witch-4.jpg]
+stills: [/assets/img/stills/mark-of-the-witch-f7e2fa225049.jpg, /assets/img/stills/mark-of-the-witch-0bb2920016ce.jpg, /assets/img/stills/mark-of-the-witch-1.jpg, /assets/img/stills/mark-of-the-witch-2.jpg, /assets/img/stills/mark-of-the-witch-56af1e04c433.jpg, /assets/img/stills/mark-of-the-witch-b3e45ffda823.jpg]
+wide_art: [/assets/img/stills/mark-of-the-witch-3.jpg, /assets/img/stills/mark-of-the-witch-4.jpg]
 imdb: tt0066058
 trailer: Ra6RqAv9mpM
 excerpt: >-

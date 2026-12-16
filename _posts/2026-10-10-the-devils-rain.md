@@ -15,7 +15,7 @@ poster: /assets/img/posters/the-devils-rain.jpg
 tmdb_poster: /855mdgEriehXBmjvG5n74CaAjTU.jpg
 keep_alts: true
 posters: [/assets/img/posters/the-devils-rain-alt-1.jpg, /assets/img/posters/the-devils-rain-alt-2.jpg, /assets/img/posters/the-devils-rain-alt-3.jpg]
-stills: [/assets/img/stills/the-devils-rain-1.jpg, /assets/img/stills/the-devils-rain-2.jpg, /assets/img/stills/the-devils-rain-3.jpg, /assets/img/stills/the-devils-rain-4.jpg]
+stills: [/assets/img/stills/the-devils-rain-2.jpg, /assets/img/stills/the-devils-rain-7c99e759c1d8.jpg, /assets/img/stills/the-devils-rain-b5b43e1da5e5.jpg, /assets/img/stills/the-devils-rain-3.jpg, /assets/img/stills/the-devils-rain-8b30f9a91afa.jpg, /assets/img/stills/the-devils-rain-c730417cbf48.jpg, /assets/img/stills/the-devils-rain-4.jpg]
 imdb: tt0072869
 trailer: qmfNafRfYwk
 tracks:

@@ -30,7 +30,8 @@ excerpt: >-
   heiress he was hired to kidnap. Eye gouging, skull crushing and the first
   US X rating for violence alone.
 imdb: tt0073756
-stills: [/assets/img/stills/the-street-fighter-1.jpg, /assets/img/stills/the-street-fighter-2.jpg, /assets/img/stills/the-street-fighter-3.jpg, /assets/img/stills/the-street-fighter-4.jpg]
+stills: [/assets/img/stills/the-street-fighter-4.jpg, /assets/img/stills/the-street-fighter-2515f836196b.jpg, /assets/img/stills/the-street-fighter-b360a2f225be.jpg, /assets/img/stills/the-street-fighter-149c30f877c0.jpg, /assets/img/stills/the-street-fighter-95a15faca81e.jpg, /assets/img/stills/the-street-fighter-7a9ebc587501.jpg, /assets/img/stills/the-street-fighter-1.jpg]
+wide_art: [/assets/img/stills/the-street-fighter-2.jpg, /assets/img/stills/the-street-fighter-3.jpg]
 posters: [/assets/img/posters/the-street-fighter-alt-1.jpg, /assets/img/posters/the-street-fighter-alt-2.jpg, /assets/img/posters/the-street-fighter-alt-3.jpg]
 image: /assets/img/cards/the-street-fighter.jpg
 ---

@@ -23,7 +23,7 @@ excerpt: >-
   Carol turns to sex work with Joe as pimp and manager.
 image: /assets/img/cards/cool-it-carol.jpg
 imdb: tt0065575
-stills: [/assets/img/stills/cool-it-carol-1.jpg, /assets/img/stills/cool-it-carol-2.jpg, /assets/img/stills/cool-it-carol-3.jpg]
+stills: [/assets/img/stills/cool-it-carol-1.jpg, /assets/img/stills/cool-it-carol-3.jpg, /assets/img/stills/cool-it-carol-2.jpg]
 tmdb_poster: /AtA3Fwck26BpX28YYOZyJlolkAU.jpg
 posters: [/assets/img/posters/cool-it-carol-alt-1.jpg, /assets/img/posters/cool-it-carol-alt-2.jpg]
 ---

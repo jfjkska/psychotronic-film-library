@@ -23,7 +23,8 @@ excerpt: >-
   disowned it. Watch out for the sabre scene.
 image: /assets/img/cards/black-candles.jpg
 imdb: tt0081432
-stills: [/assets/img/stills/black-candles-1.jpg, /assets/img/stills/black-candles-2.jpg, /assets/img/stills/black-candles-3.jpg, /assets/img/stills/black-candles-4.jpg]
+stills: [/assets/img/stills/black-candles-1.jpg, /assets/img/stills/black-candles-b1617abc9585.jpg, /assets/img/stills/black-candles-4.jpg, /assets/img/stills/black-candles-5c4a67137ed7.jpg, /assets/img/stills/black-candles-3.jpg]
+wide_art: [/assets/img/stills/black-candles-2.jpg, /assets/img/stills/black-candles-eb72eee44276.jpg]
 tmdb_poster: /7bxsUfuQ42OxpjAjtWs7u9gc1Wf.jpg
 posters: [/assets/img/posters/black-candles-alt-1.jpg]
 ---

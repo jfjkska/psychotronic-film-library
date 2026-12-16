@@ -52,11 +52,31 @@ video only loads from YouTube when a reader presses it.
 A `version:` line for the cut or copy you watched: "88 Films Blu-ray, uncut", "a worn
 ex-rental VHS", "the BBFC-cut TV print". Shows in the credits block.
 
-## Stills, links and share cards
+## Choosing stills
 
-These arrive by themselves within a minute or two of posting: a gallery of up to four images under the
-review, IMDb and Letterboxd links in the credits, and a share card so the link looks
-right when pasted into WhatsApp or X. Nothing to do.
+The artwork job prepares a numbered contact sheet in
+`_poster_candidates/<slug>-stills.jpg` when a review has no stills. The review
+can go up without a gallery. Only editorial selections appear on the page.
+Use the stills refresh option to request a fresh sheet for a particular slug.
+
+Check the film and year. Look for a face, a sense of place, a moment of tension
+and something distinctive about the film. Vary the framing, avoid spoilers and
+near-duplicates, and use fewer when the choices are poor. Check the mobile crops.
+
+Enter the numbers in display order in the review's front matter, for example
+
+```yaml
+still_picks: [3, 6, 1, 9, 2]
+art_picks: [4, 5]
+```
+
+The first four film frames appear in the strip. Further frames and then any
+wide artwork appear in the viewer. Omit art_picks to keep existing artwork.
+The artwork job saves the chosen files as stills and wide_art and removes the
+temporary picks. Direct lists of local image paths also work. Refreshing a sheet
+never replaces a published gallery. Check the result before signing off.
+
+IMDb links and share cards are generated separately.
 
 ## Where to watch
 

@@ -15,7 +15,7 @@ excerpt: >-
   exploitation trash, set in a respectable hotel where snooping leads to
   decapitation.
 imdb: tt0069124
-stills: [/assets/img/stills/private-parts-1.jpg, /assets/img/stills/private-parts-2.jpg, /assets/img/stills/private-parts-3.jpg, /assets/img/stills/private-parts-4.jpg]
+stills: [/assets/img/stills/private-parts-2.jpg, /assets/img/stills/private-parts-c03d13bd7580.jpg, /assets/img/stills/private-parts-4.jpg, /assets/img/stills/private-parts-8c04c9552927.jpg, /assets/img/stills/private-parts-4b0639ddece9.jpg, /assets/img/stills/private-parts-1.jpg, /assets/img/stills/private-parts-f861f333419c.jpg]
 poster: /assets/img/posters/private-parts.jpg
 tmdb_poster: /AlCjCjjct3VcQqtrK1nKZuevaWx.jpg
 posters: [/assets/img/posters/private-parts-alt-1.jpg, /assets/img/posters/private-parts-alt-2.jpg, /assets/img/posters/private-parts-alt-3.jpg]

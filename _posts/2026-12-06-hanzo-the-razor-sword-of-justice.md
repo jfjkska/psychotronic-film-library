@@ -29,7 +29,7 @@ excerpt: >-
   Shintaro Katsu is an Edo-period lawman both corrupt and incorruptible, in a
   wild ride of torture, booby traps and nail-hard Japanese funk.
 imdb: tt0068650
-stills: [/assets/img/stills/hanzo-the-razor-sword-of-justice-1.jpg, /assets/img/stills/hanzo-the-razor-sword-of-justice-2.jpg, /assets/img/stills/hanzo-the-razor-sword-of-justice-3.jpg, /assets/img/stills/hanzo-the-razor-sword-of-justice-4.jpg]
+stills: [/assets/img/stills/hanzo-the-razor-sword-of-justice-2.jpg, /assets/img/stills/hanzo-the-razor-sword-of-justice-4.jpg, /assets/img/stills/hanzo-the-razor-sword-of-justice-a0f78cd35731.jpg, /assets/img/stills/hanzo-the-razor-sword-of-justice-1.jpg, /assets/img/stills/hanzo-the-razor-sword-of-justice-a6bf5ecc7730.jpg]
 posters: [/assets/img/posters/hanzo-the-razor-sword-of-justice-alt-1.jpg]
 image: /assets/img/cards/hanzo-the-razor-sword-of-justice.jpg
 ---
