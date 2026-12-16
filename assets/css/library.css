@@ -2329,4 +2329,4 @@ footer {
 }
 
 /* What to watch next: desktop keeps the year sticker on the poster; phones show it as a gold kicker above the title. */
-.related .card-year {display:none}
+.card-year {display:none}
