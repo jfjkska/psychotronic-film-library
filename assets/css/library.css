@@ -2320,7 +2320,13 @@ footer {
   .suggestions .related {display:block}
   .related .card .card-link {display:grid;grid-template-columns:64px 1fr;gap:14px;align-items:center;padding:11px 0;border:0;border-top:1px solid #98466c;background:none;box-shadow:none}
   .related .card .inside {padding:0;background:none}
+  .related .card {background:none;border:0;box-shadow:none;padding:0}
+  .related .card:hover {transform:none;box-shadow:none}
   .related .badge,.related .director,.related .label {display:none}
+  .suggestions .related .card-year {display:block;margin:0 0 3px;font:13px/1.2 Anton,var(--poster),sans-serif;letter-spacing:.08em;color:var(--gold)}
   .related .inside h3 {color:var(--cream);font-size:19px;margin:0}
   .related .reason {color:#64ede5;margin:5px 0;font-size:13px}
 }
+
+/* What to watch next: desktop keeps the year sticker on the poster; phones show it as a gold kicker above the title. */
+.related .card-year {display:none}

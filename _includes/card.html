@@ -14,6 +14,7 @@
     </figure>
     <div class="card-text inside">
       {% if p.genres %}<p class="card-genre label">{{ p.genres | first }}</p>{% endif %}
+      {% if include.reason and p.year %}<p class="card-year">{{ p.year }}</p>{% endif %}
       <h3 class="card-title">{{ p.title }}</h3>
       {% if p.director %}<p class="card-dir director">{{ p.director }}</p>{% endif %}
       {% if include.reason %}<p class="card-reason reason">{{ include.reason | escape }}</p>{% endif %}
