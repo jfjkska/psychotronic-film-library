@@ -143,12 +143,30 @@ for (const slug of ['psychomania', 'the-bloodstained-shadow', 'queen-of-blood'])
     assert(titles(search).includes(filmTitle), `${slug}: ${link.textContent} search finds the review`);
     search.window.close();
   }
-  assert(film.querySelector('.review-actions [data-dice]'), `${slug}: random review sits at the foot`);
+  assert(film.querySelector('.signrow [data-share-toggle]'), `${slug}: Share sits beside the byline`);
+  assert(film.querySelector('.film-intro .intro-poster img'), `${slug}: lead poster beside the title on phones`);
   assert(!film.querySelector('.review-head [data-dice]'), `${slug}: no random link under the title`);
   assert(!film.querySelector('footer input[type="search"]'), 'No search box in review footers');
 }
-assert.equal(doc.querySelector('[data-copy-link]').hidden, false, 'Copy link is offered with JS');
-assert.equal(doc.querySelector('[data-native-share]').hidden, true, 'Share sheet only where navigator.share exists');
+const shareButton = doc.querySelector('[data-share-toggle]');
+assert.equal(shareButton.hidden, false, 'Share is offered with JS');
+assert.equal(doc.querySelector('#sharing').hidden, true, 'Share options start closed');
+shareButton.click();
+assert.equal(doc.querySelector('#sharing').hidden, false, 'Without a share sheet, Share opens Copy link and Email');
+assert.equal(shareButton.getAttribute('aria-expanded'), 'true');
+// ⟳ Posters cycles every card with alternatives and returns to the originals.
+const hdoc = home.window.document;
+reset(home);
+const cycle = hdoc.querySelector('[data-cycle-posters]');
+assert.equal(cycle.hidden, false, 'Posters button is shown with JS');
+const flipCard = [...hdoc.querySelectorAll('.card')].find(c => !c.hidden && c.dataset.posters);
+const flipImg = flipCard.querySelector('img'), firstSrc = flipImg.getAttribute('src');
+for (const u of flipCard.dataset.posters.split('|')) assert(fs.existsSync(path.join(build, decodeURI(u))), `Missing cycle poster ${u}`);
+cycle.click();
+assert.notEqual(flipImg.getAttribute('src'), firstSrc, 'Posters shows an alternative');
+assert(!flipImg.hasAttribute('srcset'), 'Alternative poster drops the original srcset');
+for (let i = 0; i < 12 && flipImg.getAttribute('src') !== firstSrc; i++) cycle.click();
+assert.equal(flipImg.getAttribute('src'), firstSrc, 'Posters comes back round to the originals');
 assert.equal(home.window.document.querySelectorAll('h1').length, 1, 'Homepage has one H1');
 assert.equal(home.window.document.querySelector('h1 .banner img').alt, 'Psychotronic Film Library', 'Homepage H1 is the banner, named by its alt text');
 assert.equal(home.window.document.querySelectorAll('input[type=search]').length, 1, 'Homepage keeps its own finder only');
@@ -213,11 +231,11 @@ const colours = page('index.html', '?q=all+the+colours+of+the+dark').window.docu
 assert(colours.querySelector('.card:not([hidden]) a[href="/reviews/all-the-colors-of-the-dark/"]'));
 assert(colours.querySelector('.primary a[href="/top-shelf/"]').textContent.includes('Top Rated'));
 const guest = page('reviews/django-kill/index.html').window.document;
-assert(guest.querySelector('.desc + .signature').textContent.includes('Mark Burnett'));
+assert(guest.querySelector('.desc + .signrow .signature').textContent.includes('Mark Burnett'));
 const cannibal = page('reviews/cannibal-apocalypse/index.html').window.document;
 assert.equal(cannibal.querySelectorAll('#score [data-player]').length, 2);
-assert(!cannibal.querySelector('.signature + .next'));
-assert(cannibal.querySelector('.signature + .media'));
+assert(!cannibal.querySelector('.signrow + .next, #sharing + .next'));
+assert(cannibal.querySelector('.signrow + #sharing + .media'));
 assert(cannibal.querySelector('.thumbs .alt'));
 const directory = page('shelf/index.html').window;
 directory.eval(fs.readFileSync(path.join(build,'assets/js/browse.js'),'utf8'));

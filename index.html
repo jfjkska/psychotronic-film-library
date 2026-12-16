@@ -3,40 +3,32 @@ layout: default
 body_class: home
 ---
 <section class="lobby">
-  <form class="finder" role="search" data-finder>
-    <div class="line">
-      <h2 class="latest">Latest reviews</h2>
-      <div class="tools">
-        <label><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l7 7"/></svg>
-        <input id="finder-q" type="search" name="q" aria-label="Search reviews" placeholder="Search films or people…" autocomplete="off" data-finder-input aria-controls="film-rack"></label>
-        <button type="button" class="filter" aria-label="Filter and sort" data-filter-toggle aria-expanded="false" aria-controls="finder-panel" hidden>
-          <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" aria-hidden="true"><path d="M1 6h5m4 0h13M1 18h13m4 0h5"/><circle cx="8" cy="6" r="2.5"/><circle cx="16" cy="18" r="2.5"/></svg>
-          <span>Filter &amp; sort<span data-filter-count hidden></span></span>
-        </button>
-      </div>
+  <form class="finder compact-home" role="search" data-finder>
+    <h2 class="latest sr-only">Latest reviews</h2>
+    <div class="tools">
+      <button type="button" class="filter" aria-label="Filters" data-filter-toggle aria-expanded="false" aria-controls="finder-panel" hidden><span>Filter<span data-filter-count hidden></span></span></button>
+      <div class="order"><span aria-hidden="true"><b data-sort-name>Sort</b> ▾</span><select name="sort" data-sort aria-label="Sort reviews"><option value="newest">Newest reviews</option><option value="rating">Highest rated</option><option value="title">Title A–Z</option><option value="year-asc">Oldest film</option><option value="year-desc">Newest film</option></select></div>
+      <button type="button" class="cycle" data-cycle-posters aria-label="Show alternative posters" hidden><span aria-hidden="true">⟳</span> Posters</button>
+      <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l7 7"/></svg>
+      <input id="finder-q" type="search" name="q" aria-label="Search reviews" placeholder="Search…" autocomplete="off" data-finder-input aria-controls="film-rack"></label>
     </div>
     <div class="finder-panel" id="finder-panel">
-    <div class="panel" data-finder-controls hidden>
-      <label>Genre<select name="genre" data-genre-select><option value="">All genres</option>
+    <div class="panel" data-finder-controls>
+      <label>Genre<select name="genre" data-genre-select><option value="">Any genre</option>
       {%- assign all_genres = "" | split: "" -%}
       {%- for post in site.posts -%}{%- for g in post.genres -%}{%- assign all_genres = all_genres | push: g -%}{%- endfor -%}{%- endfor -%}
       {%- assign uniq_genres = all_genres | uniq | sort_natural -%}
       {% for g in uniq_genres %}<option value="{{ g | downcase | escape }}">{{ g }}</option>{% endfor %}
       </select></label>
-      <label>Decade<select name="decade" data-decade><option value="">All decades</option></select></label>
-      <label>Country<select name="country" data-country><option value="">All countries</option></select></label>
-      <label>Rating<select name="rating" data-rating><option value="">Any rating</option><option value="3">3–5 eyes</option><option value="4">4–5 eyes</option><option value="5">5 eyes</option></select></label>
-      <label>Sort by<select name="sort" data-sort><option value="newest">Newest reviews</option><option value="rating">Highest rated</option><option value="title">Title A–Z</option><option value="year-asc">Oldest films</option><option value="year-desc">Newest films</option></select></label>
+      <label>Decade<select name="decade" data-decade><option value="">Any decade</option></select></label>
+      <label>Country<select name="country" data-country><option value="">Any country</option></select></label>
+      <label>Rating<select name="rating" data-rating><option value="">Any rating</option><option value="5">5 eyes</option><option value="4">4+ eyes</option><option value="3">3+ eyes</option></select></label>
     </div>
     </div>
-    <div class="chips" data-finder-summary hidden>
-      <div class="quick-links">
-        {% assign quick = 'giallo|british horror|eurosleaze|crime|sci-fi' | split: '|' %}
-        {% for tag in quick %}<a href="/?genre={{ tag | uri_escape }}">{{ tag | replace: "sci-fi", "science fiction" }}</a>{% endfor %}
-      </div>
+    <div class="chips genres" data-finder-summary hidden>
       <div class="chosen"></div>
       <button type="button" data-reset-finder hidden>Clear all</button>
-      <span class="small"><span role="status" aria-live="polite" data-result-count></span> · <a href="/shelf/#a-to-z">A–Z</a></span>
+      <span class="small"><span role="status" aria-live="polite" data-result-count></span></span>
     </div>
   </form>
 
@@ -48,8 +40,8 @@ body_class: home
   <template data-more-cards>{% for post in site.posts offset: batch %}{% include card.html post=post %}{% endfor %}</template>
   <p class="empty" data-empty hidden>Nothing on the shelf matches that. Try another word.</p>
   <div class="rack-more">
-    <button type="button" class="extra" data-show-more hidden>Show more reviews</button>
-    <p><a href="{{ '/shelf/' | relative_url }}#a-to-z">Browse all {{ site.posts | size }} reviews A–Z</a></p>
+    <button type="button" class="extra" data-show-more hidden>More reviews ↓</button>
+    <p data-nojs-browse><a href="{{ '/shelf/' | relative_url }}#a-to-z">Browse all {{ site.posts | size }} reviews A–Z</a></p>
   </div>
 </section>
 

@@ -80,7 +80,32 @@
   addOptions(decade, decades.sort(), function (d) { return d + 's'; });
   addOptions(country, nations.sort(function (a, b) { return a.localeCompare(b); }));
   finder.querySelector('[data-finder-controls]').hidden = false;
-  document.querySelector('[data-finder-summary]').hidden = false;
+
+  // ⟳ Posters: each tap moves every visible card on to its next poster; after the last set all go back to the originals.
+  var cycleButton = finder.querySelector('[data-cycle-posters]');
+  var artRound = 0;
+  var cyclePosters = cycleButton && function (advance) {
+    var visible = Array.prototype.filter.call(rack.querySelectorAll('.card'), function (c) { return !c.hidden; });
+    var sets = visible.map(function (c) { return c.dataset.posters ? c.dataset.posters.split('|') : []; });
+    var rounds = Math.max.apply(null, [1].concat(sets.map(function (a) { return a.length; })));
+    if (advance) artRound = (artRound + 1) % rounds; else if (artRound >= rounds) artRound = 0;
+    visible.forEach(function (card, i) {
+      var art = sets[i], img = card.querySelector('img');
+      if (!img || art.length < 2) return;
+      if (!img.dataset.srcset && img.getAttribute('srcset')) img.dataset.srcset = img.getAttribute('srcset');
+      var n = artRound ? 1 + (artRound - 1) % (art.length - 1) : 0;
+      if (n) { img.removeAttribute('srcset'); img.src = art[n]; }
+      else { img.src = art[0]; if (img.dataset.srcset) img.setAttribute('srcset', img.dataset.srcset); }
+    });
+    cycleButton.disabled = rounds < 2;
+    cycleButton.setAttribute('aria-label', artRound + 1 === rounds ? 'Show original posters' : 'Show alternative posters');
+  };
+  if (cycleButton) {
+    cycleButton.hidden = false;
+    cycleButton.addEventListener('click', function () { cyclePosters(true); });
+  }
+  var noJsBrowse = document.querySelector('[data-nojs-browse]');
+  if (noJsBrowse) noJsBrowse.hidden = true;
 
   function browsing() {
     return !(input.value.trim() || genre || decade.value || country.value || rating.value);
@@ -121,12 +146,14 @@
     var filtered = !browsing();
     var heading = finder.querySelector('.latest');
     heading.textContent = filtered ? 'Search results' : sort.value === 'newest' ? 'Latest reviews' : 'All reviews';
-    count.textContent = (filtered ? shown + ' of ' : '') + cards.length + ' reviews';
-    finder.querySelector('.quick-links').hidden = filtered || sort.value !== 'newest';
+    count.textContent = shown + (shown === 1 ? ' review' : ' reviews');
+    var sortName = finder.querySelector('[data-sort-name]');
+    if (sortName) sortName.textContent = { rating: 'Rating', title: 'A–Z', 'year-asc': 'Oldest', 'year-desc': 'Newest' }[sort.value] || 'Sort';
+    document.querySelector('[data-finder-summary]').hidden = !filtered;
     var chosen = finder.querySelector('.chosen');
     chosen.replaceChildren();
-    [input, genreSelect, decade, country, rating, sort].forEach(function (field) {
-      if (!field.value || (field === sort && field.value === 'newest')) return;
+    [input, genreSelect, decade, country, rating].forEach(function (field) {
+      if (!field.value) return;
       var chip = document.createElement('button');
       chip.type = 'button';
       chip.className = 'active';
@@ -149,11 +176,12 @@
       }));
     } else delete random.dataset.matches;
     if (filterCount) {
-      var active = [genre, decade.value, country.value, rating.value, sort.value !== 'newest'].filter(Boolean).length;
+      var active = [genre, decade.value, country.value, rating.value].filter(Boolean).length;
       filterCount.textContent = active ? ' (' + active + ')' : '';
       filterCount.hidden = active === 0;
     }
-    reset.hidden = !(input.value || genre || decade.value || country.value || rating.value || sort.value !== 'newest');
+    reset.hidden = true;
+    if (cyclePosters) cyclePosters(false);
     if (updateURL) {
       var url = new URL(location.href);
       var values = { q: input.value.trim(), genre: genre, decade: decade.value, country: country.value, rating: rating.value, sort: sort.value === 'newest' ? '' : sort.value };
@@ -282,6 +310,9 @@
   var artLabel = document.querySelector('[data-open-poster]');
   artLabel.addEventListener('click', function (e) {
     e.preventDefault();
+    var intro = document.querySelector('.intro-poster');
+    var firstAlt = row && row.querySelectorAll('.alt')[1];
+    if (intro && intro.getClientRects().length && firstAlt) { firstAlt.click(); return; }
     document.querySelector('[data-poster-enlarge]').click();
   });
   if (!row) return;
@@ -378,16 +409,15 @@
 // Share a review: copy its link, or open the device's share sheet where there is one.
 (function () {
   var box = document.querySelector('[data-share]');
-  if (!box) return;
+  var toggle = document.querySelector('[data-share-toggle]');
+  if (!box || !toggle) return;
   var url = box.getAttribute('data-share-url') || location.href;
   var title = box.getAttribute('data-share-title') || document.title;
   var status = box.querySelector('[data-share-status]');
   var copy = box.querySelector('[data-copy-link]');
-  var share = box.querySelector('[data-native-share]');
-  function say(text) {
-    status.textContent = text;
-    clearTimeout(say.t);
-    say.t = setTimeout(function () { status.textContent = ''; }, 3000);
+  function open(show) {
+    box.hidden = !show;
+    toggle.setAttribute('aria-expanded', String(show));
   }
   function fallbackCopy() {
     var field = document.createElement('textarea');
@@ -397,20 +427,21 @@
     var ok = false;
     try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
     document.body.removeChild(field);
-    say(ok ? 'Link copied' : 'Copy this link: ' + url);
+    if (ok) copy.textContent = 'Copied ✓'; else status.textContent = url;
   }
-  copy.hidden = false;
+  toggle.hidden = false;
+  toggle.addEventListener('click', function () {
+    if (typeof navigator.share === 'function') {
+      navigator.share({ title: title, url: url }).catch(function (e) { if (e && e.name !== 'AbortError') open(true); });
+      return;
+    }
+    open(box.hidden);
+  });
   copy.addEventListener('click', function () {
     if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(url).then(function () { say('Link copied'); }, fallbackCopy);
+      navigator.clipboard.writeText(url).then(function () { copy.textContent = 'Copied ✓'; }, fallbackCopy);
     } else fallbackCopy();
   });
-  if (typeof navigator.share === 'function') {
-    share.hidden = false;
-    share.addEventListener('click', function () {
-      navigator.share({ title: title, url: url }).catch(function () {});
-    });
-  }
 })();
 
 // Keep the route back to a filtered list when arriving from the library.
@@ -419,8 +450,20 @@
   if (!back || !document.referrer) return;
   var from = new URL(document.referrer);
   if (from.origin !== location.origin) return;
-  var labels = { '/shelf/': 'Browse', '/top-shelf/': 'Highly Rated', '/': from.search ? 'Search results' : 'All reviews' };
+  var labels = { '/shelf/': 'Browse', '/top-shelf/': 'Top Rated', '/': from.search ? 'Search results' : 'Library' };
   if (!labels[from.pathname]) return;
   back.href = from.href;
   back.textContent = '← ' + labels[from.pathname];
+})();
+
+// "Stills" opens the gallery viewer on the first still, as in the mockup; without JS it scrolls to the strip.
+(function () {
+  var jump = document.querySelector('[data-jump-stills]');
+  var first = document.querySelector('[data-lightbox="stills"]');
+  if (!jump || !first || typeof HTMLDialogElement !== 'function') return;
+  jump.addEventListener('click', function (event) {
+    if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    first.click();
+  });
 })();

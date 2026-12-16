@@ -3,7 +3,7 @@
 
 Cards show posters about 200-300px wide; the full files are 900px+ and
 280-580 KB. This writes assets/img/thumbs/posters/<name>-400.webp and
--600.webp for every main poster, a 160px copy of each alternate poster
+-600.webp for every main poster, a 160px and 400px copy of each alternate poster
 (they appear as 56px buttons on the review page), plus banner sizes.
 The full-size originals stay for the review page and the lightbox.
 _plugins/thumbs.rb only uses a thumbnail that exists, so a review whose
@@ -17,7 +17,7 @@ from PIL import Image
 
 FORCE = "--force" in sys.argv
 POSTER_WIDTHS = (400, 600)
-ALT_WIDTHS = (160,)
+ALT_WIDTHS = (160, 400)
 BANNER_WIDTHS = (440, 880, 1680)
 OUT = "assets/img/thumbs"
 

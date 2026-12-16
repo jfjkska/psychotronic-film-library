@@ -8,7 +8,7 @@
   </a>
   {% if page.url == '/' %}</h1>{% endif %}
   <nav class="primary" aria-label="Main">
-    <a href="{{ '/' | relative_url }}" {% if page.url == '/' %}aria-current="page"{% endif %}>Reviews</a>
+    <a href="{{ '/' | relative_url }}" {% if page.url == '/' %}aria-current="page"{% elsif page.layout == 'review' %}aria-current="true"{% endif %}>Reviews</a>
     <a href="{{ '/shelf/' | relative_url }}" {% if page.url == '/shelf/' %}aria-current="page"{% endif %}>Browse</a>
     <a href="{{ '/top-shelf/' | relative_url }}" {% if page.url == '/top-shelf/' %}aria-current="page"{% endif %}>Top Rated</a>
     <a href="{{ '/about/' | relative_url }}" {% if page.url == '/about/' %}aria-current="page"{% endif %}>About</a>
