@@ -4,7 +4,7 @@
   <a class="banner{% unless page.url == '/' %} logo{% endunless %}" href="{{ '/' | relative_url }}"{% unless page.url == '/' %} aria-label="{{ site.title }} — home"{% endunless %}>
     {%- assign banner = '/assets/img/banner.jpg' -%}
     {%- assign banner_srcset = banner | thumb_srcset: "440,880,1680" -%}
-    <img src="{{ banner | thumb: 880 | relative_url }}"{% if banner_srcset != "" %} srcset="{{ banner_srcset }}" sizes="{% if page.url == '/' %}(max-width: 872px) calc(100vw - 32px), 840px{% else %}(max-width: 564px) 78vw, 440px{% endif %}"{% endif %} alt="{{ site.title }}" width="2172" height="724" fetchpriority="high">
+    <img src="{{ banner | thumb: 880 | relative_url }}"{% if banner_srcset != "" %} srcset="{{ banner_srcset }}" sizes="{% if page.url == '/' %}(max-width: 872px) calc(100vw - 32px), 840px{% else %}(max-width: 564px) 78vw, (min-width: 1200px) 470px, 440px{% endif %}"{% endif %} alt="{{ site.title }}" width="2172" height="724" fetchpriority="high">
   </a>
   {% if page.url == '/' %}</h1>{% endif %}
   <nav class="primary" aria-label="Main">
