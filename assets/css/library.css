@@ -2061,7 +2061,13 @@ body:has(dialog[open]) {
   font-size: clamp(38px, 4vw, 56px);
   margin: 0;
 }
-.quick-links:not([hidden]),
+.quick-links:not([hidden]) {
+  display: flex;
+  width: 100%;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: inherit;
+}
 .chosen {
   display: contents;
 }
