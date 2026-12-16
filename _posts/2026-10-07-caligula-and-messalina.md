@@ -20,6 +20,8 @@ imdb: tt0083710
 image: /assets/img/cards/caligula-and-messalina.jpg
 stills: [/assets/img/stills/caligula-and-messalina-112d87ebb176.jpg, /assets/img/stills/caligula-and-messalina-e9425d51a163.jpg, /assets/img/stills/caligula-and-messalina-328beee32fd0.jpg, /assets/img/stills/caligula-and-messalina-079893b076f2.jpg]
 wide_art: [/assets/img/stills/caligula-and-messalina-5701e0dae16b.jpg]
+tmdb_poster: /kKaXQDPaH6bnsn4Edg9LZ8M7uEU.jpg
+posters: [/assets/img/posters/caligula-and-messalina-alt-1.jpg, /assets/img/posters/caligula-and-messalina-alt-2.jpg, /assets/img/posters/caligula-and-messalina-alt-3.jpg]
 ---
 
 Caligula and Messalina (1981) is Bruno Mattei's cheap cash-in on the
