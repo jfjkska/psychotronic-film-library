@@ -35,6 +35,7 @@ imdb: tt0066380
 stills: [/assets/img/stills/vampyros-lesbos-1.jpg, /assets/img/stills/vampyros-lesbos-2.jpg, /assets/img/stills/vampyros-lesbos-3.jpg, /assets/img/stills/vampyros-lesbos-4.jpg]
 posters: [/assets/img/posters/vampyros-lesbos-alt-1.jpg, /assets/img/posters/vampyros-lesbos-alt-2.jpg, /assets/img/posters/vampyros-lesbos-alt-3.jpg, /assets/img/posters/vampyros-lesbos-alt-4.jpg]
 keep_alts: true
+image: /assets/img/cards/vampyros-lesbos.jpg
 ---
 
 Vampyros Lesbos (1971) is probably Jess Franco's most notable film. It stars Soledad Miranda as Countess Nadine Carody, Ewa Strömberg as Linda Westinghouse, Dennis Price as Dr Alwin Seward, Heidrun Kussin as Agra and Franco as the unhinged Memmet. Linda is assigned to execute an inheritance to the Countess from Count Dracula, who took her under his bat wing. Linda falls under Nadine's spell as previously had Agra, who is now in an asylum under the care of Dr Seward.
