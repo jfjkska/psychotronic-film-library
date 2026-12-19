@@ -30,6 +30,8 @@ excerpt: >-
   A ponderous Italian/Spanish giallo about a lord, his young wife and her lover,
   with a funky loungecore score by Piero Piccioni.
 imdb: tt0067095
+posters: [/assets/img/posters/two-males-for-alexa-alt-1.jpg, /assets/img/posters/two-males-for-alexa-alt-2.jpg, /assets/img/posters/two-males-for-alexa-alt-3.jpg]
+image: /assets/img/cards/two-males-for-alexa.jpg
 ---
 
 Two Males for Alexa (1971). Directed by Juan Logar. A ponderous Italian/Spanish giallo starring Rosalba Neri, Curd Jürgens and Juan Luis Galiardo. The three are caught in a love triangle that will only lead to vengeful retribution and murder.
