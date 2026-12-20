@@ -27,6 +27,7 @@ imdb: tt0069841
 stills: [/assets/img/stills/cannibal-girls-1.jpg, /assets/img/stills/cannibal-girls-2.jpg, /assets/img/stills/cannibal-girls-3.jpg, /assets/img/stills/cannibal-girls-4.jpg]
 posters: [/assets/img/posters/cannibal-girls-alt-1.jpg, /assets/img/posters/cannibal-girls-alt-2.jpg, /assets/img/posters/cannibal-girls-alt-3.jpg, /assets/img/posters/cannibal-girls-alt-4.jpg]
 keep_alts: true
+image: /assets/img/cards/cannibal-girls.jpg
 ---
 
 Cannibal Girls (1973) is directed by Ivan Reitman, early in his career before he hit the big time in Hollywood. When the film titles announce "Scary Films present" you know this has its tongue firmly in its bloody cheek. Filmed in snowy Ontario, Beaverton becomes Farnhamville, "the friendly city". The local sheriff isn't so friendly: "We don't like hippies and freaks".
