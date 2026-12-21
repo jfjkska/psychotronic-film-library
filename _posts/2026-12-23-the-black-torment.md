@@ -1,7 +1,7 @@
 ---
 title: "The Black Torment"
 aka: "Estate of Insanity"
-date: 2026-12-24 12:00:00 +0000
+date: 2026-12-23 12:00:00 +0000
 year: 1964
 tmdb: 100770
 tmdb_poster: /87J0jGcKIwRl4bFgf29bybA7KcN.jpg
