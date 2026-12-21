@@ -1,7 +1,7 @@
 ---
 title: "The Comeback"
 aka: "The Day the Screaming Stopped"
-date: 2026-12-23 12:00:00 +0000
+date: 2026-12-22 12:00:00 +0000
 year: 1978
 tmdb: 106682
 director: "Pete Walker"
