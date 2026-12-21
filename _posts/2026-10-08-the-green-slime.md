@@ -8,6 +8,7 @@ country: USA / Japan
 starring: "Robert Horton, Luciana Paluzzi, Richard Jaeckel"
 music: "Toshiaki Tsushima"
 genres: [sci-fi horror, kaiju, campy]
+watch_guide: https://www.justwatch.com/uk/movie/the-green-slime
 rating: 5
 verdict: "Space schlock"
 poster: /assets/img/posters/the-green-slime.jpg

@@ -6,6 +6,7 @@ director: "John Krish"
 country: UK
 runtime: "21 min"
 genres: [public information film, short film]
+watch_guide: https://www.justwatch.com/uk/movie/the-finishing-line
 rating: 4
 verdict: "Fatal sports day"
 poster: /assets/img/posters/the-finishing-line.jpg

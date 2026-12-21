@@ -8,6 +8,7 @@ country: Spain / USA
 starring: "Andrew Prine, Mark Damon, Teresa Gimpera, Patty Shepard, Frank Brana"
 music: "Philip Lambro"
 genres: [vampire, gothic horror, euro horror]
+watch_guide: https://www.justwatch.com/uk/movie/hannah-queen-of-the-vampires
 rating: 2
 verdict: "Lacks bite"
 trailer: aFv642sn6z4

@@ -8,6 +8,7 @@ country: Italy / Spain
 starring: "Jean Sorel, Analia Gade, Maurizio Bonuglia, Rossana Yanni, Tony Kendall"
 music: "Piero Piccioni"
 genres: [giallo, erotic thriller, italian thriller]
+watch_guide: https://www.justwatch.com/uk/movie/in-the-eye-of-the-hurricane
 rating: 3
 verdict: "Mind games"
 trailer: pF8X1ir7mE0

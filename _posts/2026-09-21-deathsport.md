@@ -7,6 +7,7 @@ country: USA
 starring: "David Carradine, Claudia Jennings, Richard Lynch, David McLean, Jesse Vint"
 music: "Andrew Stein"
 genres: [post-apocalyptic, american exploitation, sci-fi]
+watch_guide: https://www.justwatch.com/uk/movie/deathsport
 rating: 3
 verdict: "Biker chaos"
 trailer: HuIFZvcV2NQ

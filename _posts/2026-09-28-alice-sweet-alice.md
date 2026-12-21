@@ -8,6 +8,7 @@ country: USA
 starring: "Linda Miller, Paula Sheppard, Brooke Shields, Mildred Clinton, Rudolph Willrich, Jane Lowry, Alphonso DeNoble"
 music: "Stephen Lawrence"
 genres: [american slasher, giallo-influenced, catholic horror]
+watch_guide: https://www.justwatch.com/uk/movie/alice-sweet-alice
 rating: 4
 verdict: "Catholic guilt"
 poster: /assets/img/posters/alice-sweet-alice.jpg

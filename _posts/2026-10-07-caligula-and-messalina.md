@@ -8,6 +8,7 @@ country: Italy / France
 starring: "Vladimir Brajovic, Betty Roland, Françoise Blanchard, Raul Cabrera"
 music: "Albert Minski, Ted Scotto"
 genres: [sword and sandal, eurosleaze, historical]
+watch_guide: https://www.justwatch.com/uk/movie/caligula-and-messalina
 rating: 2
 verdict: "Cut-price Rome"
 poster: /assets/img/posters/caligula-and-messalina.jpg

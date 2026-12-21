@@ -8,6 +8,7 @@ country: Italy
 starring: "Lino Capolicchio, Stefania Casini, Craig Hill, Massimo Serato, Juliette Mayniel"
 music: "Stelvio Cipriani, performed by Goblin"
 genres: [giallo, italian thriller, mystery]
+watch_guide: https://www.justwatch.com/uk/movie/the-bloodstained-shadow
 rating: 4
 verdict: "Venice bleeds"
 trailer: 4vuyP6xt_1s

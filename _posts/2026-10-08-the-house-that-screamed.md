@@ -8,6 +8,7 @@ country: Spain
 starring: "Lilli Palmer, Cristina Galbó, John Moulder-Brown, Mary Maude, Maribel Martín"
 music: "Waldo de los Ríos"
 genres: [gothic horror, proto-slasher, spanish horror]
+watch_guide: https://www.justwatch.com/uk/movie/the-house-that-screamed
 rating: 4
 verdict: "School of fear"
 poster: /assets/img/posters/the-house-that-screamed.jpg

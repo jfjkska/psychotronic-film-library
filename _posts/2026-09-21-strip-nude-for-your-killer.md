@@ -8,6 +8,7 @@ country: Italy
 starring: "Edwige Fenech, Nino Castelnuovo, Femi Benussi, Solvi Stubing, Erna Schurer"
 music: "Berto Pisano"
 genres: [giallo, sleaze, italian thriller]
+watch_guide: https://www.justwatch.com/uk/movie/strip-nude-for-your-killer
 rating: 3
 verdict: "Pure sadism"
 trailer: M_BYFP3uxh4

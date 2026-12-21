@@ -8,6 +8,7 @@ starring: "Anitra Walsh, Robert Elston, Darryl Wells, Marie Santell, Barbara Bro
 music: "Whitey Thomas"
 runtime: "84 min"
 genres: [horror, occult]
+watch_guide: https://www.justwatch.com/uk/movie/mark-of-the-witch
 rating: 4
 verdict: "Campus coven"
 poster: /assets/img/posters/mark-of-the-witch.jpg

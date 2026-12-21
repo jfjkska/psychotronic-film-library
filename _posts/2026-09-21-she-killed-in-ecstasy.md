@@ -8,6 +8,7 @@ country: West Germany / Spain
 starring: "Soledad Miranda, Fred Williams, Howard Vernon, Ewa Stromberg, Paul Muller, Jess Franco"
 music: "Manfred Hubler, Siegfried Schwab"
 genres: [eurosleaze, revenge, erotic horror]
+watch_guide: https://www.justwatch.com/uk/movie/she-killed-in-ecstasy
 rating: 4
 verdict: "Vintage Franco"
 trailer: 2JH9AxmCo54

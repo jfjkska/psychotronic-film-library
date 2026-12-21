@@ -8,6 +8,7 @@ country: Italy
 starring: "Edwige Fenech, George Hilton, Paola Quattrini, Annabella Incontrera, George Rigaud"
 music: "Bruno Nicolai"
 genres: [giallo, italian thriller, sleaze]
+watch_guide: https://www.justwatch.com/uk/movie/the-case-of-the-bloody-iris
 rating: 3
 verdict: "Edwige rules"
 trailer: eSxukg0JRcA

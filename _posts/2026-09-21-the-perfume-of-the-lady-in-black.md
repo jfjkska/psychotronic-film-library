@@ -8,6 +8,7 @@ country: Italy
 starring: "Mimsy Farmer, Maurizio Bonuglia, Mario Scaccia, Orazio Orlando, Donna Jordan"
 music: "Nicola Piovani"
 genres: [giallo, psychological horror, italian horror]
+watch_guide: https://www.justwatch.com/uk/movie/the-perfume-of-the-lady-in-black
 rating: 3
 verdict: "Occult muddle"
 trailer: xfz548IsnkQ

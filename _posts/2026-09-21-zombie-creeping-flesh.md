@@ -8,6 +8,7 @@ country: Italy / Spain
 starring: "Margit Evelyn Newton, Franco Garofalo, Selan Karay, Jose Gras"
 music: "Goblin"
 genres: [zombie, italian horror, video nasty]
+watch_guide: https://www.justwatch.com/uk/movie/night-of-the-zombies
 rating: 2
 verdict: "Mattei runs amok"
 trailer: 0AzfFlTLYfI

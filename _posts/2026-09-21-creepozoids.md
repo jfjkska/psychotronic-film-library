@@ -7,6 +7,7 @@ country: USA
 starring: "Linnea Quigley, Ken Abraham, Michael Aranda, Richard Hawkins, Kim McKamy"
 music: "Guy Moon"
 genres: [sci-fi horror, creature feature, american exploitation]
+watch_guide: https://www.justwatch.com/uk/movie/creepozoids
 rating: 3
 verdict: "Corridor horror"
 trailer: EZhHBKisyT0

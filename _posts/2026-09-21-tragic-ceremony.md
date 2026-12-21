@@ -8,6 +8,7 @@ country: Italy / Spain
 starring: "Camille Keaton, Tony Isbert, Maximo Valverde, Luciana Paluzzi, Luigi Pistilli, Paul Muller"
 music: "Stelvio Cipriani"
 genres: [occult horror, giallo, italian horror]
+watch_guide: https://www.justwatch.com/uk/movie/tragic-ceremony
 rating: 3
 verdict: "Black mass"
 trailer: XXauEwo5_3E

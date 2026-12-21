@@ -8,6 +8,7 @@ country: France
 starring: "Marie-Georges Pascal, Felix Marten, Serge Marquand, Mirella Rancelot, Brigitte Lahaie, Paul Bisciglia"
 music: "Philippe Sissmann"
 genres: [french horror, gore, rural horror]
+watch_guide: https://www.justwatch.com/uk/movie/the-grapes-of-death
 rating: 4
 verdict: "Bad vintage"
 trailer: 9k1qvIVVdoA

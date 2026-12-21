@@ -8,6 +8,7 @@ country: USA
 starring: "Lon Chaney Jr., Carol Ohmart, Quinn Redeker, Beverly Washburn, Jill Banner, Sid Haig"
 music: "Ronald Stein"
 genres: [black comedy, american horror, cult]
+watch_guide: https://www.justwatch.com/uk/movie/spider-baby
 rating: 4
 verdict: "Family madness"
 trailer: vNaJ5qh9Zg0

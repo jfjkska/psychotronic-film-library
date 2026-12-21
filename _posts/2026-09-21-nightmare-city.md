@@ -8,6 +8,7 @@ country: Italy / Spain / Mexico
 starring: "Hugo Stiglitz, Laura Trotter, Mel Ferrer, Francisco Rabal, Maria Rosaria Omaggio"
 music: "Stelvio Cipriani"
 genres: [zombie, italian horror, exploitation]
+watch_guide: https://www.justwatch.com/uk/movie/nightmare-city
 rating: 2
 verdict: "Coffee break"
 trailer: xo5T_FNdqe0

@@ -8,6 +8,7 @@ country: Italy
 starring: "Barbara Steele, George Ardisson, Halina Zalewska, Giuliano Raffaelli"
 music: "Carlo Rustichelli"
 genres: [italian horror, gothic horror, period]
+watch_guide: https://www.justwatch.com/uk/movie/the-long-hair-of-death
 rating: 3
 verdict: "Gothic Steele"
 poster: /assets/img/posters/long-hair-of-death.jpg

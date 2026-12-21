@@ -8,6 +8,7 @@ country: France
 starring: "Jean-Loup Philippe, Annie Brilland, Natalie Perrey, Catherine Castel, Marie-Pierre Castel"
 music: "Didier William Lepauw"
 genres: [french horror, vampire, eurosleaze]
+watch_guide: https://www.justwatch.com/uk/movie/lips-of-blood
 rating: 3
 verdict: "Bonkers Rollin"
 trailer: Um1h2zQVQNg

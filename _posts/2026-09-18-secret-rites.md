@@ -11,6 +11,7 @@ genres: [occult, documentary, sexploitation]
 watch:
   - label: "BFI Flipside dual format, paired with Legend of the Witches"
   - label: "BFI Player rental"
+watch_guide: https://www.justwatch.com/uk/movie/secret-rites
 rating: 4
 verdict: "Coven fever"
 poster: /assets/img/posters/secret-rites.jpg

@@ -7,6 +7,7 @@ country: UK
 starring: "James Aubrey, Alison Elliott, Mark Burns, Juliet Harmer, Richard Todd"
 music: "Jigsaw"
 genres: [british exploitation, drama, sleaze]
+watch_guide: https://www.justwatch.com/uk/movie/home-before-midnight
 rating: 3
 verdict: "Walker gets grim"
 trailer: gau1Crjx8WA
