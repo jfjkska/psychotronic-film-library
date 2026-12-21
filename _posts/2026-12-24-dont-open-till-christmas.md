@@ -1,6 +1,6 @@
 ---
 title: "Don't Open Till Christmas"
-date: 2026-12-21 12:00:00 +0000
+date: 2026-12-24 12:00:00 +0000
 year: 1984
 tmdb: 84422
 director: "Edmund Purdom"
