@@ -132,6 +132,18 @@ browser, including Escape and the native modal focus behaviour.
 The `Check site` workflow builds with the production Jekyll version and runs these
 interaction checks on feature branches and pull requests, without publishing.
 
+## Genre pages
+
+`_data/genres.yml` groups the tags on reviews into genres, and each genre with
+four or more films gets a page such as `/genre/giallo/`. When a review uses a new
+tag, add it to a group there; until then its chip opens the homepage filter.
+
+## Checking videos
+
+The `Check videos` workflow runs every Monday and lists deleted or private
+YouTube videos in one GitHub issue. Run `python tools/check_videos.py` to check
+by hand (needs PyYAML). It can't spot videos that only refuse to play embedded.
+
 ## Adding your own domain later
 
 1. Buy the domain, then in **Settings → Pages → Custom domain** enter it and save.

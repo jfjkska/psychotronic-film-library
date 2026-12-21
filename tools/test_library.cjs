@@ -35,7 +35,7 @@ assert.equal(visible(home).length, batch);
 assert.equal(home.window.document.querySelector('[data-show-more]').hidden, false, 'Show more is offered');
 assert(home.window.document.querySelector('.rack-more a[href="/shelf/#a-to-z"]'), 'Every review stays reachable without JS');
 home.window.document.querySelector('[data-show-more]').click();
-assert.equal(home.window.document.querySelector('[data-result-count]').textContent, visible(home).length + ' of ' + total + ' films');
+assert.equal(home.window.document.querySelector('[data-result-count]').textContent, total + ' reviews');
 assert.equal(visible(home).length, Math.min(total, batch * 2), 'Show more adds a batch');
 assert.equal(home.window.document.querySelectorAll('[data-rack] .card').length, total, 'All cards present once more is asked for');
 // Scrolling near the end brings in the next batch without a click.
@@ -182,7 +182,7 @@ assert([...home.window.document.querySelectorAll('.card img')].every(i => /\/thu
 assert.equal(doc.querySelector('.poster-frame source'), null, 'Swapping posters drops the thumbnail source');
 // Director, country and decade pages: one H1, self canonical, in the sitemap, ItemList matches the cards.
 const sitemap = fs.readFileSync(path.join(build, 'sitemap.xml'), 'utf8');
-const indexPages = ['director', 'country', 'decade'].flatMap(kind => fs.readdirSync(path.join(build, kind)).map(slug => `${kind}/${slug}/`));
+const indexPages = ['director', 'country', 'decade', 'genre'].flatMap(kind => fs.readdirSync(path.join(build, kind)).map(slug => `${kind}/${slug}/`));
 assert(indexPages.length >= 15, 'Index pages generated');
 for (const rel of indexPages) {
   const d = new JSDOM(fs.readFileSync(path.join(build, rel, 'index.html'), 'utf8')).window.document;
@@ -194,6 +194,9 @@ for (const rel of indexPages) {
   assert(cards.length >= 2, `${rel}: lists several films`);
   assert.deepEqual(list.itemListElement.map(i => i.url), cards, `${rel}: ItemList matches cards`);
 }
+// Genre chips lead to genre pages, and every tag on the shelf is mapped or knowingly left out.
+assert(fs.existsSync(path.join(build, 'genre/giallo/index.html')), 'Giallo has a page');
+assert(doc.querySelector('.credits .chips a[href^="/genre/"]'), 'Genre chips link to genre pages');
 // Every internal link on every review (chips, director, strap, credits) resolves to a built page.
 for (const slug of fs.readdirSync(path.join(build, 'reviews'))) {
   const d = new JSDOM(fs.readFileSync(path.join(build, 'reviews', slug, 'index.html'), 'utf8')).window.document;

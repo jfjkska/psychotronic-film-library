@@ -1,19 +1,27 @@
 // Enhance the static shelf while retaining its existing section links.
 (() => {
   const films = JSON.parse(document.querySelector("#catalogue").textContent);
+  // Tags are grouped into the genres that have their own page.
+  const pages = JSON.parse(document.querySelector("#genre-pages").textContent);
+  const genreName = Object.fromEntries(
+    Object.entries(pages.genre).map(([name, url]) => [url, name]),
+  );
   const directory = document.querySelector("#directory");
   const group = directory.querySelector("#group");
   const initial = directory.querySelector("#initial");
   const list = directory.querySelector(".list");
   const fields = {
     Titles: (f) => [f.title],
-    Genres: (f) => f.genres || [],
+    Genres: (f) => [
+      ...new Set(
+        (f.genres || []).map((g) => genreName[pages.tag[g.toLowerCase()]]),
+      ),
+    ],
     Directors: (f) => [f.director],
     Decades: (f) => [Math.floor(f.year / 10) * 10 + "s"],
     Countries: (f) => (f.country || "").split(/\s*[,/;]\s*/),
   };
   const params = {
-    Genres: "genre",
     Directors: "q",
     Decades: "decade",
     Countries: "country",
@@ -83,13 +91,10 @@
         img.alt = "";
         picture.append(source, img);
         a.append(picture);
+      } else if (key === "Genres") {
+        a.href = pages.genre[name];
       } else {
-        const value =
-          key === "Decades"
-            ? name.slice(0, -1)
-            : key === "Genres"
-              ? name.toLowerCase()
-              : name;
+        const value = key === "Decades" ? name.slice(0, -1) : name;
         a.href = "/?" + new URLSearchParams({ [params[key]]: value });
       }
       const title = document.createElement("strong");

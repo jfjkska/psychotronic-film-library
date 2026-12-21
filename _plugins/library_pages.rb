@@ -1,5 +1,5 @@
 # Real index pages for the library: /director/<name>/, /country/<name>/,
-# /decade/<1970s>/ and, once _data/genres.yml exists, /genre/<name>/.
+# /decade/<1970s>/ and, from _data/genres.yml, /genre/<name>/.
 #
 # Each page lists its reviews as cards (newest film first) with a short
 # introduction built only from the reviews' own front matter, a

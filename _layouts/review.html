@@ -37,7 +37,9 @@ body_class: review-page
       <div class="film-intro">
         <a class="intro-poster" href="{{ poster | relative_url }}" data-lightbox="posters" aria-label="Enlarge original poster"><img src="{{ poster | thumb: 600 | relative_url }}" alt="Poster for {{ page.title | escape }}{% if page.year %} ({{ page.year }}){% endif %}" width="300" height="450">{% if page.verdict %}<span class="intro-stamp">{{ page.verdict | escape }}</span>{% endif %}</a>
         <div class="intro-text">
-          <h1>{{ page.title | escape }}</h1>
+          {%- assign longest = 1 -%}{%- assign words = page.title | split: ' ' -%}
+          {%- for w in words -%}{%- if w.size > longest -%}{%- assign longest = w.size -%}{%- endif -%}{%- endfor %}
+          <h1 style="--longest: {{ longest }}">{{ page.title | escape }}</h1>
           {% if page.aka %}<p class="aka">aka {{ page.aka | escape }}</p>{% endif %}
           <div class="ratingline">
             {% if page.rating > 0 %}{% include rating.html rating=page.rating %}{% endif %}

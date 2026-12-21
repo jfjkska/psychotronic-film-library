@@ -2442,8 +2442,8 @@ footer span { width: 100%; }
     color: #ff8046; background: #190819; border: 3px double currentColor; box-shadow: 1px 1px #090207;
     font: clamp(10px, 2.65vw, 12px)/1.2 Anton, sans-serif; letter-spacing: .45px; text-transform: uppercase; padding: 3px 5px;
   }
-  .intro-text { min-width: 0; overflow-wrap: anywhere; }
-  .review .meta .film-intro h1 { font-size: clamp(23px, 6.7vw, 30px); margin: 0 0 14px; overflow-wrap: anywhere; }
+  .intro-text { min-width: 0; overflow-wrap: anywhere; container-type: inline-size; }
+  .review .meta .film-intro h1 { /* long single words shrink to fit rather than splitting */ font-size: min(clamp(23px, 6.7vw, 30px), 147cqi / var(--longest, 1)); margin: 0 0 14px; overflow-wrap: anywhere; }
   .film-intro .aka { font-size: 12px; line-height: 1.35; margin: 0 0 14px; }
   .film-intro .ratingline { display: block; max-width: none; margin: 0; }
   .film-intro .eyes { display: flex; gap: 4px; margin: 0; }
