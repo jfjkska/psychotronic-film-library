@@ -1,6 +1,7 @@
 // Loads Cloudflare Web Analytics, except in browsers that shouldn't be counted:
 // - any browser that has opened the site once with ?count=off (?count=on undoes it)
 // - Claude's built-in browser and automated test browsers
+// - desktop browsers posing as an Android phone to test the phone layout
 // - copies of the site served from anywhere but the live domain
 (function () {
   var tag = document.querySelector('script[data-count-token]');
@@ -31,7 +32,8 @@
     history.replaceState(history.state, '', url);
   }
 
-  if (off || navigator.webdriver || /\bClaude\//.test(navigator.userAgent)) return;
+  var fakePhone = /Android/.test(navigator.userAgent) && /^(Mac|Win)/.test(navigator.platform);
+  if (off || fakePhone || navigator.webdriver || /\bClaude\//.test(navigator.userAgent)) return;
   if (location.hostname !== tag.dataset.countHost) return;
 
   var beacon = document.createElement('script');

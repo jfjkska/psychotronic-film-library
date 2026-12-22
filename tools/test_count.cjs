@@ -7,10 +7,11 @@ const build = path.resolve(process.argv[2] || '_site');
 const script = fs.readFileSync(path.join(build, 'assets/js/count.js'), 'utf8');
 const html = fs.readFileSync(path.join(build, 'index.html'), 'utf8');
 const LIVE = 'https://psychotronicfilmlibrary.com/';
-function visit(url, { saved, agent, webdriver } = {}) {
+function visit(url, { saved, agent, platform, webdriver } = {}) {
   const { window } = new JSDOM(html, { url, runScripts: 'outside-only' });
   if (saved) window.localStorage.setItem('pfl-count', saved);
   if (agent) Object.defineProperty(window.navigator, 'userAgent', { value: agent });
+  if (platform) Object.defineProperty(window.navigator, 'platform', { value: platform });
   if (webdriver) Object.defineProperty(window.navigator, 'webdriver', { value: true });
   window.eval(script);
   const beacons = window.document.querySelectorAll('script[data-cf-beacon]');
@@ -35,5 +36,9 @@ const on = visit(LIVE + '?count=on', { saved: 'off' });
 assert(on.counted && on.saved === null);
 assert(!visit(LIVE, { agent: 'Mozilla/5.0 Claude/19.1 Chrome/156.0 Safari/537.36' }).counted);
 assert(!visit(LIVE, { webdriver: true }).counted);
+const android = 'Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 Chrome/156.0.0.0 Mobile Safari/537.36';
+assert(!visit(LIVE, { agent: android, platform: 'MacIntel' }).counted);
+assert(!visit(LIVE, { agent: android, platform: 'Win32' }).counted);
+assert(visit(LIVE, { agent: android, platform: 'Linux armv81' }).counted);
 assert(!visit('http://localhost:4011/').counted);
 console.log('count: all checks passed');
