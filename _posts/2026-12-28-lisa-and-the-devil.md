@@ -1,7 +1,7 @@
 ---
 title: "Lisa and the Devil"
 aka: "Lisa e il diavolo"
-date: 2027-01-03 12:01:00 +0000
+date: 2026-12-28 12:01:00 +0000
 year: 1973
 tmdb: 5483
 tmdb_poster: /kc1bN9JhSqbezrGcMt8lAvpmXnX.jpg

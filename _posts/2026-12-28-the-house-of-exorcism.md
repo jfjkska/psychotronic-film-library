@@ -1,7 +1,7 @@
 ---
 title: "The House of Exorcism"
 aka: "La casa dell'esorcismo"
-date: 2027-01-03 12:00:00 +0000
+date: 2026-12-28 12:00:00 +0000
 year: 1975
 tmdb: 262871
 tmdb_poster: /hlzJrT4nvANENWLDMwBDtcprYS5.jpg
