@@ -67,6 +67,7 @@ body_class: review-page
         <a href="mailto:?subject={{ page.title | url_encode }}&amp;body={{ page.url | absolute_url | url_encode }}">Email</a>
         <span class="share-status" role="status" aria-live="polite" data-share-status></span>
       </div>
+      {% include double-bill.html %}
       <div class="media">
         {% if page.stills.size > 0 %}
           {% assign frames = page.stills.size | at_most: 4 %}
