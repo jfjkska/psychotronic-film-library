@@ -1,7 +1,7 @@
 ---
 title: "Tombs of the Blind Dead"
 aka: "La noche del terror ciego"
-date: 2027-01-04 12:01:00 +0000
+date: 2027-01-01 12:01:00 +0000
 year: 1972
 tmdb: 37601
 tmdb_poster: /2W264Z1wdq4KIjPg5LPwrTmzwbg.jpg

@@ -1,7 +1,7 @@
 ---
 title: "Return of the Blind Dead"
 aka: "El ataque de los muertos sin ojos / Return of the Evil Dead"
-date: 2027-01-04 12:00:00 +0000
+date: 2027-01-01 12:00:00 +0000
 year: 1973
 tmdb: 12550
 tmdb_poster: /ro2APVpXpSm1U6mKJ063tmbGPG1.jpg
