@@ -1,6 +1,6 @@
 ---
 title: "Long Weekend"
-date: 2026-12-28 12:00:00 +0000
+date: 2027-01-03 12:00:00 +0000
 year: 1978
 tmdb: 39995
 tmdb_poster: /piDEuPCRegk1Er1dUIZYgmZjwjn.jpg
