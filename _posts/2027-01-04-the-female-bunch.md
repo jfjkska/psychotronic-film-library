@@ -1,6 +1,6 @@
 ---
 title: "The Female Bunch"
-date: 2027-01-01 12:00:00 +0000
+date: 2027-01-04 12:00:00 +0000
 year: 1969
 tmdb: 29119
 tmdb_poster: /vzW44ytSSR1sIkzVyBwbzch1SQf.jpg
