@@ -49,3 +49,5 @@ jobs:
           node tools/test_connections_ui.cjs "$RUNNER_TEMP/library-tests/node_modules/jsdom"
       - name: Check share card updates
         run: python tools/test_cards.py
+      - name: Check who the visitor counter counts
+        run: node tools/test_count.cjs _site "$RUNNER_TEMP/library-tests/node_modules/jsdom"

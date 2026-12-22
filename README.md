@@ -119,6 +119,12 @@ development stays untracked. After publishing, visit a review and confirm that
 the dashboard receives its page view. Counts start when tracking is activated;
 blocked scripts and visitors without JavaScript will not be counted.
 
+To stop counting your own visits, open `https://psychotronicfilmlibrary.com/?count=off`
+once in each browser you use; `?count=on` undoes it. The choice is saved in that
+browser only, so private windows and cleared site data are counted again, and Safari
+can forget it after a week without a visit. Claude's built-in browser, automated test
+browsers and local copies are skipped automatically (`assets/js/count.js`).
+
 ## Checking browsing and gallery changes
 
 Build the site with Jekyll, then run `node tools/test_library.cjs <build-folder> <jsdom-module-path>`.
