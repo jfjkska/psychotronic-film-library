@@ -1,6 +1,6 @@
 ---
 title: "What's Up Superdoc!"
-date: 2026-12-25 12:00:00 +0000
+date: 2027-01-06 12:00:00 +0000
 year: 1978
 tmdb: 393452
 tmdb_poster: /9I2qtIY3bxPX5FYqo2neihXbmlf.jpg
