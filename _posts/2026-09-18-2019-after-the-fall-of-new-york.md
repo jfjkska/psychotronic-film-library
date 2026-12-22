@@ -30,6 +30,7 @@ imdb: tt0085125
 stills: [/assets/img/stills/2019-after-the-fall-of-new-york-3.jpg, /assets/img/stills/2019-after-the-fall-of-new-york-0a676b9384a3.jpg, /assets/img/stills/2019-after-the-fall-of-new-york-a69c15d919d8.jpg, /assets/img/stills/2019-after-the-fall-of-new-york-2.jpg, /assets/img/stills/2019-after-the-fall-of-new-york-56a2bc93bd33.jpg, /assets/img/stills/2019-after-the-fall-of-new-york-2e544071978d.jpg]
 wide_art: [/assets/img/stills/2019-after-the-fall-of-new-york-1.jpg]
 posters: [/assets/img/posters/2019-after-the-fall-of-new-york-alt-1.jpg, /assets/img/posters/2019-after-the-fall-of-new-york-alt-2.jpg, /assets/img/posters/2019-after-the-fall-of-new-york-alt-3.jpg]
+tmdb_poster: /1ooEGiCVOFrMK6JbU8oRxSQpnQY.jpg
 ---
 
 One of two macaroni cheese servings from Sergio Martino, the other being
