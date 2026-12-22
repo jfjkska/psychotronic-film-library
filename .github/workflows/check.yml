@@ -34,3 +34,5 @@ jobs:
         run: node tools/test_library.cjs _site "$RUNNER_TEMP/library-tests/node_modules/jsdom"
       - name: Check review search metadata
         run: node tools/test_review_seo.cjs _site "$RUNNER_TEMP/library-tests/node_modules/jsdom"
+      - name: Check who the visitor counter counts
+        run: node tools/test_count.cjs _site "$RUNNER_TEMP/library-tests/node_modules/jsdom"
