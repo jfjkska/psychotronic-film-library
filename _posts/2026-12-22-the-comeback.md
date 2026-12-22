@@ -30,8 +30,10 @@ excerpt: >-
   British slasher is as convoluted as any giallo, with Sheila Keith
   buttering bread ominously.
 imdb: tt0077357
-posters: [/assets/img/posters/the-comeback-alt-1.jpg, /assets/img/posters/the-comeback-alt-2.jpg, /assets/img/posters/the-comeback-alt-3.jpg]
+posters: [/assets/img/posters/the-comeback-alt-2.jpg, /assets/img/posters/the-comeback-alt-3.jpg]
+keep_alts: true
 image: /assets/img/cards/the-comeback.jpg
+still_picks: [4, 3, 1, 6, 2, 5]
 ---
 
 The Comeback (1978), aka The Day the Screaming Stopped, is Pete Walker's last horror film that he produced and directed. He was to follow this with Home Before Midnight (1979) before retiring from producing his own films. The screenplay is by Michael Sloan and regular writer Murray Smith. It has all the red herrings and bizarre plotting you come to expect from Smith.
