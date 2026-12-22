@@ -4,7 +4,7 @@ aka: "La Vampire nue"
 date: 2027-01-05 12:01:00 +0000
 year: 1970
 tmdb: 22480
-tmdb_poster: /8U9wNDDrjTnddgXabfWKLgXYJsF.jpg
+tmdb_poster: /41pniBeM5hx0IUGrtUX885LgSHS.jpg
 director: "Jean Rollin"
 country: France
 starring: "Caroline Cartier, Olivier Rollin, Maurice Lemaître"
