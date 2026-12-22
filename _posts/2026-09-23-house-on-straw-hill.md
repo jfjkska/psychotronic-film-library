@@ -8,6 +8,7 @@ country: UK
 starring: "Udo Kier, Linda Hayden, Fiona Richmond, Patsy Smart, Karl Howman"
 music: "Steve Gray"
 genres: [british exploitation, sexploitation, thriller]
+watch_guide: https://www.justwatch.com/uk/movie/expose-1976
 rating: 3
 verdict: "Writer’s block"
 poster: /assets/img/posters/house-on-straw-hill.jpg

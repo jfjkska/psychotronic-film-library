@@ -9,6 +9,7 @@ starring: "Patrick O'Neal, James Patterson, Mary Woronov, Astrid Heeren, John Ca
 music: "Gershon Kingsley"
 genres: [proto-slasher, american horror, arthouse]
 poster: /assets/img/posters/silent-night-bloody-night.jpg
+watch_guide: https://www.justwatch.com/uk/movie/silent-night-bloody-night
 rating: 2
 verdict: "Muddled slasher"
 trailer: LWbjF4GQUaI

@@ -9,6 +9,7 @@ starring: "Robin Askwith, Michael Gough, Vanessa Shaw, Dennis Price, Ellen Pollo
 music: "De Wolfe"
 runtime: "90 min"
 genres: [british horror, sci-fi]
+watch_guide: https://www.justwatch.com/uk/movie/horror-hospital
 rating: 4
 verdict: "British bedlam"
 poster: /assets/img/posters/horror-hospital.jpg

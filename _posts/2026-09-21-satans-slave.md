@@ -7,12 +7,13 @@ country: UK
 starring: "Michael Gough, Martin Potter, Candace Glendenning, Barbara Kellerman, Michael Craze"
 music: "John Scott"
 genres: [british horror, occult horror, exploitation]
+watch_guide: https://www.justwatch.com/uk/movie/satans-slave-1976
 rating: 3
 verdict: "Hellish birthday"
 trailer: 4H1WuFEj2wo
 tracks:
   - title: "John Scott – Satan's Slave (Main Titles)"
-    youtube: BxsYa_DRca0
+    youtube: sVDLALnGPkg
 excerpt: >-
   A genial uncle, a coven, and a niece lined up for necromancy on her
   twentieth birthday. Norman J. Warren throws in every satanic trope going and

@@ -8,6 +8,7 @@ country: Italy
 starring: "Haydee Politoff, Silvia Monti, Ida Galli, Ray Lovelock, Gianni Santuccio"
 music: "Angelo Francesco Lavagnino"
 genres: [fantasy horror, eurosleaze, surreal]
+watch_guide: https://www.justwatch.com/uk/movie/queens-of-evil
 rating: 4
 verdict: "Satan in flares"
 trailer: hasjuDbaOUw

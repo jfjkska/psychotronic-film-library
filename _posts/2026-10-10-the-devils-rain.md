@@ -9,6 +9,7 @@ starring: "Ernest Borgnine, William Shatner, Tom Skerritt, Ida Lupino, John Trav
 music: "Al De Lory"
 runtime: "85 min"
 genres: [occult horror, horror]
+watch_guide: https://www.justwatch.com/uk/movie/the-devils-rain
 rating: 2
 verdict: "Pure gloop"
 poster: /assets/img/posters/the-devils-rain.jpg

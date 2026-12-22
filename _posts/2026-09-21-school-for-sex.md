@@ -6,6 +6,7 @@ director: "Pete Walker"
 country: UK
 starring: "Derek Aylward, Rose Alba, Hugh Latimer, Nosher Powell, Bob Andrews"
 genres: [sexploitation, british exploitation, sex comedy]
+watch_guide: https://www.justwatch.com/uk/movie/school-for-sex
 rating: 1
 verdict: "Walker’s worst"
 trailer: Z7ecWoBLT9U

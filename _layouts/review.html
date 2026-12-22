@@ -12,7 +12,7 @@ body_class: review-page
         {%- assign frame_srcset = poster | thumb_srcset: "400,600" -%}
         {% comment %} Desktop shows the poster at 320px, so it gets the WebP thumbnails; phones keep the full-size poster. {% endcomment %}
         <a href="{{ poster | relative_url }}" data-poster-enlarge data-lightbox="posters"><picture>{% if frame_srcset != "" %}<source media="(min-width: 860px)" srcset="{{ frame_srcset }}" sizes="320px">{% endif %}<img src="{{ poster | relative_url }}" alt="Enlarge poster for {{ page.title | escape }}{% if page.year %} ({{ page.year }}){% endif %}" loading="eager" width="300" height="450"></picture></a>
-        {% if page.verdict %}<span class="stamp">{{ page.verdict }}</span>{% endif %}
+        {% if page.verdict %}<span class="stamp">{{ page.verdict | escape }}</span>{% endif %}
       </figure>
       <a class="artlabel" data-open-poster href="{{ poster | relative_url }}"><span class="art-count">Poster art · {{ page.posters | size | plus: 1 }}</span><span class="art-alt">Alternative posters</span> <span class="art-enlarge">Enlarge ↗</span></a>
       {% if page.posters %}
@@ -31,13 +31,15 @@ body_class: review-page
     {%- assign decade_key = page.year | divided_by: 10 | times: 10 | append: 's' -%}
     <p class="strap facts">
       {% if page.year %}{% if lib.decade[decade_key] %}<a href="{{ lib.decade[decade_key] | relative_url }}" title="More films of the {{ decade_key }}" class="strap-year">{{ page.year }}</a>{% else %}<span class="strap-year">{{ page.year }}</span>{% endif %}{% endif %}
-      {% if page.director %}<span class="strap-sep">·</span> <b>{% if lib.director[page.director] %}<a href="{{ lib.director[page.director] | relative_url }}">{{ page.director }}</a>{% else %}{{ page.director }}{% endif %}</b>{% endif %}
-      {% if page.country %}<span class="strap-sep">·</span> {% assign nations = page.country | split: '/' %}{% for raw in nations %}{% assign nation = raw | strip %}{% if lib.country[nation] %}<a href="{{ lib.country[nation] | relative_url }}" title="More films from {{ nation }}">{{ nation }}</a>{% else %}{{ nation }}{% endif %}{% unless forloop.last %} / {% endunless %}{% endfor %}{% endif %}
+      {% if page.director %}<span class="strap-sep">·</span> <b>{% if lib.director[page.director] %}<a href="{{ lib.director[page.director] | relative_url }}">{{ page.director | escape }}</a>{% else %}{{ page.director | escape }}{% endif %}</b>{% endif %}
+      {% if page.country %}<span class="strap-sep">·</span> {% assign nations = page.country | split: '/' %}{% for raw in nations %}{% assign nation = raw | strip %}{% if lib.country[nation] %}<a href="{{ lib.country[nation] | relative_url }}" title="More films from {{ nation | escape }}">{{ nation | escape }}</a>{% else %}{{ nation | escape }}{% endif %}{% unless forloop.last %} / {% endunless %}{% endfor %}{% endif %}
     </p>
       <div class="film-intro">
-        <a class="intro-poster" href="{{ poster | relative_url }}" data-lightbox="posters" aria-label="Enlarge original poster"><img src="{{ poster | thumb: 600 | relative_url }}" alt="Poster for {{ page.title | escape }}{% if page.year %} ({{ page.year }}){% endif %}" width="300" height="450">{% if page.verdict %}<span class="intro-stamp">{{ page.verdict }}</span>{% endif %}</a>
+        <a class="intro-poster" href="{{ poster | relative_url }}" data-lightbox="posters" aria-label="Enlarge original poster"><img src="{{ poster | thumb: 600 | relative_url }}" alt="Poster for {{ page.title | escape }}{% if page.year %} ({{ page.year }}){% endif %}" width="300" height="450">{% if page.verdict %}<span class="intro-stamp">{{ page.verdict | escape }}</span>{% endif %}</a>
         <div class="intro-text">
-          <h1>{{ page.title | escape }}</h1>
+          {%- assign longest = 1 -%}{%- assign words = page.title | split: ' ' -%}
+          {%- for w in words -%}{%- if w.size > longest -%}{%- assign longest = w.size -%}{%- endif -%}{%- endfor %}
+          <h1 style="--longest: {{ longest }}">{{ page.title | escape }}</h1>
           {% if page.aka %}<p class="aka">aka {{ page.aka | escape }}</p>{% endif %}
           <div class="ratingline">
             {% if page.rating > 0 %}{% include rating.html rating=page.rating %}{% endif %}

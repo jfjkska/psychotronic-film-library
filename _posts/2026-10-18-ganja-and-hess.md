@@ -9,6 +9,7 @@ starring: "Marlene Clark, Duane Jones, Bill Gunn, Sam Waymon, Leonard Jackson, M
 music: "Sam Waymon"
 runtime: "113 min"
 genres: [american horror, vampire, arthouse]
+watch_guide: https://www.justwatch.com/uk/movie/ganja-and-hess
 rating: 2
 verdict: "Eternal tedium"
 poster: /assets/img/posters/ganja-and-hess.jpg

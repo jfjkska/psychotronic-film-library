@@ -10,6 +10,7 @@ starring: "George Eastman, Tisa Farrow, Saverio Vallone, Serena Grandi, Zora Ker
 music: "Marcello Giombini"
 runtime: "92 min"
 genres: [cannibal, italian horror, video nasty]
+watch_guide: https://www.justwatch.com/uk/movie/anthropophagous
 rating: 4
 verdict: "D’Amato gore"
 poster: /assets/img/posters/anthropophagous.jpg

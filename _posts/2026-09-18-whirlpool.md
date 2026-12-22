@@ -10,6 +10,7 @@ music: "Stelvio Cipriani"
 genres: [eurosleaze, erotic thriller, british horror]
 watch:
   - label: "Arrow Video, in the Blood Hunger: The Films of José Larraz box set"
+watch_guide: https://www.justwatch.com/uk/movie/whirlpool-1970
 rating: 3
 verdict: "Kinky weekend"
 poster: /assets/img/posters/whirlpool.jpg
@@ -17,8 +18,8 @@ trailer: AL_oqPatoVA
 tracks:
   - title: "Stelvio Cipriani – Whirlpool"
     youtube: O1zFc9mSTJU
-  - title: "Stelvio Cipriani – Whirlpool, the full soundtrack"
-    youtube: jH8-p2GC54k
+  - title: "Stelvio Cipriani – Whirlpool (Seq. 3)"
+    youtube: -P_iJPlK5g4
 excerpt: >-
   Aunt Sarah and nephew Theo invite aspiring model Tulia to their country home
   for a weekend of portfolio shots, strip card games and worse. Larraz's debut,

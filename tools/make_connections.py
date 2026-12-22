@@ -141,11 +141,11 @@ def main():
             raise SystemExit("Connections is stale. Run python tools/make_connections.py")
     else:
         OUT.parent.mkdir(exist_ok=True)
-        OUT.write_text(generated, encoding="utf-8", newline="\n")
+        OUT.write_text(generated, encoding="utf-8")
     preview = args.preview or args.body
     if preview:
         preview.parent.mkdir(parents=True, exist_ok=True)
-        preview.write_text(page, encoding="utf-8", newline="\n")
+        preview.write_text(page, encoding="utf-8")
     print(f"{len(data['films'])} films; {len(data['direct'])} credit pairs; {len(data['rep'])} recurring credits; {len(data['hubs'])} detours. {'Current' if args.check else 'Built'}: {OUT}")
 
 if __name__ == "__main__":

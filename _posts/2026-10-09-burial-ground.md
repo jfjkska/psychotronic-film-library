@@ -9,6 +9,7 @@ starring: "Karin Well, Peter Bark, Gianluigi Chirizzi, Mariangela Giordano, Simo
 music: "Elsio Mancuso, Burt Rexon (Berto Pisano)"
 runtime: "85 min"
 genres: [zombie, italian horror, gore]
+watch_guide: https://www.justwatch.com/uk/movie/burial-ground
 rating: 3
 verdict: "Offal overload"
 poster: /assets/img/posters/burial-ground.jpg

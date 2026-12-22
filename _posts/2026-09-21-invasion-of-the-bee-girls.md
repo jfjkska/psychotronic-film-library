@@ -8,6 +8,7 @@ country: USA
 starring: "William Smith, Anitra Ford, Victoria Vetri, Cliff Osmond, Wright King"
 music: "Charles Bernstein"
 genres: [sci-fi, american exploitation, horror]
+watch_guide: https://www.justwatch.com/uk/movie/invasion-of-the-bee-girls
 rating: 4
 verdict: "Killer queens"
 trailer: 4ItIpMZ-bZY

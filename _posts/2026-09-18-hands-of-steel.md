@@ -11,6 +11,7 @@ genres: [italian action, sci-fi, cyborg]
 watch:
   - label: "88 Films Blu-ray (UK)"
   - label: "Code Red Blu-ray (US)"
+watch_guide: https://www.justwatch.com/uk/movie/hands-of-steel
 rating: 3
 verdict: "Muscle and metal"
 poster: /assets/img/posters/hands-of-steel.jpg

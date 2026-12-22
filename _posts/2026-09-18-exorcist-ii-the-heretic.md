@@ -11,6 +11,7 @@ genres: [horror, sequel, hollywood misfire]
 watch:
   - label: "Arrow Video Blu-ray (UK)"
   - label: "Scream Factory Collector's Edition Blu-ray (US)"
+watch_guide: https://www.justwatch.com/uk/movie/exorcist-ii-the-heretic
 rating: 1
 verdict: "Divine mess"
 poster: /assets/img/posters/exorcist-ii-the-heretic.jpg

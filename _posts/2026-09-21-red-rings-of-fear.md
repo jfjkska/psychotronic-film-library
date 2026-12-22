@@ -8,6 +8,7 @@ country: Italy / Spain / West Germany
 starring: "Fabio Testi, Christine Kaufmann, Ivan Desny, Jack Taylor, Fausta Avelli"
 music: "Riz Ortolani"
 genres: [giallo, poliziottesco, italian thriller]
+watch_guide: https://www.justwatch.com/uk/movie/rings-of-fear
 rating: 4
 verdict: "Cops and jazz"
 trailer: GuFurwVhGSQ

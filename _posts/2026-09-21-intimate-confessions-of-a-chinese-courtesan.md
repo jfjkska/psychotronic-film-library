@@ -8,6 +8,7 @@ country: Hong Kong
 starring: "Lily Ho, Yueh Hua, Betty Pei Ti"
 music: "Chou Fu-liang"
 genres: [wuxia, erotic drama, hong kong exploitation]
+watch_guide: https://www.justwatch.com/uk/movie/intimate-confessions-of-a-chinese-courtesan
 rating: 4
 verdict: "Deadly devotion"
 trailer: 8Slp6jdu2DA

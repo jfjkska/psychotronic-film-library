@@ -7,13 +7,11 @@ director: "José Ramón Larraz"
 country: Spain
 starring: "Helga Liné, Vanessa Hidalgo, Mauro Rivera"
 music: "Marcello Giombini"
-tracks:
-  - title: "Marcello Giombini – music from Black Candles"
-    youtube: IHUP7t3UAhc
 genres: [occult horror, eurosleaze, exploitation]
 watch:
   - label: "Severin Films Blu-ray (US)"
   - label: "Code Red Blu-ray (US, earlier edition)"
+watch_guide: https://www.justwatch.com/uk/movie/black-candles
 rating: 3
 verdict: "Mind the sabre"
 poster: /assets/img/posters/black-candles.jpg

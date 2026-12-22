@@ -38,9 +38,13 @@ assert.equal($('hub-search').value,'');assert.equal($('hub-thx-1138').hidden,fal
 change('person-search','no-such-credit','input');
 assert.equal($('person-select').disabled,true);assert.match($('person-timeline').textContent,/No recurring/);
 change('person-search','Saxon','input');
-assert.equal($('person-select').disabled,false);assert.equal($('person-timeline').children.length,2);
+assert.equal($('person-select').disabled,false);
+const data=JSON.parse($('connections-data').textContent);
+const saxon=data.rep.find(p=>p.n==='John Saxon');
+const expectedYears=data.films.filter(f=>Object.hasOwn(saxon.films,f.id)).map(f=>f.y).sort((a,b)=>a-b);
+assert(expectedYears.length>=3);
 const years=[...$('person-timeline').querySelectorAll('.year')].map(x=>Number(x.textContent));
-assert.deepEqual(years,[1966,1986]);
+assert.deepEqual(years,expectedYears);
 const linked=page('http://localhost/connections/?film=burial-ground#hub-black-christmas');
 assert.equal(linked.window.document.getElementById('film-select').value,'burial-ground');
 assert(linked.window.document.getElementById('hub-black-christmas').closest('details').open);

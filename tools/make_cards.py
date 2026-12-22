@@ -2,8 +2,8 @@
 """Draw a 1200x630 share card for every review: poster, title, year, director,
 rating eyes, in the site's colours. Written to assets/img/cards/<slug>.jpg and
 the post gains `image:` so link previews (WhatsApp, X, Facebook) show it.
-Only missing cards are drawn unless --force is given."""
-import os, re, sys, glob, textwrap
+Render from current metadata and artwork. Only write changed cards."""
+import io, os, re, sys, glob, textwrap
 from PIL import Image, ImageDraw, ImageFont
 
 FORCE = "--force" in sys.argv
@@ -81,9 +81,11 @@ def card(slug, fm):
     d.rectangle([0, H - 22, W, H], fill=MAGENTA)
     for x in range(10, W, 28):
         d.ellipse([x, H - 16, x + 8, H - 8], fill=YELLOW)
-    os.makedirs("assets/img/cards", exist_ok=True)
-    im.save(f"assets/img/cards/{slug}.jpg", quality=86, optimize=True)
+    buf = io.BytesIO()
+    im.save(buf, format="JPEG", quality=86, optimize=True)
+    return buf.getvalue()
 
+os.makedirs("assets/img/cards", exist_ok=True)
 n = 0
 for path in sorted(glob.glob("_posts/*.md")):
     slug = re.sub(r"^\d{4}-\d{2}-\d{2}-", "", os.path.basename(path))[:-3]
@@ -92,9 +94,13 @@ for path in sorted(glob.glob("_posts/*.md")):
     if not m: continue
     fm = m.group(1)
     out = f"assets/img/cards/{slug}.jpg"
-    if os.path.exists(out) and not FORCE and field(fm, "image"):
-        continue
-    card(slug, fm)
+    rendered = card(slug, fm)
+    if not FORCE and os.path.exists(out) and field(fm, "image"):
+        with open(out, "rb") as existing:
+            if existing.read() == rendered:
+                continue
+    with open(out, "wb") as dest:
+        dest.write(rendered)
     if not field(fm, "image"):
         text = "---\n" + fm + f"\nimage: /{out}" + "\n---\n" + text[m.end():]
         open(path, "w", encoding="utf-8").write(text)

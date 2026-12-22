@@ -7,6 +7,7 @@ director: "Gualtiero Jacopetti, Franco Prosperi"
 country: Italy
 music: "Riz Ortolani"
 genres: [mondo, documentary, exploitation]
+watch_guide: https://www.justwatch.com/uk/movie/goodbye-uncle-tom
 rating: 3
 verdict: "Grim mondo"
 poster: /assets/img/posters/goodbye-uncle-tom.jpg

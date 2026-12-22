@@ -8,6 +8,7 @@ country: Italy / France / West Germany
 starring: "Anthony Franciosa, Michele Mercier, Klaus Kinski, Peter Carsten, Karin Field"
 music: "Riz Ortolani"
 genres: [gothic horror, italian horror, ghost story]
+watch_guide: https://www.justwatch.com/uk/movie/web-of-the-spider
 rating: 2
 verdict: "Pale remake"
 trailer: S-po5MHH-EQ

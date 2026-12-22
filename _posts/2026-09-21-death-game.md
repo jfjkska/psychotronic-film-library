@@ -8,6 +8,7 @@ country: USA
 starring: "Sondra Locke, Colleen Camp, Seymour Cassel"
 music: "Jimmie Haskell"
 genres: [home invasion, psycho thriller, american exploitation]
+watch_guide: https://www.justwatch.com/uk/movie/death-game
 rating: 4
 verdict: "Guests from hell"
 trailer: L38IwbXMmUw

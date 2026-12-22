@@ -7,6 +7,7 @@ country: USA
 starring: "Stephen Knight, Cassandra Gava, Jimmy Stathis, Clara Perryman, Linnea Quigley"
 music: "James Ackley, Art Podell"
 genres: [american horror, erotic horror, vampire]
+watch_guide: https://www.justwatch.com/uk/movie/the-black-room-1984
 rating: 2
 verdict: "Room to let"
 poster: /assets/img/posters/the-black-room.jpg

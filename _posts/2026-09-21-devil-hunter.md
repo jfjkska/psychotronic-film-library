@@ -7,6 +7,7 @@ director: "Jess Franco"
 country: Spain / West Germany
 starring: "Ursula Buchfellner, Al Cliver, Antonio Mayans, Gisela Hahn, Werner Pochath"
 genres: [cannibal, video nasty, eurosleaze]
+watch_guide: https://www.justwatch.com/uk/movie/devil-hunter
 rating: 1
 verdict: "Video waste"
 excerpt: >-

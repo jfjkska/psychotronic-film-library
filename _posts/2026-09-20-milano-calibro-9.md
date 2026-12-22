@@ -11,6 +11,7 @@ music: "Luis Bacalov, Osanna"
 genres: [poliziottesco, italian crime, thriller]
 watch:
   - label: "Arrow Video Blu-ray"
+watch_guide: https://www.justwatch.com/uk/movie/caliber-9
 rating: 4
 verdict: "Milan hits hard"
 poster: /assets/img/posters/milano-calibro-9.jpg

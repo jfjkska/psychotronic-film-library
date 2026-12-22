@@ -9,6 +9,7 @@ starring: "Marki Bey, Robert Quarry, Don Pedro Colley, Richard Lawson, Zara Cull
 music: "Nick Zesses, Dino Fekaris"
 runtime: "91 min"
 genres: [blaxploitation, zombie, horror]
+watch_guide: https://www.justwatch.com/uk/movie/sugar-hill-1974
 rating: 4
 verdict: "Voodoo payback"
 poster: /assets/img/posters/sugar-hill.jpg

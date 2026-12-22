@@ -10,6 +10,7 @@ genres: [british horror, women in prison, psychodrama]
 watch:
   - label: "Kino Lorber / Redemption Blu-ray (US)"
   - label: "88 Films Pete Walker box set (UK)"
+watch_guide: https://www.justwatch.com/uk/movie/house-of-whipcord
 rating: 3
 verdict: "Private prison"
 poster: /assets/img/posters/house-of-whipcord.jpg

@@ -8,6 +8,7 @@ country: UK
 starring: "Ann Michelle, Vicki Michelle, Patricia Haines, Neil Hallett, Keith Buckley, James Chase"
 music: "Ted Dicks"
 genres: [british horror, occult horror, sexploitation]
+watch_guide: https://www.justwatch.com/uk/movie/virgin-witch
 rating: 4
 verdict: "British coven"
 poster: /assets/img/posters/the-virgin-witch.jpg

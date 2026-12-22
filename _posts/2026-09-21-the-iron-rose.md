@@ -8,6 +8,7 @@ country: France
 starring: "Francoise Pascal, Hugues Quester, Natalie Perrey, Mireille Dargent"
 music: "Pierre Raph"
 genres: [french horror, surreal, gothic]
+watch_guide: https://www.justwatch.com/uk/movie/the-iron-rose
 rating: 3
 verdict: "Graveyard date"
 trailer: oiY12wkVNF8

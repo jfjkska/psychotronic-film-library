@@ -16,16 +16,23 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: ruby/setup-ruby@v1
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: ruby/setup-ruby@145243922b4465b78e04dd66294782c7de45901f # v1.345.0
         with:
           ruby-version: "3.3"
           bundler-cache: true
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+      - name: Generate Connections from current reviews
+        run: |
+          python -m pip install --quiet pyyaml pillow
+          python tools/make_connections.py
       - name: Build with Jekyll
         run: bundle exec jekyll build
         env:
           JEKYLL_ENV: production
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: "22"
       - name: Install test dependency
@@ -34,5 +41,13 @@ jobs:
         run: node tools/test_library.cjs _site "$RUNNER_TEMP/library-tests/node_modules/jsdom"
       - name: Check review search metadata
         run: node tools/test_review_seo.cjs _site "$RUNNER_TEMP/library-tests/node_modules/jsdom"
+      - name: Check local links and fragment targets
+        run: python tools/test_links.py _site
+      - name: Check Connections data and interactions
+        run: |
+          node tools/test_connections.cjs
+          node tools/test_connections_ui.cjs "$RUNNER_TEMP/library-tests/node_modules/jsdom"
+      - name: Check share card updates
+        run: python tools/test_cards.py
       - name: Check who the visitor counter counts
         run: node tools/test_count.cjs _site "$RUNNER_TEMP/library-tests/node_modules/jsdom"

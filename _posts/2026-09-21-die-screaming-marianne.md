@@ -7,6 +7,7 @@ country: UK
 starring: "Susan George, Barry Evans, Christopher Sandford, Judy Huxtable, Leo Genn"
 music: "Cyril Ornadel"
 genres: [british exploitation, thriller, crime]
+watch_guide: https://www.justwatch.com/uk/movie/die-screaming-marianne
 rating: 3
 verdict: "Walker goes soft"
 trailer: Du-3OD4YMvs

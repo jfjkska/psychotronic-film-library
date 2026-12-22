@@ -10,6 +10,7 @@ music: "Cyril Ornadel"
 genres: [sex comedy, british exploitation]
 watch:
   - label: "UK DVD"
+watch_guide: https://www.justwatch.com/uk/movie/cool-it-carol
 rating: 3
 verdict: "London sleaze"
 poster: /assets/img/posters/cool-it-carol.jpg

@@ -9,6 +9,7 @@ country: Greece
 starring: "Peter Winter, Hristos Nomikos, Maria Aliferi, Jessica Dublin"
 music: "Nikos Lavranos"
 genres: [eurosleaze, sci-fi horror, espionage, buddy comedy]
+watch_guide: https://www.justwatch.com/uk/movie/death-has-blue-eyes
 rating: 3
 verdict: "Greek chaos"
 poster: /assets/img/posters/death-has-blue-eyes.jpg

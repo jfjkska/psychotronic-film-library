@@ -8,6 +8,7 @@ country: Italy
 starring: "Philippe Leroy, Dagmar Lassander, Lorenza Guerrieri, Varo Soleri"
 music: "Stelvio Cipriani"
 genres: [psychosexual thriller, italian thriller, eurosleaze]
+watch_guide: https://www.justwatch.com/uk/movie/the-laughing-woman
 rating: 4
 verdict: "Power games"
 trailer: 6DRUQ0f4dWs
