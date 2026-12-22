@@ -4,7 +4,7 @@ aka: "El ataque de los muertos sin ojos / Return of the Evil Dead"
 date: 2027-01-04 12:00:00 +0000
 year: 1973
 tmdb: 12550
-tmdb_poster: /u11LXQEdMwq51ISSpBSU3Vs94y0.jpg
+tmdb_poster: /ro2APVpXpSm1U6mKJ063tmbGPG1.jpg
 director: "Amando de Ossorio"
 country: Spain
 starring: "Tony Kendall, Esperanza Roy, Fernando Sancho, Frank Braña, Lone Fleming"
