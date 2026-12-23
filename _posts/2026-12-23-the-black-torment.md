@@ -24,6 +24,8 @@ excerpt: >-
   Robert Hartford-Davis's British gothic melodrama has all the horror finery
   and a very shouty John Turner, but it is over-egged to the point of ruin.
 imdb: tt0057890
+posters: [/assets/img/posters/the-black-torment-alt-1.jpg, /assets/img/posters/the-black-torment-alt-2.jpg, /assets/img/posters/the-black-torment-alt-3.jpg]
+image: /assets/img/cards/the-black-torment.jpg
 ---
 
 The Black Torment aka Estate of Insanity (1964) is a British gothic melodrama dressed up in its best horror finery. Directed by Robert Hartford-Davis, produced by Tony Tenser and Michael Klinger and written by Derek Ford and his brother Donald, it has British exploitation stamped all over it in bold letters.
