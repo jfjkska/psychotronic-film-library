@@ -26,6 +26,8 @@ excerpt: >-
 imdb: tt0057890
 posters: [/assets/img/posters/the-black-torment-alt-1.jpg, /assets/img/posters/the-black-torment-alt-2.jpg, /assets/img/posters/the-black-torment-alt-3.jpg]
 image: /assets/img/cards/the-black-torment.jpg
+stills: [/assets/img/stills/the-black-torment-1.jpg, /assets/img/stills/the-black-torment-2.jpg, /assets/img/stills/the-black-torment-3.jpg, /assets/img/stills/the-black-torment-4.jpg, /assets/img/stills/the-black-torment-5.jpg, /assets/img/stills/the-black-torment-6.jpg]
+keep_alts: true
 ---
 
 The Black Torment aka Estate of Insanity (1964) is a British gothic melodrama dressed up in its best horror finery. Directed by Robert Hartford-Davis, produced by Tony Tenser and Michael Klinger and written by Derek Ford and his brother Donald, it has British exploitation stamped all over it in bold letters.
