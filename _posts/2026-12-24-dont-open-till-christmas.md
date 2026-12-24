@@ -25,6 +25,8 @@ excerpt: >-
   gloriously messy British Christmas slasher, with a Caroline Munro cameo
   and plenty of seasonal slayings.
 imdb: tt0089038
+posters: [/assets/img/posters/dont-open-till-christmas-alt-1.jpg, /assets/img/posters/dont-open-till-christmas-alt-2.jpg, /assets/img/posters/dont-open-till-christmas-alt-3.jpg]
+image: /assets/img/cards/dont-open-till-christmas.jpg
 ---
 
 You'd better watch out, you'd better beware, Santasploitation is coming to town. Don't Open till Christmas (1984) is a British slasher directed and starring Edmund Purdom as Inspector Harris of New Scotland Yard. Written by exploitation auteur Derek Ford, who plays Circus Santa and does not see eye to eye with his killer in one of the most bizarre slayings in this bloody festive horror. A heavy-breathing, Santa-hating killer is stalking the good folk of London who happen to be wearing a red suit and beard. The British bobbies are reading the tabloid newspapers with the headline: "Three more slaying days till Christmas".
