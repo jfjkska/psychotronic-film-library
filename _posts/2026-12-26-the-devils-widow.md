@@ -29,7 +29,7 @@ excerpt: >-
   rules a coven of jet-set young things in the Scottish Borders, with Ian
   McShane, Stephanie Beacham and Pentangle's ballad weaving through it.
 imdb: tt0067822
-posters: [/assets/img/posters/the-devils-widow-alt-1.jpg, /assets/img/posters/the-devils-widow-alt-2.jpg, /assets/img/posters/the-devils-widow-alt-3.jpg]
+posters: [/assets/img/posters/the-devils-widow-alt-2.jpg, /assets/img/posters/the-devils-widow-alt-3.jpg]
 image: /assets/img/cards/the-devils-widow.jpg
 stills: [/assets/img/stills/the-devils-widow-1.jpg, /assets/img/stills/the-devils-widow-2.jpg, /assets/img/stills/the-devils-widow-3.jpg, /assets/img/stills/the-devils-widow-4.jpg, /assets/img/stills/the-devils-widow-5.jpg]
 keep_alts: true
