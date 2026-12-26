@@ -31,6 +31,8 @@ excerpt: >-
 imdb: tt0067822
 posters: [/assets/img/posters/the-devils-widow-alt-1.jpg, /assets/img/posters/the-devils-widow-alt-2.jpg, /assets/img/posters/the-devils-widow-alt-3.jpg]
 image: /assets/img/cards/the-devils-widow.jpg
+stills: [/assets/img/stills/the-devils-widow-1.jpg, /assets/img/stills/the-devils-widow-2.jpg, /assets/img/stills/the-devils-widow-3.jpg, /assets/img/stills/the-devils-widow-4.jpg, /assets/img/stills/the-devils-widow-5.jpg]
+keep_alts: true
 ---
 
 The Devil's Widow aka The Ballad of Tam Lin (1970) is the directorial debut of Roddy McDowall. A folk horror occult jewel that is ripe for rediscovery, its cast is headed by Ava Gardner as Michaela Cazaret, the matriarch of a coven of jet-setting young people. She calls them her children when feeling kind but don’t cross her. Among her coven of beautiful people is a who’s who of Brit thesps: Ian McShane, Sinéad Cusack, Jenny Hanley (The Flesh and Blood Show), Madeline Smith and Joanna Lumley. It soon becomes apparent Michaela’s attitude to her enthralled flock is easy come, easy go.
