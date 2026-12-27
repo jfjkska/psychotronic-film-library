@@ -11,7 +11,7 @@ genres: [erotic thriller, eurosleaze, giallo]
 watch:
   - label: "Severin Films Blu-ray (US)"
 rating: 4
-verdict: "Acid sleaze"
+verdict: "Revenge on acid"
 poster: /assets/img/posters/emanuelle-e-francoise.jpg
 trailer: 7TrPLO_NMyU
 tracks:
@@ -26,6 +26,7 @@ imdb: tt0074472
 stills: [/assets/img/stills/emanuelle-e-francoise-3.jpg, /assets/img/stills/emanuelle-e-francoise-1.jpg, /assets/img/stills/emanuelle-e-francoise-a397f5f1ea08.jpg, /assets/img/stills/emanuelle-e-francoise-2.jpg, /assets/img/stills/emanuelle-e-francoise-4.jpg]
 tmdb_poster: /a0HQlwHETO2FuidcvrpWEYbiEe6.jpg
 posters: [/assets/img/posters/emanuelle-e-francoise-alt-1.jpg, /assets/img/posters/emanuelle-e-francoise-alt-2.jpg, /assets/img/posters/emanuelle-e-francoise-alt-3.jpg]
+keep_alts: true
 ---
 
 Emanuelle e Françoise (1975) is an interesting erotic thriller from Bruno Mattei

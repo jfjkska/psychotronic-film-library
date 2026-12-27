@@ -11,7 +11,7 @@ music: "Bruno Nicolai"
 runtime: "94 min"
 genres: [giallo, occult horror]
 rating: 5
-verdict: "London coven"
+verdict: "Stylish suspense"
 poster: /assets/img/posters/all-the-colors-of-the-dark.jpg
 fetch_posters: false
 watch:

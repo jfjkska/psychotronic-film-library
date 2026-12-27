@@ -10,7 +10,7 @@ music: "Stelvio Cipriani"
 genres: [occult horror, giallo, italian horror]
 watch_guide: https://www.justwatch.com/uk/movie/tragic-ceremony
 rating: 3
-verdict: "Black mass"
+verdict: "Bloody but uneven"
 trailer: XXauEwo5_3E
 tracks:
   - title: "Stelvio Cipriani – music from Tragic Ceremony"
@@ -24,6 +24,7 @@ poster: /assets/img/posters/tragic-ceremony.jpg
 tmdb_poster: /wpIXmgoAkxrmYY5LgezXOgHux16.jpg
 posters: [/assets/img/posters/tragic-ceremony-alt-1.jpg, /assets/img/posters/tragic-ceremony-alt-2.jpg, /assets/img/posters/tragic-ceremony-alt-3.jpg]
 image: /assets/img/cards/tragic-ceremony.jpg
+keep_alts: true
 ---
 
 Tragic Ceremony is an occult slasher from 1972. It involves a black mass

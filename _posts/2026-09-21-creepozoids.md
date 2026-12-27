@@ -9,7 +9,7 @@ music: "Guy Moon"
 genres: [sci-fi horror, creature feature, american exploitation]
 watch_guide: https://www.justwatch.com/uk/movie/creepozoids
 rating: 3
-verdict: "Corridor horror"
+verdict: "Cheap rat thrills"
 trailer: EZhHBKisyT0
 tracks:
   - title: "Guy Moon – Creepozoids Main Theme"
@@ -24,6 +24,7 @@ poster: /assets/img/posters/creepozoids.jpg
 tmdb_poster: /tWYM9LJ5Y8clU60E70Ip2Amuotk.jpg
 posters: [/assets/img/posters/creepozoids-alt-1.jpg, /assets/img/posters/creepozoids-alt-2.jpg, /assets/img/posters/creepozoids-alt-3.jpg]
 image: /assets/img/cards/creepozoids.jpg
+keep_alts: true
 ---
 
 Creepozoids is a fun watch. Directed by David DeCoteau in fifteen days, and it

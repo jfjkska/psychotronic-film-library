@@ -10,7 +10,7 @@ music: "Carlo Rustichelli"
 genres: [italian horror, gothic horror, period]
 watch_guide: https://www.justwatch.com/uk/movie/the-long-hair-of-death
 rating: 3
-verdict: "Gothic Steele"
+verdict: "Steele shines"
 poster: /assets/img/posters/long-hair-of-death.jpg
 trailer: v0Sw2wii7vc
 tracks:
@@ -26,6 +26,7 @@ wide_art: [/assets/img/stills/long-hair-of-death-1.jpg]
 tmdb_poster: /5ZGYmHsfoT3ajZ6VrrNwkNqQieQ.jpg
 posters: [/assets/img/posters/long-hair-of-death-alt-1.jpg, /assets/img/posters/long-hair-of-death-alt-2.jpg, /assets/img/posters/long-hair-of-death-alt-3.jpg]
 image: /assets/img/cards/long-hair-of-death.jpg
+keep_alts: true
 ---
 
 Long Hair of Death (1964), directed by Antonio Margheriti, is a gothic

@@ -10,7 +10,7 @@ music: "Ronald Stein"
 genres: [black comedy, american horror, cult]
 watch_guide: https://www.justwatch.com/uk/movie/spider-baby
 rating: 4
-verdict: "Family madness"
+verdict: "Strange and unhinged"
 trailer: vNaJ5qh9Zg0
 tracks:
   - title: "Ronald Stein – Spider Baby (Opening Title Song)"
@@ -26,6 +26,7 @@ tmdb_poster: /pKKJsmTGt5MndLT8gBfl1pMp4fU.jpg
 posters: [/assets/img/posters/spider-baby-alt-1.jpg, /assets/img/posters/spider-baby-alt-2.jpg, /assets/img/posters/spider-baby-alt-3.jpg]
 image: /assets/img/cards/spider-baby.jpg
 wide_art: [/assets/img/stills/spider-baby-f5f945243062.jpg]
+keep_alts: true
 ---
 
 Jack Hill's Spider Baby (1967) is an intriguing and strange film, with Lon

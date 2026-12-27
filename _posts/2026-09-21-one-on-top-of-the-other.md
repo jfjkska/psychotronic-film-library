@@ -9,7 +9,7 @@ starring: "Jean Sorel, Marisa Mell, Elsa Martinelli, Alberto de Mendoza, John Ir
 music: "Riz Ortolani"
 genres: [giallo, erotic thriller, italian crime]
 rating: 4
-verdict: "Early Fulci"
+verdict: "Mell steals it"
 trailer: QZsaaDqxGlI
 tracks:
   - title: "Riz Ortolani – Una sull'altra (main theme)"
@@ -27,6 +27,7 @@ poster: /assets/img/posters/one-on-top-of-the-other.jpg
 tmdb_poster: /hX48w6tmXDdK7rO1lKBCR9lnIFy.jpg
 posters: [/assets/img/posters/one-on-top-of-the-other-alt-1.jpg, /assets/img/posters/one-on-top-of-the-other-alt-2.jpg, /assets/img/posters/one-on-top-of-the-other-alt-3.jpg]
 image: /assets/img/cards/one-on-top-of-the-other.jpg
+keep_alts: true
 ---
 
 One on Top of the Other, aka The Perversion Story (1969), is Lucio Fulci's

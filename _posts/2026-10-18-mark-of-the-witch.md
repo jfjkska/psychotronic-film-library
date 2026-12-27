@@ -10,7 +10,7 @@ runtime: "84 min"
 genres: [horror, occult]
 watch_guide: https://www.justwatch.com/uk/movie/mark-of-the-witch
 rating: 4
-verdict: "Campus coven"
+verdict: "Walsh bewitches"
 poster: /assets/img/posters/mark-of-the-witch.jpg
 fetch_posters: false
 keep_alts: true

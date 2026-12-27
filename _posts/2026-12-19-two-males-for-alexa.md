@@ -12,7 +12,7 @@ music: "Piero Piccioni"
 runtime: "87 min"
 genres: [giallo, eurosleaze, italian thriller]
 rating: 2
-verdict: "Lounge giallo"
+verdict: "Ponderous giallo"
 poster: /assets/img/posters/two-males-for-alexa.jpg
 watch:
   - label: "Amazon Prime Video (UK, free with ads)"

@@ -12,7 +12,7 @@ runtime: "93 min"
 genres: [ozploitation, sci-fi, exploitation]
 watch_guide: https://www.justwatch.com/uk/movie/turkey-shoot-1982
 rating: 4
-verdict: "Ozploitation"
+verdict: "Tasteless triumph"
 poster: /assets/img/posters/turkey-shoot.jpg
 tmdb_poster: /837jSfdQYvhqToMPfAGdci6zszG.jpg
 keep_alts: true
