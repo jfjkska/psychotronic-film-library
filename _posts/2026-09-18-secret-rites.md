@@ -13,7 +13,7 @@ watch:
   - label: "BFI Player rental"
 watch_guide: https://www.justwatch.com/uk/movie/secret-rites
 rating: 4
-verdict: "Coven fever"
+verdict: "Essential occult"
 poster: /assets/img/posters/secret-rites.jpg
 excerpt: >-
   A pseudo-documentary in ceremonial robes: sexploitation director Derek Ford
@@ -25,6 +25,7 @@ stills: [/assets/img/stills/secret-rites-1.jpg]
 wide_art: [/assets/img/stills/secret-rites-2.jpg]
 tmdb_poster: /uUMWKHVWB8FfCF9b89uKQnUZJVO.jpg
 posters: [/assets/img/posters/secret-rites-alt-1.jpg]
+keep_alts: true
 ---
 
 Secret Rites (1971) is a pseudo-documentary dressed in ceremonial robes which

@@ -12,7 +12,7 @@ watch:
   - label: "Arrow Video, in the Blood Hunger: The Films of José Larraz box set"
 watch_guide: https://www.justwatch.com/uk/movie/whirlpool-1970
 rating: 3
-verdict: "Kinky weekend"
+verdict: "Deadly exposure"
 poster: /assets/img/posters/whirlpool.jpg
 trailer: AL_oqPatoVA
 tracks:
@@ -29,6 +29,7 @@ imdb: tt0065210
 stills: [/assets/img/stills/whirlpool-a6a428c2414d.jpg, /assets/img/stills/whirlpool-ab6ab1618f29.jpg, /assets/img/stills/whirlpool-3.jpg, /assets/img/stills/whirlpool-4.jpg, /assets/img/stills/whirlpool-05ab86d989b3.jpg, /assets/img/stills/whirlpool-f1fb28aa6be6.jpg, /assets/img/stills/whirlpool-1.jpg]
 tmdb_poster: /atym544B2nf0GWCxiAzljJdpD84.jpg
 posters: [/assets/img/posters/whirlpool-alt-1.jpg, /assets/img/posters/whirlpool-alt-2.jpg]
+keep_alts: true
 ---
 
 Whirlpool, a.k.a. She Died with Her Boots On, is the 1970 debut from Spanish

@@ -12,7 +12,7 @@ watch:
   - label: "UK DVD"
 watch_guide: https://www.justwatch.com/uk/movie/cool-it-carol
 rating: 3
-verdict: "London sleaze"
+verdict: "One for Walker fans"
 poster: /assets/img/posters/cool-it-carol.jpg
 trailer: MfDbaJUCpOg
 tracks:
@@ -27,6 +27,7 @@ imdb: tt0065575
 stills: [/assets/img/stills/cool-it-carol-1.jpg, /assets/img/stills/cool-it-carol-3.jpg, /assets/img/stills/cool-it-carol-2.jpg]
 tmdb_poster: /AtA3Fwck26BpX28YYOZyJlolkAU.jpg
 posters: [/assets/img/posters/cool-it-carol-alt-1.jpg, /assets/img/posters/cool-it-carol-alt-2.jpg]
+keep_alts: true
 ---
 
 Pete Walker's sex comedy exploitationer (sic) from 1970 was based on a report

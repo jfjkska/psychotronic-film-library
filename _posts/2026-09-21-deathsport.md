@@ -9,7 +9,7 @@ music: "Andrew Stein"
 genres: [post-apocalyptic, american exploitation, sci-fi]
 watch_guide: https://www.justwatch.com/uk/movie/deathsport
 rating: 3
-verdict: "Biker chaos"
+verdict: "All bang, no brains"
 trailer: HuIFZvcV2NQ
 tracks:
   - title: "Andy Stein – Deathsport (soundtrack)"
@@ -25,6 +25,7 @@ poster: /assets/img/posters/deathsport.jpg
 tmdb_poster: /shke7xfz0Jht0ElHBqiZShdqFTD.jpg
 posters: [/assets/img/posters/deathsport-alt-1.jpg, /assets/img/posters/deathsport-alt-2.jpg, /assets/img/posters/deathsport-alt-3.jpg]
 image: /assets/img/cards/deathsport.jpg
+keep_alts: true
 ---
 
 Deathsport (1978) is sometimes described as a sequel to Paul Bartel's satire

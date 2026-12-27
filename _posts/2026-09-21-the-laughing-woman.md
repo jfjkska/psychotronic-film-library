@@ -10,7 +10,7 @@ music: "Stelvio Cipriani"
 genres: [psychosexual thriller, italian thriller, eurosleaze]
 watch_guide: https://www.justwatch.com/uk/movie/the-laughing-woman
 rating: 4
-verdict: "Power games"
+verdict: "Dark and groovy"
 trailer: 6DRUQ0f4dWs
 tracks:
   - title: "Stelvio Cipriani – Femina ridens (Opening Titles)"
@@ -25,6 +25,7 @@ poster: /assets/img/posters/the-laughing-woman.jpg
 tmdb_poster: /cB8dGlml8leFGW6D32jU08d5343.jpg
 posters: [/assets/img/posters/the-laughing-woman-alt-1.jpg, /assets/img/posters/the-laughing-woman-alt-2.jpg, /assets/img/posters/the-laughing-woman-alt-3.jpg]
 image: /assets/img/cards/the-laughing-woman.jpg
+keep_alts: true
 ---
 
 Italian psychosexual thriller The Laughing Woman (1969) is a really

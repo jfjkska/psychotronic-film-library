@@ -10,7 +10,7 @@ music: "Berto Pisano"
 genres: [giallo, sleaze, italian thriller]
 watch_guide: https://www.justwatch.com/uk/movie/strip-nude-for-your-killer
 rating: 3
-verdict: "Pure sadism"
+verdict: "Bloody and sordid"
 trailer: M_BYFP3uxh4
 tracks:
   - title: "Berto Pisano – the opening titles"
@@ -25,6 +25,7 @@ poster: /assets/img/posters/strip-nude-for-your-killer.jpg
 tmdb_poster: /kLReiTohttxm8oYJ6sdBIo4trNb.jpg
 posters: [/assets/img/posters/strip-nude-for-your-killer-alt-1.jpg, /assets/img/posters/strip-nude-for-your-killer-alt-2.jpg, /assets/img/posters/strip-nude-for-your-killer-alt-3.jpg]
 image: /assets/img/cards/strip-nude-for-your-killer.jpg
+keep_alts: true
 ---
 
 With a title like Strip Nude for Your Killer (1975), you are going to expect

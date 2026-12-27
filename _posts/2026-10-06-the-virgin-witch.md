@@ -10,7 +10,7 @@ music: "Ted Dicks"
 genres: [british horror, occult horror, sexploitation]
 watch_guide: https://www.justwatch.com/uk/movie/virgin-witch
 rating: 4
-verdict: "British coven"
+verdict: "Occult classic"
 poster: /assets/img/posters/the-virgin-witch.jpg
 trailer: MH02XCLBmFk
 tracks:
@@ -28,6 +28,7 @@ stills: [/assets/img/stills/the-virgin-witch-4.jpg, /assets/img/stills/the-virgi
 wide_art: [/assets/img/stills/the-virgin-witch-1.jpg]
 tmdb_poster: /i5rj2cZFI2RCYzPVtgCZ8HjeYtX.jpg
 posters: [/assets/img/posters/the-virgin-witch-alt-1.jpg, /assets/img/posters/the-virgin-witch-alt-2.jpg, /assets/img/posters/the-virgin-witch-alt-3.jpg]
+keep_alts: true
 ---
 
 The Virgin Witch (1971) is an occult exploitation classic directed by Ray

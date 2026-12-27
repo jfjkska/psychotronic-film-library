@@ -8,7 +8,7 @@ starring: "Ayn Ruymen, Lucille Benson, John Ventantonio, Laurie Main, Stanley Li
 music: "Hugo Friedhofer"
 genres: [psycho horror, exploitation, black comedy]
 rating: 3
-verdict: "Arthouse sleaze"
+verdict: "Odd but interesting"
 trailer: cuLeNq3CCV4
 excerpt: >-
   Paul Bartel's debut, half art house study of gender expectation and half
@@ -20,6 +20,7 @@ poster: /assets/img/posters/private-parts.jpg
 tmdb_poster: /AlCjCjjct3VcQqtrK1nKZuevaWx.jpg
 posters: [/assets/img/posters/private-parts-alt-1.jpg, /assets/img/posters/private-parts-alt-2.jpg, /assets/img/posters/private-parts-alt-3.jpg]
 image: /assets/img/cards/private-parts.jpg
+keep_alts: true
 ---
 
 Private Parts (1972) is Paul Bartel's feature debut. It is part art house
