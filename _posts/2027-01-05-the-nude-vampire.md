@@ -12,7 +12,7 @@ music: "Yvon Gérault, François Tusques, Acanthus"
 runtime: 85 min
 genres: [french horror, erotic vampire, surreal]
 rating: 4
-verdict: "Rollin's beach"
+verdict: "Surreal and see-through"
 poster: /assets/img/posters/the-nude-vampire.jpg
 double_bill: the-shiver-of-the-vampires
 watch:
