@@ -12,7 +12,7 @@ music: "Jaime Mendoza-Nava"
 runtime: "86 min"
 genres: [american exploitation, crime]
 rating: 3
-verdict: "Hell raisers"
+verdict: "Don't take them home"
 poster: /assets/img/posters/the-female-bunch.jpg
 watch:
   - label: "Severin Blu-ray (US, region free, with Blood & Flesh)"
