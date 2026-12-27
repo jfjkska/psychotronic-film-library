@@ -12,7 +12,7 @@ music: "Carlo Savina"
 runtime: 92 min
 genres: [italian horror, possession horror]
 rating: 3
-verdict: "Frogs and green slime"
+verdict: "Messy exorploitation"
 poster: /assets/img/posters/the-house-of-exorcism.jpg
 double_bill: lisa-and-the-devil
 watch:
