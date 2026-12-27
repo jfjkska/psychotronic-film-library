@@ -32,6 +32,8 @@ excerpt: >-
 imdb: tt0086176
 posters: [/assets/img/posters/rats-night-of-terror-alt-1.jpg, /assets/img/posters/rats-night-of-terror-alt-2.jpg, /assets/img/posters/rats-night-of-terror-alt-3.jpg]
 image: /assets/img/cards/rats-night-of-terror.jpg
+stills: [/assets/img/stills/rats-night-of-terror-1.jpg, /assets/img/stills/rats-night-of-terror-2.jpg, /assets/img/stills/rats-night-of-terror-3.jpg, /assets/img/stills/rats-night-of-terror-4.jpg, /assets/img/stills/rats-night-of-terror-5.jpg, /assets/img/stills/rats-night-of-terror-6.jpg]
+keep_alts: true
 ---
 
 Rats: Night of Terror (1984) is directed by Bruno Mattei and co-written by Mattei and long-time collaborator Claudio Fragasso. The film opens with an explanation on the current state of society. It is 225 AB (After the Bomb), there are two distinct races of humans living in the post-apocalyptic Earth. Those who moved underground to live outside the radiation and build a new society and the new primitives who have decided to scavenge above ground in tribes. We are introduced to one tribe of primitives who descend on a city to look for shelter. With names like Video, Lucifer, Duke, Taurus and the only black member called Chocolate, you know they are a colourful bunch. They are led by Kurt who has a shaky command with Duke vying to usurp him at every moment. The other women in the group have opted for more regular names: Lilith, Diana and the increasingly hysterical Myrna.
