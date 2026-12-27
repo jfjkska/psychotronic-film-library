@@ -15,7 +15,7 @@ runtime: "88 min"                           # optional
 version: "Arrow Blu-ray, uncut"             # optional: the cut or copy you watched
 genres: [giallo, horror]                    # one or more, in square brackets
 rating: 3                                   # 0 to 5 eyes (0 hides the rating)
-verdict: "Two-word verdict"                 # optional, stamped on the poster
+verdict: "Slay bells"                       # optional, stamped on the poster: a joke or an opinion, never just a description
 poster: /assets/img/posters/film-title.jpg  # optional, drop the image in that folder
 # Choose from the numbered stills sheet after the first artwork run.
 # still_picks: [3, 1, 2, 5, 6]

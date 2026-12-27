@@ -16,7 +16,12 @@ for the sharpest genuine copy of that exact artwork first, and compare suitable
 portrait alternatives. Check the actual image detail as well as its dimensions;
 upscaling a small image does not improve its quality. Keep landscape posters and
 other wide artwork in the gallery. If no better copy is available, keep the
-supplied image and say so. Keep verdict stamps short so they fit the poster.
+supplied image and say so.
+
+The verdict stamp is a joke or an opinion, never just a description. "Slay bells"
+and "Walker's worst" work; "London coven" only says what the film is about. Take it
+from what the review says, make sure it doesn't clash with the rating, and keep it
+to two to four words (about 20 letters) so it fits the poster.
 
 ## 2. Write the review
 
