@@ -48,7 +48,7 @@ Lucifer replies, "Can't you shut up, I was just getting ready to blast off."
 
 It's not long before the night of terror unfolds with the hungry rodents picking off the group.
 
-It's not long before Lilith is entered and eaten from the inside by one of the rats, Noah is mobbed by the furry adversaries and is torched by Kurt with his flame thrower. It's all too much for Myrna: "I don't want to die, don't let the rats eat me."
+Events take a gruesome turn when Lilith is entered and eaten from the inside by one of the rats, Noah is mobbed by the furry adversaries and is torched by Kurt with his flame thrower. It's all too much for Myrna: "I don't want to die, don't let the rats eat me."
 
 The rats chew through tyres on the group's motorbike, leaving them stranded except for an armoured car. This proves useless as the rats invade the vehicle when a rebellious Duke wants out and decides to take Myrna with him. It all goes pear shaped when a hand grenade held by Duke goes off killing him, Myrna and more of the swarming rattus. Outnumbered and apparently outwitted, the tribe look ever more desperate.
 
