@@ -41,6 +41,7 @@ body_class: review-page
           {%- for w in words -%}{%- if w.size > longest -%}{%- assign longest = w.size -%}{%- endif -%}{%- endfor %}
           <h1 style="--longest: {{ longest }}">{{ page.title | escape }}</h1>
           {% if page.aka %}<p class="aka">aka {{ page.aka | escape }}</p>{% endif %}
+          {% if page.double_bill %}{% assign partner = site.posts | where: 'slug', page.double_bill | first %}{% if partner %}<p class="double-bill"><a href="{{ partner.url | relative_url }}"><span>Double bill</span> with {{ partner.title | escape }}{% if partner.year %} ({{ partner.year }}){% endif %}</a></p>{% endif %}{% endif %}
           <div class="ratingline">
             {% if page.rating > 0 %}{% include rating.html rating=page.rating %}{% endif %}
           </div>
@@ -66,6 +67,7 @@ body_class: review-page
         <a href="mailto:?subject={{ page.title | url_encode }}&amp;body={{ page.url | absolute_url | url_encode }}">Email</a>
         <span class="share-status" role="status" aria-live="polite" data-share-status></span>
       </div>
+      {% include double-bill.html %}
       <div class="media">
         {% if page.stills.size > 0 %}
           {% assign frames = page.stills.size | at_most: 4 %}

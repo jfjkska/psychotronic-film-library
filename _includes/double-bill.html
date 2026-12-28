@@ -1,0 +1,22 @@
+{% comment %}
+  Shows a double bill as a set: both posters overlapping in one frame, earlier film first.
+  Needs `double_bill: <partner slug>` on both reviews; shows nothing until the partner exists.
+{% endcomment %}
+{%- assign partner = site.posts | where: 'slug', page.double_bill | first -%}
+{%- if page.double_bill and partner -%}
+{%- if partner.year < page.year -%}{%- assign one = partner -%}{%- assign two = page -%}{%- else -%}{%- assign one = page -%}{%- assign two = partner -%}{%- endif -%}
+<section class="pair" aria-label="Double bill">
+  <div class="pair-posters">
+    {%- for n in (1..2) -%}
+    {%- if n == 1 -%}{%- assign film = one -%}{%- else -%}{%- assign film = two -%}{%- endif -%}
+    {%- capture art -%}<img src="{{ film.poster | thumb: 400 | relative_url }}" alt="Poster for {{ film.title | escape }} ({{ film.year }})" width="300" height="450" loading="lazy">{%- endcapture -%}
+    {%- if film.url == page.url -%}<span class="pair-poster">{{ art }}</span>{%- else -%}<a class="pair-poster" href="{{ film.url | relative_url }}">{{ art }}</a>{%- endif -%}
+    {%- endfor -%}
+  </div>
+  <div class="pair-text">
+    <h2 class="pair-label">Double bill</h2>
+    <p class="pair-titles">{{ one.title | escape }} <span>&amp;</span> {{ two.title | escape }}</p>
+    <a class="pair-link" href="{{ partner.url | relative_url }}">Read {{ partner.title | escape }} →</a>
+  </div>
+</section>
+{%- endif -%}
