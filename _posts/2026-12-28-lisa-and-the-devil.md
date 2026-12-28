@@ -29,6 +29,8 @@ tracks:
 excerpt: >-
   Mario Bava's dreamlike, macabre art house horror, with Elke Sommer lost in a dilapidated villa and Telly Savalas as its lollipop-sucking butler.
 imdb: tt0068863
+posters: [/assets/img/posters/lisa-and-the-devil-alt-1.jpg, /assets/img/posters/lisa-and-the-devil-alt-2.jpg, /assets/img/posters/lisa-and-the-devil-alt-3.jpg]
+image: /assets/img/cards/lisa-and-the-devil.jpg
 ---
 
 Lisa and the Devil (1973) and The House of Exorcism (1975) are two versions of the same film produced by Alfredo Leone and directed by Mario Bava.

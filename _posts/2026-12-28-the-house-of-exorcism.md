@@ -26,6 +26,8 @@ tracks:
 excerpt: >-
   Lisa and the Devil lost money, so its producer recut it to cash in on The Exorcist. Elke Sommer contorts, bites and foams through pure messy exorploitation.
 imdb: tt3420392
+posters: [/assets/img/posters/the-house-of-exorcism-alt-1.jpg, /assets/img/posters/the-house-of-exorcism-alt-2.jpg, /assets/img/posters/the-house-of-exorcism-alt-3.jpg]
+image: /assets/img/cards/the-house-of-exorcism.jpg
 ---
 
 Lisa and the Devil (1973) and The House of Exorcism (1975) are two versions of the same film produced by Alfredo Leone and directed by Mario Bava.
