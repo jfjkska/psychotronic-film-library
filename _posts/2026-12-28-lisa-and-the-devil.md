@@ -31,6 +31,8 @@ excerpt: >-
 imdb: tt0068863
 posters: [/assets/img/posters/lisa-and-the-devil-alt-1.jpg, /assets/img/posters/lisa-and-the-devil-alt-2.jpg, /assets/img/posters/lisa-and-the-devil-alt-3.jpg]
 image: /assets/img/cards/lisa-and-the-devil.jpg
+stills: [/assets/img/stills/lisa-and-the-devil-1.jpg, /assets/img/stills/lisa-and-the-devil-2.jpg, /assets/img/stills/lisa-and-the-devil-3.jpg, /assets/img/stills/lisa-and-the-devil-4.jpg, /assets/img/stills/lisa-and-the-devil-5.jpg, /assets/img/stills/lisa-and-the-devil-6.jpg]
+keep_alts: true
 ---
 
 Lisa and the Devil (1973) and The House of Exorcism (1975) are two versions of the same film produced by Alfredo Leone and directed by Mario Bava.
