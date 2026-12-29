@@ -2435,6 +2435,7 @@ footer {
 .follow { display: flex; justify-content: center; align-items: center; text-align: center; gap: 28px; }
 footer { justify-content: center; gap: 18px; text-align: center; }
 footer span { width: 100%; }
+footer .terms { font-size: 12px; color: #e2c6d4; }
 
 /* Top Rated: eye icons as section heads with a rule running off them */
 .top-shelf-page .page-head h1 { margin: 10px 0 18px; }
