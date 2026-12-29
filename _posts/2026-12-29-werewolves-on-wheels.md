@@ -25,7 +25,7 @@ excerpt: >-
   problem. More shaggy dog story than lycanthropic horror, but Don Gere's
   stripped down psych blues is worth the trip.
 imdb: tt0067972
-posters: [/assets/img/posters/werewolves-on-wheels-alt-1.jpg, /assets/img/posters/werewolves-on-wheels-alt-2.jpg, /assets/img/posters/werewolves-on-wheels-alt-3.jpg]
+posters: [/assets/img/posters/werewolves-on-wheels-alt-1.jpg, /assets/img/posters/werewolves-on-wheels-alt-2.jpg]
 image: /assets/img/cards/werewolves-on-wheels.jpg
 stills: [/assets/img/stills/werewolves-on-wheels-1.jpg, /assets/img/stills/werewolves-on-wheels-2.jpg, /assets/img/stills/werewolves-on-wheels-3.jpg]
 keep_alts: true
