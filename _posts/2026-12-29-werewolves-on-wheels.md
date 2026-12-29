@@ -27,6 +27,8 @@ excerpt: >-
 imdb: tt0067972
 posters: [/assets/img/posters/werewolves-on-wheels-alt-1.jpg, /assets/img/posters/werewolves-on-wheels-alt-2.jpg, /assets/img/posters/werewolves-on-wheels-alt-3.jpg]
 image: /assets/img/cards/werewolves-on-wheels.jpg
+stills: [/assets/img/stills/werewolves-on-wheels-1.jpg, /assets/img/stills/werewolves-on-wheels-2.jpg, /assets/img/stills/werewolves-on-wheels-3.jpg]
+keep_alts: true
 ---
 
 Werewolves on Wheels (1971) is an American occult biker exploitation film. Directed by Michel Levesque and written by Levesque and David M. Kaufman.
