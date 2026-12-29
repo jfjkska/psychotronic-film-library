@@ -1,6 +1,34 @@
 ---
 layout: null
 ---
+# The crawlers named in this first group collect text to train AI models or
+# fetch pages on behalf of a chatbot; the reviews are not offered for either.
+# Search engines and link previews (including Facebook's facebookexternalhit)
+# are not in it and stay welcome.
+User-agent: GPTBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: anthropic-ai
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: meta-externalagent
+User-agent: meta-externalfetcher
+User-agent: FacebookBot
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: Amazonbot
+User-agent: Perplexity-User
+User-agent: cohere-ai
+User-agent: cohere-training-data-crawler
+User-agent: Diffbot
+User-agent: Omgilibot
+User-agent: ImagesiftBot
+User-agent: AI2Bot
+User-agent: Timpibot
+User-agent: YouBot
+Disallow: /
+
 # The genre and search links on review pages (/?genre=..., /?q=...) are the
 # homepage with a filter applied. There are hundreds of them, and crawling
 # them uses up visits that should go to the reviews themselves.
