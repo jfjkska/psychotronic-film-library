@@ -326,7 +326,7 @@ for path in sorted(glob.glob("_posts/*.md")):
         if skip_poster and not fp:
             print(f"skip  {slug}: poster already {width}px wide")
             main_img = Image.open(current).convert("RGB") if os.path.exists(current) else None
-            if REVARIANTS or not re.search(r"^posters:", fm, re.M):
+            if REVARIANTS or (not re.search(r"^posters:", fm, re.M) and field(fm, "keep_alts") not in ("true", "yes", "1")):
                 if variants(slug, movie, path, main_img, posters_all): changed.append(slug + " (variants)")
             continue
         fp = fp or best_poster(movie["id"])
@@ -344,7 +344,7 @@ for path in sorted(glob.glob("_posts/*.md")):
         if im.width <= width and ratio < 0.8 and not FORCE and not pinned:
             print(f"skip  {slug}: TMDB poster ({im.width}px) is no wider than current ({width}px)")
             main_img = Image.open(current).convert("RGB") if os.path.exists(current) else None
-            if REVARIANTS or not re.search(r"^posters:", fm, re.M):
+            if REVARIANTS or (not re.search(r"^posters:", fm, re.M) and field(fm, "keep_alts") not in ("true", "yes", "1")):
                 if variants(slug, movie, path, main_img, posters_all): changed.append(slug + " (variants)")
             continue
         w = min(900, im.width)
