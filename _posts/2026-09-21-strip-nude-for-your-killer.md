@@ -22,8 +22,7 @@ imdb: tt0073470
 stills: [/assets/img/stills/strip-nude-for-your-killer-177853033763.jpg, /assets/img/stills/strip-nude-for-your-killer-3.jpg, /assets/img/stills/strip-nude-for-your-killer-2.jpg, /assets/img/stills/strip-nude-for-your-killer-3bd2c7eb9c9d.jpg, /assets/img/stills/strip-nude-for-your-killer-1.jpg, /assets/img/stills/strip-nude-for-your-killer-31a866bb3228.jpg]
 wide_art: [/assets/img/stills/strip-nude-for-your-killer-4.jpg]
 poster: /assets/img/posters/strip-nude-for-your-killer.jpg
-tmdb_poster: /kLReiTohttxm8oYJ6sdBIo4trNb.jpg
-posters: [/assets/img/posters/strip-nude-for-your-killer-alt-1.jpg, /assets/img/posters/strip-nude-for-your-killer-alt-2.jpg, /assets/img/posters/strip-nude-for-your-killer-alt-3.jpg]
+tmdb_poster: /v0d251PoATpBQnS2DJqSof3YMp8.jpg
 image: /assets/img/cards/strip-nude-for-your-killer.jpg
 keep_alts: true
 ---

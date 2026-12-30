@@ -24,8 +24,9 @@ stills: [/assets/img/stills/lips-of-blood-1.jpg, /assets/img/stills/lips-of-bloo
 wide_art: [/assets/img/stills/lips-of-blood-3.jpg]
 poster: /assets/img/posters/lips-of-blood.jpg
 tmdb_poster: /hAbczLjK3kmKyNvPH7LFf34ODMz.jpg
-posters: [/assets/img/posters/lips-of-blood-alt-1.jpg, /assets/img/posters/lips-of-blood-alt-2.jpg, /assets/img/posters/lips-of-blood-alt-3.jpg]
+posters: [/assets/img/posters/lips-of-blood-alt-1.jpg]
 image: /assets/img/cards/lips-of-blood.jpg
+keep_alts: true
 ---
 
 More Jean Rollin, from 1975. Lips of Blood concerns Frederick trying to piece

@@ -4,7 +4,7 @@ aka: "Lisa e il diavolo"
 date: 2026-12-28 12:01:00 +0000
 year: 1973
 tmdb: 5483
-tmdb_poster: /kc1bN9JhSqbezrGcMt8lAvpmXnX.jpg
+tmdb_poster: /ccJkc1DVLgaeMmXx4rrZLzmVG5Y.jpg
 director: "Mario Bava"
 country: Italy / Spain / West Germany
 starring: "Elke Sommer, Telly Savalas, Sylva Koscina, Alida Valli, Alessio Orano"
@@ -29,7 +29,7 @@ tracks:
 excerpt: >-
   Mario Bava's dreamlike, macabre art house horror, with Elke Sommer lost in a dilapidated villa and Telly Savalas as its lollipop-sucking butler.
 imdb: tt0068863
-posters: [/assets/img/posters/lisa-and-the-devil-alt-1.jpg, /assets/img/posters/lisa-and-the-devil-alt-2.jpg, /assets/img/posters/lisa-and-the-devil-alt-3.jpg]
+posters: [/assets/img/posters/lisa-and-the-devil-alt-2.jpg, /assets/img/posters/lisa-and-the-devil-alt-1.jpg, /assets/img/posters/lisa-and-the-devil-alt-3.jpg]
 image: /assets/img/cards/lisa-and-the-devil.jpg
 stills: [/assets/img/stills/lisa-and-the-devil-1.jpg, /assets/img/stills/lisa-and-the-devil-2.jpg, /assets/img/stills/lisa-and-the-devil-3.jpg, /assets/img/stills/lisa-and-the-devil-4.jpg, /assets/img/stills/lisa-and-the-devil-5.jpg, /assets/img/stills/lisa-and-the-devil-6.jpg]
 keep_alts: true

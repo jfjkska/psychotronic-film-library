@@ -36,6 +36,14 @@ If it picks the wrong poster (a modern Blu-ray cover, say), run the workflow wit
 to `_poster_candidates/<slug>.jpg` with the TMDB paths in the `.txt` beside it. Put
 the chosen path on a `tmdb_poster:` line in the review and run the fetch again.
 
+Posters are period only: cinema sheets (and video sleeves) from the film's own
+release years. No DVD or Blu-ray covers, restoration reissues or modern redraws,
+as the main poster or in the alternates row. TMDB's top-voted English poster is
+often a disc cover, so check each new review's artwork. Once a row is right, add
+`keep_alts: true` so the fetch leaves it alone. If the period sheet is not on
+TMDB, save it as `assets/img/posters/<slug>.jpg`, remove any `tmdb_poster:` line
+and add `keep_poster: true`; the fetch then never replaces it.
+
 For archive films with no reliable TMDB entry, add `fetch_posters: false` to
 the review's front matter. This skips automatic poster, gallery and credit
 lookups for that review, preserving its supplied assets; share cards still run.

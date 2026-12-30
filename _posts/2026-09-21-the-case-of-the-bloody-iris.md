@@ -22,10 +22,10 @@ excerpt: >-
 imdb: tt0069073
 stills: [/assets/img/stills/the-case-of-the-bloody-iris-1.jpg, /assets/img/stills/the-case-of-the-bloody-iris-653ae93cda4b.jpg, /assets/img/stills/the-case-of-the-bloody-iris-f95c2cb2a9d1.jpg, /assets/img/stills/the-case-of-the-bloody-iris-4.jpg, /assets/img/stills/the-case-of-the-bloody-iris-8c1aa2f9bc63.jpg, /assets/img/stills/the-case-of-the-bloody-iris-90d98dcd48fd.jpg, /assets/img/stills/the-case-of-the-bloody-iris-2.jpg]
 poster: /assets/img/posters/the-case-of-the-bloody-iris.jpg
-tmdb_poster: /jbqzATXsyi2dTjZjI5YrI6Sub5K.jpg
-posters: [/assets/img/posters/the-case-of-the-bloody-iris-alt-1.jpg, /assets/img/posters/the-case-of-the-bloody-iris-alt-2.jpg, /assets/img/posters/the-case-of-the-bloody-iris-alt-3.jpg]
+tmdb_poster: /7lVnBmkluK0RXEKRrvzxt33Tjf1.jpg
 image: /assets/img/cards/the-case-of-the-bloody-iris.jpg
 wide_art: [/assets/img/stills/the-case-of-the-bloody-iris-e68d4a5c43ec.jpg]
+keep_alts: true
 ---
 
 The Case of the Bloody Iris (1972) was described in DVD Talk as "a competent

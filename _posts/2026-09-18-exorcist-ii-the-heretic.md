@@ -31,7 +31,8 @@ image: /assets/img/cards/exorcist-ii-the-heretic.jpg
 imdb: tt0076009
 stills: [/assets/img/stills/exorcist-ii-the-heretic-4.jpg, /assets/img/stills/exorcist-ii-the-heretic-b22d0640244a.jpg, /assets/img/stills/exorcist-ii-the-heretic-647b8534445c.jpg, /assets/img/stills/exorcist-ii-the-heretic-0848ef9350be.jpg, /assets/img/stills/exorcist-ii-the-heretic-3.jpg, /assets/img/stills/exorcist-ii-the-heretic-ceb9c2a059ab.jpg, /assets/img/stills/exorcist-ii-the-heretic-42fff3260024.jpg, /assets/img/stills/exorcist-ii-the-heretic-1.jpg]
 wide_art: [/assets/img/stills/exorcist-ii-the-heretic-2.jpg]
-posters: [/assets/img/posters/exorcist-ii-the-heretic-alt-1.jpg, /assets/img/posters/exorcist-ii-the-heretic-alt-2.jpg, /assets/img/posters/exorcist-ii-the-heretic-alt-3.jpg]
+posters: [/assets/img/posters/exorcist-ii-the-heretic-alt-1.jpg, /assets/img/posters/exorcist-ii-the-heretic-alt-2.jpg]
+keep_alts: true
 ---
 
 Does it deserve the accolade of the most hated film? With comments like "there

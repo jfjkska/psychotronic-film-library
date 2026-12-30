@@ -31,8 +31,9 @@ excerpt: >-
   Goblin.
 imdb: tt0078916
 stills: [/assets/img/stills/beyond-the-darkness-4.jpg, /assets/img/stills/beyond-the-darkness-aca993d0c300.jpg, /assets/img/stills/beyond-the-darkness-b361d8c5fcfc.jpg, /assets/img/stills/beyond-the-darkness-3.jpg, /assets/img/stills/beyond-the-darkness-731b6b004d2f.jpg, /assets/img/stills/beyond-the-darkness-1.jpg]
-posters: [/assets/img/posters/beyond-the-darkness-alt-1.jpg, /assets/img/posters/beyond-the-darkness-alt-2.jpg, /assets/img/posters/beyond-the-darkness-alt-3.jpg]
+posters: [/assets/img/posters/beyond-the-darkness-alt-1.jpg, /assets/img/posters/beyond-the-darkness-alt-2.jpg]
 image: /assets/img/cards/beyond-the-darkness.jpg
+keep_alts: true
 ---
 
 Beyond the Darkness (1979) is a very bizarre horror exploitation from eurosleaze auteur Joe D'Amato. An orphaned taxidermist, Francesco (Kieran Canter), lives with his manipulative housekeeper Iris (Franca Stoppi). She enacts a voodoo ritual to kill Francesco's girlfriend Anna, who is wired to monitors in a hospital bed. Iris wants Francesco and his riches all to herself, and a hospitalised girlfriend is not going to get in her way. Francesco is clearly as unhinged as Iris, as he digs up the dead Anna and uses his taxidermy skills to ensure he has her by his side.

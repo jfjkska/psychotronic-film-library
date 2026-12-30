@@ -30,7 +30,7 @@ excerpt: >-
   A ponderous Italian/Spanish giallo about a lord, his young wife and her lover,
   with a funky loungecore score by Piero Piccioni.
 imdb: tt0067095
-posters: [/assets/img/posters/two-males-for-alexa-alt-1.jpg, /assets/img/posters/two-males-for-alexa-alt-2.jpg, /assets/img/posters/two-males-for-alexa-alt-3.jpg]
+posters: [/assets/img/posters/two-males-for-alexa-alt-1.jpg, /assets/img/posters/two-males-for-alexa-alt-2.jpg]
 image: /assets/img/cards/two-males-for-alexa.jpg
 stills: [/assets/img/stills/two-males-for-alexa-1.jpg, /assets/img/stills/two-males-for-alexa-2.jpg]
 keep_alts: true

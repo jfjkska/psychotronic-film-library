@@ -22,9 +22,10 @@ excerpt: >-
 imdb: tt0066980
 stills: [/assets/img/stills/queens-of-evil-1.jpg]
 poster: /assets/img/posters/queens-of-evil.jpg
-tmdb_poster: /soOH148Wi2nrjT3NYiPhFHuKeZ1.jpg
-posters: [/assets/img/posters/queens-of-evil-alt-1.jpg, /assets/img/posters/queens-of-evil-alt-2.jpg, /assets/img/posters/queens-of-evil-alt-3.jpg]
+tmdb_poster: /zsIUsdTfZEuWu6TwS1Iv0eADMMd.jpg
+posters: [/assets/img/posters/queens-of-evil-alt-1.jpg]
 image: /assets/img/cards/queens-of-evil.jpg
+keep_alts: true
 ---
 
 Queens of Evil is a 1970 Italian fantasy horror directed by Tonino Cervi.

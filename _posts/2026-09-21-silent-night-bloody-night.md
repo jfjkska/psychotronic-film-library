@@ -23,8 +23,9 @@ excerpt: >-
 imdb: tt0070694
 stills: [/assets/img/stills/silent-night-bloody-night-4.jpg, /assets/img/stills/silent-night-bloody-night-3.jpg, /assets/img/stills/silent-night-bloody-night-2.jpg, /assets/img/stills/silent-night-bloody-night-d73efee1782e.jpg, /assets/img/stills/silent-night-bloody-night-1.jpg]
 tmdb_poster: /wyDhKCLrHQw41OdNo4TjhSPCbs4.jpg
-posters: [/assets/img/posters/silent-night-bloody-night-alt-1.jpg, /assets/img/posters/silent-night-bloody-night-alt-2.jpg, /assets/img/posters/silent-night-bloody-night-alt-3.jpg]
+posters: [/assets/img/posters/silent-night-bloody-night-alt-2.jpg, /assets/img/posters/silent-night-bloody-night-alt-3.jpg]
 image: /assets/img/cards/silent-night-bloody-night.jpg
+keep_alts: true
 ---
 
 Silent Night, Bloody Night (1972) is a proto-slasher directed by Theodore

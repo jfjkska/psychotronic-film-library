@@ -23,9 +23,10 @@ excerpt: >-
 imdb: tt0078288
 stills: [/assets/img/stills/the-bloodstained-shadow-3.jpg, /assets/img/stills/the-bloodstained-shadow-1.jpg, /assets/img/stills/the-bloodstained-shadow-2.jpg, /assets/img/stills/the-bloodstained-shadow-4.jpg]
 poster: /assets/img/posters/the-bloodstained-shadow.jpg
-tmdb_poster: /1BeYs9TuxUDCuMTqywwmBwKZhGo.jpg
-posters: [/assets/img/posters/the-bloodstained-shadow-alt-1.jpg, /assets/img/posters/the-bloodstained-shadow-alt-2.jpg, /assets/img/posters/the-bloodstained-shadow-alt-3.jpg]
+tmdb_poster: /pm9avTUKp269TYk2IZSdpvFmnR2.jpg
+posters: [/assets/img/posters/the-bloodstained-shadow-alt-3.jpg]
 image: /assets/img/cards/the-bloodstained-shadow.jpg
+keep_alts: true
 ---
 
 The Bloodstained Shadow is a 1978 giallo in and around Venice. The score is by

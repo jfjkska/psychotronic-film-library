@@ -24,7 +24,7 @@ excerpt: >-
   piece, with Anouska Hempel as the sadistic Lady Susan and David Warbeck
   undercover. A departure that bombed on both sides of the Atlantic.
 imdb: tt0069796
-posters: [/assets/img/posters/black-snake-alt-2.jpg, /assets/img/posters/black-snake-alt-3.jpg]
+posters: [/assets/img/posters/black-snake-alt-3.jpg]
 image: /assets/img/cards/black-snake.jpg
 stills: [/assets/img/stills/black-snake-1.jpg, /assets/img/stills/black-snake-2.jpg, /assets/img/stills/black-snake-3.jpg, /assets/img/stills/black-snake-4.jpg]
 keep_alts: true

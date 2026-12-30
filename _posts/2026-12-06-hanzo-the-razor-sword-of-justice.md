@@ -30,8 +30,8 @@ excerpt: >-
   wild ride of torture, booby traps and nail-hard Japanese funk.
 imdb: tt0068650
 stills: [/assets/img/stills/hanzo-the-razor-sword-of-justice-2.jpg, /assets/img/stills/hanzo-the-razor-sword-of-justice-4.jpg, /assets/img/stills/hanzo-the-razor-sword-of-justice-a0f78cd35731.jpg, /assets/img/stills/hanzo-the-razor-sword-of-justice-1.jpg, /assets/img/stills/hanzo-the-razor-sword-of-justice-a6bf5ecc7730.jpg]
-posters: [/assets/img/posters/hanzo-the-razor-sword-of-justice-alt-1.jpg]
 image: /assets/img/cards/hanzo-the-razor-sword-of-justice.jpg
+keep_alts: true
 ---
 
 The following film marks the one hundredth entry into the Psychotronic Film Library. It has been selected by co-reviewer and good friend Adam Maddox. His collection of films fits perfectly with the raison d'être of this site.

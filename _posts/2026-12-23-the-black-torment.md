@@ -24,7 +24,7 @@ excerpt: >-
   Robert Hartford-Davis's British gothic melodrama has all the horror finery
   and a very shouty John Turner, but it is over-egged to the point of ruin.
 imdb: tt0057890
-posters: [/assets/img/posters/the-black-torment-alt-1.jpg, /assets/img/posters/the-black-torment-alt-2.jpg, /assets/img/posters/the-black-torment-alt-3.jpg]
+posters: [/assets/img/posters/the-black-torment-alt-2.jpg, /assets/img/posters/the-black-torment-alt-3.jpg]
 image: /assets/img/cards/the-black-torment.jpg
 stills: [/assets/img/stills/the-black-torment-1.jpg, /assets/img/stills/the-black-torment-2.jpg, /assets/img/stills/the-black-torment-3.jpg, /assets/img/stills/the-black-torment-4.jpg, /assets/img/stills/the-black-torment-5.jpg, /assets/img/stills/the-black-torment-6.jpg]
 keep_alts: true

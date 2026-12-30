@@ -13,7 +13,7 @@ genres: [british horror, occult horror, biker]
 rating: 5
 verdict: "Satanic frogs"
 poster: /assets/img/posters/psychomania.jpg
-tmdb_poster: /698hIkRSMmZzY2trCADbgzvpVXx.jpg
+tmdb_poster: /c1f1lHgqgVNCQYTFby9Fb3iz5AJ.jpg
 watch:
   - label: "BFI Flipside Blu-ray/DVD dual format, no. 033 (UK)"
   - label: "Cultpix (streaming)"
@@ -35,9 +35,10 @@ excerpt: >-
   satanic frog, with one of the best psych rock soundtracks ever.
 imdb: tt0067630
 stills: [/assets/img/stills/psychomania-1.jpg, /assets/img/stills/psychomania-ca6dc26c8c43.jpg, /assets/img/stills/psychomania-4.jpg, /assets/img/stills/psychomania-3.jpg, /assets/img/stills/psychomania-98bb404feaa4.jpg]
-posters: [/assets/img/posters/psychomania-alt-1.jpg, /assets/img/posters/psychomania-alt-2.jpg, /assets/img/posters/psychomania-alt-3.jpg]
+posters: [/assets/img/posters/psychomania-alt-2.jpg, /assets/img/posters/psychomania-alt-3.jpg]
 image: /assets/img/cards/psychomania.jpg
 wide_art: [/assets/img/stills/psychomania-d1ca23a2cd44.jpg]
+keep_alts: true
 ---
 
 Psychomania aka The Death Wheelers (1973) is a British occult biker film directed by Don Sharp. Psychomania defines the cult film, and it is one of my all-time favourites from watching it as a teenager on late-night television in the early 1980s.

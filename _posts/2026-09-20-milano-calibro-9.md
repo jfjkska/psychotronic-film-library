@@ -3,7 +3,7 @@ title: "Milano Calibro 9"
 aka: "Caliber 9"
 date: 2026-09-20 10:00:00 +0100
 year: 1972
-tmdb_poster: /iElPgRuZR5vO6Zu9HK5lcZI9XTR.jpg
+tmdb_poster: /5x2cnV1jHyx5ve4IbtIkfiABMNL.jpg
 director: "Fernando Di Leo"
 country: Italy
 starring: "Gastone Moschin, Barbara Bouchet, Mario Adorf, Frank Wolff, Philippe Leroy, Lionel Stander"
@@ -32,7 +32,8 @@ imdb: tt0067429
 stills: [/assets/img/stills/milano-calibro-9-4.jpg, /assets/img/stills/milano-calibro-9-81420a3ba374.jpg, /assets/img/stills/milano-calibro-9-b7786c469555.jpg, /assets/img/stills/milano-calibro-9-3.jpg, /assets/img/stills/milano-calibro-9-9be72b67c335.jpg, /assets/img/stills/milano-calibro-9-ca12ae579d93.jpg]
 wide_art: [/assets/img/stills/milano-calibro-9-1.jpg, /assets/img/stills/milano-calibro-9-2.jpg]
 image: /assets/img/cards/milano-calibro-9.jpg
-posters: [/assets/img/posters/milano-calibro-9-alt-1.jpg, /assets/img/posters/milano-calibro-9-alt-2.jpg, /assets/img/posters/milano-calibro-9-alt-3.jpg]
+posters: [/assets/img/posters/milano-calibro-9-alt-1.jpg, /assets/img/posters/milano-calibro-9-alt-2.jpg, /assets/img/posters/milano-calibro-9-alt-3.jpg, /assets/img/posters/milano-calibro-9-alt-4.jpg]
+keep_alts: true
 ---
 
 Milano Calibro 9 (1972) is an Italian poliziottesco thriller written and

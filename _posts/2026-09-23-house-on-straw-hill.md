@@ -22,8 +22,9 @@ imdb: tt0072960
 stills: [/assets/img/stills/house-on-straw-hill-4.jpg, /assets/img/stills/house-on-straw-hill-819fc2b9e2f8.jpg, /assets/img/stills/house-on-straw-hill-34daa391e85e.jpg, /assets/img/stills/house-on-straw-hill-6bb0acedf463.jpg, /assets/img/stills/house-on-straw-hill-2.jpg, /assets/img/stills/house-on-straw-hill-1a551967363f.jpg]
 wide_art: [/assets/img/stills/house-on-straw-hill-1.jpg]
 tmdb_poster: /7bEV13lR9QrVTpx7RVYk3ea1hkR.jpg
-posters: [/assets/img/posters/house-on-straw-hill-alt-1.jpg, /assets/img/posters/house-on-straw-hill-alt-2.jpg, /assets/img/posters/house-on-straw-hill-alt-3.jpg]
+posters: [/assets/img/posters/house-on-straw-hill-alt-1.jpg]
 image: /assets/img/cards/house-on-straw-hill.jpg
+keep_alts: true
 ---
 
 House on Straw Hill aka Exposé is a 1976 British exploitation gem written

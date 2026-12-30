@@ -22,9 +22,10 @@ excerpt: >-
 imdb: tt0078077
 stills: [/assets/img/stills/the-grapes-of-death-4.jpg, /assets/img/stills/the-grapes-of-death-7bb38b0b74a0.jpg, /assets/img/stills/the-grapes-of-death-3.jpg, /assets/img/stills/the-grapes-of-death-5a4a9bf603a8.jpg, /assets/img/stills/the-grapes-of-death-8de9203fbeb5.jpg, /assets/img/stills/the-grapes-of-death-2.jpg, /assets/img/stills/the-grapes-of-death-1.jpg]
 poster: /assets/img/posters/the-grapes-of-death.jpg
-tmdb_poster: /lbIcfRXUkDbddARv5preptv7ckN.jpg
-posters: [/assets/img/posters/the-grapes-of-death-alt-1.jpg, /assets/img/posters/the-grapes-of-death-alt-2.jpg, /assets/img/posters/the-grapes-of-death-alt-3.jpg]
+tmdb_poster: /hpks3YH4TxCjcDgSlBU6EZS74KC.jpg
+posters: [/assets/img/posters/the-grapes-of-death-alt-2.jpg, /assets/img/posters/the-grapes-of-death-alt-3.jpg, /assets/img/posters/the-grapes-of-death-alt-1.jpg]
 image: /assets/img/cards/the-grapes-of-death.jpg
+keep_alts: true
 ---
 
 The Grapes of Death is Jean Rollin's 1978 film of people turning into

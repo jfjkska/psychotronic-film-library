@@ -22,10 +22,11 @@ excerpt: >-
 imdb: tt0068744
 stills: [/assets/img/stills/intimate-confessions-of-a-chinese-courtesan-3.jpg, /assets/img/stills/intimate-confessions-of-a-chinese-courtesan-0c0855609622.jpg, /assets/img/stills/intimate-confessions-of-a-chinese-courtesan-4.jpg, /assets/img/stills/intimate-confessions-of-a-chinese-courtesan-78cfb0a325ef.jpg, /assets/img/stills/intimate-confessions-of-a-chinese-courtesan-2.jpg, /assets/img/stills/intimate-confessions-of-a-chinese-courtesan-1.jpg]
 poster: /assets/img/posters/intimate-confessions-of-a-chinese-courtesan.jpg
-tmdb_poster: /d8BxiNBxPL1nFMunRaXI2MAYPCB.jpg
-posters: [/assets/img/posters/intimate-confessions-of-a-chinese-courtesan-alt-1.jpg, /assets/img/posters/intimate-confessions-of-a-chinese-courtesan-alt-2.jpg, /assets/img/posters/intimate-confessions-of-a-chinese-courtesan-alt-3.jpg]
+tmdb_poster: /oAuz36OBmstdcmjBEJmE3484bNh.jpg
+posters: [/assets/img/posters/intimate-confessions-of-a-chinese-courtesan-alt-3.jpg]
 image: /assets/img/cards/intimate-confessions-of-a-chinese-courtesan.jpg
 wide_art: [/assets/img/stills/intimate-confessions-of-a-chinese-courtesan-b274ab03ba3d.jpg]
+keep_alts: true
 ---
 
 Intimate Confessions of a Chinese Courtesan (1972) is grindhouse meets

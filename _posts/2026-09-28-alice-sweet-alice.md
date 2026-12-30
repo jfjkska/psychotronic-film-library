@@ -24,8 +24,9 @@ excerpt: >-
 imdb: tt0076150
 stills: [/assets/img/stills/alice-sweet-alice-c86b5f036b06.jpg, /assets/img/stills/alice-sweet-alice-2.jpg, /assets/img/stills/alice-sweet-alice-4.jpg, /assets/img/stills/alice-sweet-alice-1.jpg, /assets/img/stills/alice-sweet-alice-a686b1265458.jpg, /assets/img/stills/alice-sweet-alice-3.jpg]
 tmdb_poster: /izawwwy80RH7U7YKkdV1OpdPohZ.jpg
-posters: [/assets/img/posters/alice-sweet-alice-alt-1.jpg, /assets/img/posters/alice-sweet-alice-alt-2.jpg, /assets/img/posters/alice-sweet-alice-alt-3.jpg]
+posters: [/assets/img/posters/alice-sweet-alice-alt-1.jpg]
 image: /assets/img/cards/alice-sweet-alice.jpg
+keep_alts: true
 ---
 
 Alice, Sweet Alice (1976) is a Catholic-imbued psychological slasher

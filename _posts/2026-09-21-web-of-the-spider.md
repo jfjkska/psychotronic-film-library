@@ -23,8 +23,9 @@ imdb: tt0066132
 stills: [/assets/img/stills/web-of-the-spider-3.jpg, /assets/img/stills/web-of-the-spider-9393fe335254.jpg, /assets/img/stills/web-of-the-spider-4a406b7f7f56.jpg, /assets/img/stills/web-of-the-spider-1.jpg, /assets/img/stills/web-of-the-spider-c85eec3750ea.jpg, /assets/img/stills/web-of-the-spider-2.jpg, /assets/img/stills/web-of-the-spider-99486c9e4373.jpg]
 poster: /assets/img/posters/web-of-the-spider.jpg
 tmdb_poster: /1FBfPu9jSdSBw0ZarW9UFeP9BvU.jpg
-posters: [/assets/img/posters/web-of-the-spider-alt-1.jpg, /assets/img/posters/web-of-the-spider-alt-2.jpg, /assets/img/posters/web-of-the-spider-alt-3.jpg]
+posters: [/assets/img/posters/web-of-the-spider-alt-1.jpg, /assets/img/posters/web-of-the-spider-alt-2.jpg]
 image: /assets/img/cards/web-of-the-spider.jpg
+keep_alts: true
 ---
 
 Web of the Spider is a gothic horror directed by Antonio Margheriti. It didn't

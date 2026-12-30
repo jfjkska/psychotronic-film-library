@@ -30,7 +30,7 @@ excerpt: >-
   British slasher is as convoluted as any giallo, with Sheila Keith
   buttering bread ominously.
 imdb: tt0077357
-posters: [/assets/img/posters/the-comeback-alt-2.jpg, /assets/img/posters/the-comeback-alt-3.jpg]
+posters: [/assets/img/posters/the-comeback-alt-2.jpg]
 keep_alts: true
 image: /assets/img/cards/the-comeback.jpg
 stills: [/assets/img/stills/the-comeback-ec45bc1d1f78.jpg, /assets/img/stills/the-comeback-1ed011301402.jpg, /assets/img/stills/the-comeback-90985555cab9.jpg, /assets/img/stills/the-comeback-8003012ae959.jpg, /assets/img/stills/the-comeback-486ef15e8eed.jpg, /assets/img/stills/the-comeback-0617f87c5ea8.jpg]
