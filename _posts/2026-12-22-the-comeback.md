@@ -34,6 +34,7 @@ posters: [/assets/img/posters/the-comeback-alt-2.jpg]
 keep_alts: true
 image: /assets/img/cards/the-comeback.jpg
 stills: [/assets/img/stills/the-comeback-ec45bc1d1f78.jpg, /assets/img/stills/the-comeback-1ed011301402.jpg, /assets/img/stills/the-comeback-90985555cab9.jpg, /assets/img/stills/the-comeback-8003012ae959.jpg, /assets/img/stills/the-comeback-486ef15e8eed.jpg, /assets/img/stills/the-comeback-0617f87c5ea8.jpg]
+keep_poster: true
 ---
 
 The Comeback (1978), aka The Day the Screaming Stopped, is Pete Walker's last horror film that he produced and directed. He was to follow this with Home Before Midnight (1979) before retiring from producing his own films. The screenplay is by Michael Sloan and regular writer Murray Smith. It has all the red herrings and bizarre plotting you come to expect from Smith.
