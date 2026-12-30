@@ -21,8 +21,8 @@ excerpt: >-
 imdb: tt0236397
 stills: [/assets/img/stills/death-has-blue-eyes-1.jpg]
 wide_art: [/assets/img/stills/death-has-blue-eyes-2.jpg]
-tmdb_poster: /iaNNNZf4usMH1KRjRB5tzeaIiAD.jpg
-posters: [/assets/img/posters/death-has-blue-eyes-alt-1.jpg, /assets/img/posters/death-has-blue-eyes-alt-2.jpg]
+tmdb_poster: /7OXV9JFae4u1FGHYM7nevsylL02.jpg
+posters: [/assets/img/posters/death-has-blue-eyes-alt-1.jpg]
 image: /assets/img/cards/death-has-blue-eyes.jpg
 keep_alts: true
 ---

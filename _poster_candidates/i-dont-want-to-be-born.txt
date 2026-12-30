@@ -1,0 +1,7 @@
+1	/5CYgf4kyNWe2XlCKEpxn9cZsHH3.jpg	en	1000x1500	votes=5
+2	/5v2KRzxd45QDIKkU03VSoKrITQI.jpg	en	1000x1500	votes=4
+3	/awdpp5z57Rpx1fN5l3Dqh0PDWDz.jpg	en	1000x1500	votes=3
+4	/qLMqnd7D0REwnYsCWA4upzAxJn7.jpg	en	500x750	votes=3
+5	/l2ywBHoMC0wUf1TVEx05mu8txJI.jpg	de	500x750	votes=1
+6	/qZOeTz2fLTJmsSY0KniGAwAq1Pj.jpg	es	710x1021	votes=0
+7	/ncwJS8PKlCwgJgPoHYXpQDXqp1U.jpg	de	1000x1500	votes=0

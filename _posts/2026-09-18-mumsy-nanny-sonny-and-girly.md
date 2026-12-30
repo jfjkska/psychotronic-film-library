@@ -27,7 +27,8 @@ imdb: tt0064704
 stills: [/assets/img/stills/mumsy-nanny-sonny-and-girly-2.jpg, /assets/img/stills/mumsy-nanny-sonny-and-girly-4.jpg, /assets/img/stills/mumsy-nanny-sonny-and-girly-8c347905ca7f.jpg, /assets/img/stills/mumsy-nanny-sonny-and-girly-1aa83dfbabd0.jpg, /assets/img/stills/mumsy-nanny-sonny-and-girly-0eccebcf070a.jpg, /assets/img/stills/mumsy-nanny-sonny-and-girly-4e150b277944.jpg, /assets/img/stills/mumsy-nanny-sonny-and-girly-f95c8266ef4a.jpg]
 wide_art: [/assets/img/stills/mumsy-nanny-sonny-and-girly-1.jpg, /assets/img/stills/mumsy-nanny-sonny-and-girly-3.jpg]
 tmdb_poster: /vh99lrMTLrBZinFo2jaLzxKzeOS.jpg
-posters: [/assets/img/posters/mumsy-nanny-sonny-and-girly-alt-1.jpg, /assets/img/posters/mumsy-nanny-sonny-and-girly-alt-2.jpg, /assets/img/posters/mumsy-nanny-sonny-and-girly-alt-3.jpg]
+posters: [/assets/img/posters/mumsy-nanny-sonny-and-girly-alt-2.jpg, /assets/img/posters/mumsy-nanny-sonny-and-girly-alt-3.jpg]
+keep_alts: true
 ---
 
 Mumsy, Nanny, Sonny and Girly (1970) is a twisty and macabre comedy of manners

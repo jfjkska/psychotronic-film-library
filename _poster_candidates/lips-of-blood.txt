@@ -14,3 +14,5 @@
 14	/k7qKzoOzuvPvTb8KcYHQ4rbyqWS.jpg	en	1133x1700	votes=1
 15	/p7jOlxelHivkpTjLQ3GqckBHMQp.jpg	en	1615x2188	votes=1
 16	/pvGRvB8gWSqLoJ7Afa68R3Rbgfm.jpg	da	1000x1412	votes=1
+17	/tr9pk4DcFvoQWWsIPOdKEiCw6BL.jpg	pt	1000x1500	votes=0
+18	/ruqbEYCmVUs78Ctvdu3d3LTT91v.jpg	en	960x1440	votes=0

@@ -23,8 +23,9 @@ stills: [/assets/img/stills/die-screaming-marianne-1.jpg]
 wide_art: [/assets/img/stills/die-screaming-marianne-2.jpg]
 poster: /assets/img/posters/die-screaming-marianne.jpg
 tmdb_poster: /ajrJQYgy8GbQX09FiqYT4n6hLmI.jpg
-posters: [/assets/img/posters/die-screaming-marianne-alt-1.jpg, /assets/img/posters/die-screaming-marianne-alt-2.jpg, /assets/img/posters/die-screaming-marianne-alt-3.jpg]
+posters: [/assets/img/posters/die-screaming-marianne-alt-1.jpg, /assets/img/posters/die-screaming-marianne-alt-2.jpg, /assets/img/posters/die-screaming-marianne-alt-3.jpg, /assets/img/posters/die-screaming-marianne-alt-4.jpg]
 image: /assets/img/cards/die-screaming-marianne.jpg
+keep_alts: true
 ---
 
 Die Screaming Marianne (1971) is a thriller directed by Pete Walker and

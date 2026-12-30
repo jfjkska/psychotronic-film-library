@@ -15,7 +15,6 @@ verdict: "Eternal tedium"
 poster: /assets/img/posters/ganja-and-hess.jpg
 fetch_posters: false
 keep_alts: true
-posters: [/assets/img/posters/ganja-and-hess-alt-1.jpg, /assets/img/posters/ganja-and-hess-alt-2.jpg, /assets/img/posters/ganja-and-hess-alt-3.jpg]
 stills: [/assets/img/stills/ganja-and-hess-1.jpg, /assets/img/stills/ganja-and-hess-2.jpg, /assets/img/stills/ganja-and-hess-3cac56136d88.jpg, /assets/img/stills/ganja-and-hess-4.jpg, /assets/img/stills/ganja-and-hess-eb332c546abb.jpg, /assets/img/stills/ganja-and-hess-3.jpg]
 imdb: tt0068619
 letterboxd: https://letterboxd.com/film/ganja-hess/
@@ -31,6 +30,7 @@ excerpt: >-
   even if I live for eternity.
 image: /assets/img/cards/ganja-and-hess.jpg
 wide_art: [/assets/img/stills/ganja-and-hess-7b85e792fc2d.jpg]
+keep_poster: true
 ---
 
 Ganja & Hess (1973) is written and directed by Bill Gunn, who also appears in

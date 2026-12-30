@@ -21,9 +21,10 @@ excerpt: >-
 imdb: tt0070565
 stills: [/assets/img/stills/the-perfume-of-the-lady-in-black-2.jpg, /assets/img/stills/the-perfume-of-the-lady-in-black-3.jpg, /assets/img/stills/the-perfume-of-the-lady-in-black-9cdd76bce09b.jpg, /assets/img/stills/the-perfume-of-the-lady-in-black-5fdbda48610e.jpg, /assets/img/stills/the-perfume-of-the-lady-in-black-296d39db22cd.jpg, /assets/img/stills/the-perfume-of-the-lady-in-black-4.jpg, /assets/img/stills/the-perfume-of-the-lady-in-black-1.jpg]
 poster: /assets/img/posters/the-perfume-of-the-lady-in-black.jpg
-tmdb_poster: /tnoXyXFkcnyVWvQ4hddli1cho2n.jpg
-posters: [/assets/img/posters/the-perfume-of-the-lady-in-black-alt-1.jpg, /assets/img/posters/the-perfume-of-the-lady-in-black-alt-2.jpg, /assets/img/posters/the-perfume-of-the-lady-in-black-alt-3.jpg]
+tmdb_poster: /v8rhq3YO6ASSCtaExgXP8vnu20s.jpg
+posters: [/assets/img/posters/the-perfume-of-the-lady-in-black-alt-1.jpg, /assets/img/posters/the-perfume-of-the-lady-in-black-alt-2.jpg]
 image: /assets/img/cards/the-perfume-of-the-lady-in-black.jpg
+keep_alts: true
 ---
 
 The Perfume of the Lady in Black is a very odd giallo from 1974, with a black

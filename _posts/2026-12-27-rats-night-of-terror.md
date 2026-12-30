@@ -30,7 +30,7 @@ excerpt: >-
   thousands of hungry rats. An oversized portion of macaroni nonsense, with a
   risible script, extra gore and a bargain bin John Carpenter score.
 imdb: tt0086176
-posters: [/assets/img/posters/rats-night-of-terror-alt-1.jpg, /assets/img/posters/rats-night-of-terror-alt-2.jpg, /assets/img/posters/rats-night-of-terror-alt-3.jpg]
+posters: [/assets/img/posters/rats-night-of-terror-alt-1.jpg, /assets/img/posters/rats-night-of-terror-alt-2.jpg]
 image: /assets/img/cards/rats-night-of-terror.jpg
 stills: [/assets/img/stills/rats-night-of-terror-1.jpg, /assets/img/stills/rats-night-of-terror-2.jpg, /assets/img/stills/rats-night-of-terror-3.jpg, /assets/img/stills/rats-night-of-terror-4.jpg, /assets/img/stills/rats-night-of-terror-5.jpg, /assets/img/stills/rats-night-of-terror-6.jpg]
 keep_alts: true

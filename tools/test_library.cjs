@@ -98,18 +98,21 @@ assert.equal(visible(invalid).length, batch, 'Unknown filters fall back safely t
 
 const review = page('reviews/queen-of-blood/index.html');
 const doc = review.window.document;
-const poster = doc.querySelector('[data-poster-enlarge]');
-doc.querySelectorAll('[data-poster-alts] button')[1].click();
-assert.equal(poster.href, doc.querySelector('.poster-frame img').src);
+// Poster switching is checked on a review that has one alternative poster.
+const pdoc = page('reviews/satans-slave/index.html').window.document;
+const poster = pdoc.querySelector('[data-poster-enlarge]');
+pdoc.querySelectorAll('[data-poster-alts] button')[1].click();
+assert.equal(poster.href, pdoc.querySelector('.poster-frame img').src);
 poster.click();
+const pdialog = pdoc.querySelector('dialog');
+assert.equal(pdialog.open, true);
+assert(pdoc.querySelector('.lightbox-caption').textContent.includes('2 of 2'));
+pdoc.querySelector('.lightbox-next').click();
+assert(pdoc.querySelector('.lightbox-caption').textContent.includes('1 of 2'), 'Poster navigation wraps');
+pdoc.querySelector('.lightbox-close').click();
+assert.equal(pdialog.open, false);
+assert.equal(pdoc.activeElement, poster, 'Focus returns to the opener');
 const dialog = doc.querySelector('dialog');
-assert.equal(dialog.open, true);
-assert(doc.querySelector('.lightbox-caption').textContent.includes('2 of 2'));
-doc.querySelector('.lightbox-next').click();
-assert(doc.querySelector('.lightbox-caption').textContent.includes('1 of 2'), 'Poster navigation wraps');
-doc.querySelector('.lightbox-close').click();
-assert.equal(dialog.open, false);
-assert.equal(doc.activeElement, poster, 'Focus returns to the opener');
 doc.querySelectorAll('[data-lightbox="stills"]')[2].click();
 assert(doc.querySelector('.lightbox-caption').textContent.includes('3 of 7'));
 dialog.dispatchEvent(new review.window.KeyboardEvent('keydown', { key: 'ArrowLeft', bubbles: true }));
@@ -179,7 +182,7 @@ for (const img of home.window.document.querySelectorAll('img')) {
 }
 assert([...home.window.document.querySelectorAll('.card img')].every(i => /\/thumbs\/posters\/.+-400\.webp$/.test(i.getAttribute('src'))), 'Cards use poster thumbnails');
 // Swapping posters drops the desktop thumbnail source so the chosen image shows.
-assert.equal(doc.querySelector('.poster-frame source'), null, 'Swapping posters drops the thumbnail source');
+assert.equal(pdoc.querySelector('.poster-frame source'), null, 'Swapping posters drops the thumbnail source');
 // Director, country and decade pages: one H1, self canonical, in the sitemap, ItemList matches the cards.
 const sitemap = fs.readFileSync(path.join(build, 'sitemap.xml'), 'utf8');
 const indexPages = ['director', 'country', 'decade', 'genre'].flatMap(kind => fs.readdirSync(path.join(build, kind)).map(slug => `${kind}/${slug}/`));

@@ -21,9 +21,10 @@ excerpt: >-
 imdb: tt0079301
 stills: [/assets/img/stills/home-before-midnight-2.jpg, /assets/img/stills/home-before-midnight-1.jpg]
 poster: /assets/img/posters/home-before-midnight.jpg
-tmdb_poster: /zCXcHrsTbQP2ZxzCHcRJN2K1iG1.jpg
-posters: [/assets/img/posters/home-before-midnight-alt-1.jpg, /assets/img/posters/home-before-midnight-alt-2.jpg, /assets/img/posters/home-before-midnight-alt-3.jpg]
+tmdb_poster: /mzyhE3KxsCmprjlzi1o0Sd3xtFL.jpg
+posters: [/assets/img/posters/home-before-midnight-alt-1.jpg, /assets/img/posters/home-before-midnight-alt-2.jpg]
 image: /assets/img/cards/home-before-midnight.jpg
+keep_alts: true
 ---
 
 Home Before Midnight is Pete Walker's 1979 exploitation dressed as social

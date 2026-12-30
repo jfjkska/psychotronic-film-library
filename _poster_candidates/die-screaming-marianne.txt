@@ -1,4 +1,4 @@
-1	/1AoVPUh1tg2AHOmBInYb1H76XNM.jpg	en	1000x1500	votes=3
+1	/1AoVPUh1tg2AHOmBInYb1H76XNM.jpg	en	1000x1500	votes=4
 2	/c5qfZB0l1qbtmBUJwwIddBTOwLI.jpg	en	567x850	votes=2
 3	/ajrJQYgy8GbQX09FiqYT4n6hLmI.jpg	en	1000x1500	votes=1
 4	/wy3wZ5POaCozxijUIaB6NHJOvmy.jpg	en	500x784	votes=1

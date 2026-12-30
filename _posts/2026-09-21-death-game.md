@@ -23,8 +23,9 @@ imdb: tt0075921
 stills: [/assets/img/stills/death-game-1.jpg, /assets/img/stills/death-game-ec8b78499ad0.jpg, /assets/img/stills/death-game-2.jpg, /assets/img/stills/death-game-cb48d399eaa7.jpg, /assets/img/stills/death-game-4.jpg, /assets/img/stills/death-game-7ade20557ea7.jpg]
 poster: /assets/img/posters/death-game.jpg
 tmdb_poster: /a4emMnKA9b9RjDgOeMKvVRBmXAT.jpg
-posters: [/assets/img/posters/death-game-alt-1.jpg, /assets/img/posters/death-game-alt-2.jpg, /assets/img/posters/death-game-alt-3.jpg]
+posters: [/assets/img/posters/death-game-alt-1.jpg, /assets/img/posters/death-game-alt-2.jpg]
 image: /assets/img/cards/death-game.jpg
+keep_alts: true
 ---
 
 Death Game is an early 70s exploitation film dressed as a feminist psycho

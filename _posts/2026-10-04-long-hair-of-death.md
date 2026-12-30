@@ -24,7 +24,7 @@ imdb: tt0058307
 stills: [/assets/img/stills/long-hair-of-death-7ef20285af8a.jpg, /assets/img/stills/long-hair-of-death-dfe6aae84690.jpg, /assets/img/stills/long-hair-of-death-3.jpg, /assets/img/stills/long-hair-of-death-02c7e9c5464d.jpg, /assets/img/stills/long-hair-of-death-1724b74dbf2a.jpg, /assets/img/stills/long-hair-of-death-2.jpg, /assets/img/stills/long-hair-of-death-0d98c16f59eb.jpg]
 wide_art: [/assets/img/stills/long-hair-of-death-1.jpg]
 tmdb_poster: /5ZGYmHsfoT3ajZ6VrrNwkNqQieQ.jpg
-posters: [/assets/img/posters/long-hair-of-death-alt-1.jpg, /assets/img/posters/long-hair-of-death-alt-2.jpg, /assets/img/posters/long-hair-of-death-alt-3.jpg]
+posters: [/assets/img/posters/long-hair-of-death-alt-2.jpg]
 image: /assets/img/cards/long-hair-of-death.jpg
 keep_alts: true
 ---

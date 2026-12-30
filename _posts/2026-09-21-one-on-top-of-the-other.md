@@ -25,7 +25,7 @@ stills: [/assets/img/stills/one-on-top-of-the-other-2.jpg, /assets/img/stills/on
 wide_art: [/assets/img/stills/one-on-top-of-the-other-1.jpg]
 poster: /assets/img/posters/one-on-top-of-the-other.jpg
 tmdb_poster: /hX48w6tmXDdK7rO1lKBCR9lnIFy.jpg
-posters: [/assets/img/posters/one-on-top-of-the-other-alt-1.jpg, /assets/img/posters/one-on-top-of-the-other-alt-2.jpg, /assets/img/posters/one-on-top-of-the-other-alt-3.jpg]
+posters: [/assets/img/posters/one-on-top-of-the-other-alt-2.jpg, /assets/img/posters/one-on-top-of-the-other-alt-3.jpg]
 image: /assets/img/cards/one-on-top-of-the-other.jpg
 keep_alts: true
 ---

@@ -23,8 +23,9 @@ imdb: tt0070222
 stills: [/assets/img/stills/invasion-of-the-bee-girls-1.jpg, /assets/img/stills/invasion-of-the-bee-girls-d23e5a2ab755.jpg, /assets/img/stills/invasion-of-the-bee-girls-3.jpg, /assets/img/stills/invasion-of-the-bee-girls-20e76faac944.jpg, /assets/img/stills/invasion-of-the-bee-girls-2.jpg, /assets/img/stills/invasion-of-the-bee-girls-3e52a2061b56.jpg, /assets/img/stills/invasion-of-the-bee-girls-1dcbf96d48f6.jpg]
 poster: /assets/img/posters/invasion-of-the-bee-girls.jpg
 tmdb_poster: /wIE6Fsq9KHTwBUOWwy1q9HwOXz3.jpg
-posters: [/assets/img/posters/invasion-of-the-bee-girls-alt-1.jpg, /assets/img/posters/invasion-of-the-bee-girls-alt-2.jpg, /assets/img/posters/invasion-of-the-bee-girls-alt-3.jpg]
+posters: [/assets/img/posters/invasion-of-the-bee-girls-alt-3.jpg]
 image: /assets/img/cards/invasion-of-the-bee-girls.jpg
+keep_alts: true
 ---
 
 Denis Sanders' Invasion of the Bee Girls, from 1973, is a pretty good

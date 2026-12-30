@@ -21,8 +21,8 @@ excerpt: >-
 imdb: tt0069417
 stills: [/assets/img/stills/tragic-ceremony-1.jpg, /assets/img/stills/tragic-ceremony-3.jpg, /assets/img/stills/tragic-ceremony-2.jpg]
 poster: /assets/img/posters/tragic-ceremony.jpg
-tmdb_poster: /wpIXmgoAkxrmYY5LgezXOgHux16.jpg
-posters: [/assets/img/posters/tragic-ceremony-alt-1.jpg, /assets/img/posters/tragic-ceremony-alt-2.jpg, /assets/img/posters/tragic-ceremony-alt-3.jpg]
+tmdb_poster: /q5tZVGMtYYcJ9zALje9iaFBr0tX.jpg
+posters: [/assets/img/posters/tragic-ceremony-alt-3.jpg]
 image: /assets/img/cards/tragic-ceremony.jpg
 keep_alts: true
 ---

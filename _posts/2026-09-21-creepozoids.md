@@ -21,8 +21,8 @@ imdb: tt0092795
 stills: [/assets/img/stills/creepozoids-1.jpg, /assets/img/stills/creepozoids-3.jpg]
 wide_art: [/assets/img/stills/creepozoids-2.jpg, /assets/img/stills/creepozoids-4.jpg]
 poster: /assets/img/posters/creepozoids.jpg
-tmdb_poster: /tWYM9LJ5Y8clU60E70Ip2Amuotk.jpg
-posters: [/assets/img/posters/creepozoids-alt-1.jpg, /assets/img/posters/creepozoids-alt-2.jpg, /assets/img/posters/creepozoids-alt-3.jpg]
+tmdb_poster: /761rXhWnNmCvjGQJkhjHoSbtJHW.jpg
+posters: [/assets/img/posters/creepozoids-alt-1.jpg, /assets/img/posters/creepozoids-alt-3.jpg]
 image: /assets/img/cards/creepozoids.jpg
 keep_alts: true
 ---

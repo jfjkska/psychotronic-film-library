@@ -24,7 +24,7 @@ imdb: tt0081432
 stills: [/assets/img/stills/black-candles-1.jpg, /assets/img/stills/black-candles-b1617abc9585.jpg, /assets/img/stills/black-candles-4.jpg, /assets/img/stills/black-candles-5c4a67137ed7.jpg, /assets/img/stills/black-candles-3.jpg]
 wide_art: [/assets/img/stills/black-candles-2.jpg, /assets/img/stills/black-candles-eb72eee44276.jpg]
 tmdb_poster: /7bxsUfuQ42OxpjAjtWs7u9gc1Wf.jpg
-posters: [/assets/img/posters/black-candles-alt-1.jpg]
+keep_alts: true
 ---
 
 Black Candles, a.k.a. The Sexual Rites of the Devil, is a 1982 occult

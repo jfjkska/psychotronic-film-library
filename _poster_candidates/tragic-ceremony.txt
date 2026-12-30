@@ -1,0 +1,8 @@
+1	/EDIuiO68X7LmNHF4ZTb4dk6Nv4.jpg	it	558x800	votes=2
+2	/m20Lb3otezSz9DGmmBAISclxLFD.jpg	it	1000x1500	votes=2
+3	/wpIXmgoAkxrmYY5LgezXOgHux16.jpg	en	666x999	votes=2
+4	/q5tZVGMtYYcJ9zALje9iaFBr0tX.jpg	it	913x1370	votes=1
+5	/xBSLh1r8hLD2uU6YREx2R2CnKKC.jpg	es	1000x1500	votes=0
+6	/ApjsGXDexvzdblndCUWvtZ9vObZ.jpg	--	939x1408	votes=0
+7	/ve5N0D3uYa2PKBWrjnierNICzZ4.jpg	es	703x1055	votes=0
+8	/x4Uo5hCK1ghWqD4WMTgjSbO4R8a.jpg	en	1200x1800	votes=0

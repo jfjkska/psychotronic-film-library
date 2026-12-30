@@ -22,9 +22,9 @@ excerpt: >-
 imdb: tt0069933
 stills: [/assets/img/stills/hannah-queen-of-the-vampires-1.jpg, /assets/img/stills/hannah-queen-of-the-vampires-8601367866a5.jpg, /assets/img/stills/hannah-queen-of-the-vampires-e0c8e04f1c4c.jpg, /assets/img/stills/hannah-queen-of-the-vampires-6c643053fa59.jpg, /assets/img/stills/hannah-queen-of-the-vampires-58e2f341a6f1.jpg, /assets/img/stills/hannah-queen-of-the-vampires-4a1f8b99dc0e.jpg, /assets/img/stills/hannah-queen-of-the-vampires-b89a089fc3eb.jpg]
 poster: /assets/img/posters/hannah-queen-of-the-vampires.jpg
-tmdb_poster: /yGUKQpNwKUAOtC9gYBtVA1A5o6j.jpg
-posters: [/assets/img/posters/hannah-queen-of-the-vampires-alt-1.jpg, /assets/img/posters/hannah-queen-of-the-vampires-alt-2.jpg, /assets/img/posters/hannah-queen-of-the-vampires-alt-3.jpg]
+tmdb_poster: /p9T3MAQsU1ggxzD53m5QRUWv4hq.jpg
 image: /assets/img/cards/hannah-queen-of-the-vampires.jpg
+keep_alts: true
 ---
 
 Hannah, Queen of the Vampires, aka Crypt of the Living Dead, does not fulfil

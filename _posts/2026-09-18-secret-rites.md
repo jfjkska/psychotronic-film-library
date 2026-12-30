@@ -24,7 +24,6 @@ imdb: tt0257119
 stills: [/assets/img/stills/secret-rites-1.jpg]
 wide_art: [/assets/img/stills/secret-rites-2.jpg]
 tmdb_poster: /uUMWKHVWB8FfCF9b89uKQnUZJVO.jpg
-posters: [/assets/img/posters/secret-rites-alt-1.jpg]
 keep_alts: true
 ---
 

@@ -29,7 +29,6 @@ excerpt: >-
   first, maybe only, frogsploitation film.
 imdb: tt0093171
 stills: [/assets/img/stills/hell-comes-to-frogtown-2.jpg, /assets/img/stills/hell-comes-to-frogtown-1.jpg, /assets/img/stills/hell-comes-to-frogtown-4.jpg, /assets/img/stills/hell-comes-to-frogtown-c854fa8928f7.jpg, /assets/img/stills/hell-comes-to-frogtown-7625d888ff32.jpg, /assets/img/stills/hell-comes-to-frogtown-3.jpg, /assets/img/stills/hell-comes-to-frogtown-c393a0c20938.jpg]
-posters: [/assets/img/posters/hell-comes-to-frogtown-alt-1.jpg, /assets/img/posters/hell-comes-to-frogtown-alt-2.jpg, /assets/img/posters/hell-comes-to-frogtown-alt-3.jpg]
 fetch_posters: false
 keep_alts: true
 image: /assets/img/cards/hell-comes-to-frogtown.jpg

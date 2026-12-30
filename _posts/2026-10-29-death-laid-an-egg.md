@@ -19,9 +19,10 @@ excerpt: >-
 imdb: tt0061994
 stills: [/assets/img/stills/death-laid-an-egg-1.jpg, /assets/img/stills/death-laid-an-egg-f51dde8d1dbc.jpg, /assets/img/stills/death-laid-an-egg-4.jpg, /assets/img/stills/death-laid-an-egg-abf1e1f57003.jpg]
 wide_art: [/assets/img/stills/death-laid-an-egg-2.jpg, /assets/img/stills/death-laid-an-egg-3.jpg]
-tmdb_poster: /mTNQrflCUiyQSCFQegeVGeRPVi2.jpg
-posters: [/assets/img/posters/death-laid-an-egg-alt-1.jpg, /assets/img/posters/death-laid-an-egg-alt-2.jpg, /assets/img/posters/death-laid-an-egg-alt-3.jpg]
+tmdb_poster: /ynN7SElAgCHodGWCHPUYvQ4J2MP.jpg
+posters: [/assets/img/posters/death-laid-an-egg-alt-3.jpg]
 image: /assets/img/cards/death-laid-an-egg.jpg
+keep_alts: true
 ---
 
 Death Laid an Egg (1968) is written and directed by Giulio Questi. Best described as a "surreal, avant-garde giallo", it is certainly an odd one amongst its contemporaries. Questi is new to me, although the actors need no introduction.

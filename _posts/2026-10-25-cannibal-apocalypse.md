@@ -28,8 +28,9 @@ stills: [/assets/img/stills/cannibal-apocalypse-2.jpg, /assets/img/stills/cannib
 wide_art: [/assets/img/stills/cannibal-apocalypse-1.jpg]
 fetch_posters: false
 keep_alts: true
-posters: [/assets/img/posters/cannibal-apocalypse-alt-1.jpg, /assets/img/posters/cannibal-apocalypse-alt-2.jpg, /assets/img/posters/cannibal-apocalypse-alt-3.jpg]
+posters: [/assets/img/posters/cannibal-apocalypse-alt-2.jpg, /assets/img/posters/cannibal-apocalypse-alt-3.jpg]
 image: /assets/img/cards/cannibal-apocalypse.jpg
+keep_poster: true
 ---
 
 Cannibal Apocalypse (1980), aka Invasion of the Flesh Hunters, is written and directed by Antonio Margheriti under his pseudonym Anthony M. Dawson. He reused props and uniforms from his previous film The Last Hunter (1980) for the opening Vietnam War sequence. It stars John Saxon, Giovanni Lombardo Radice and Tony King, fresh from his role in The Last Hunter.
