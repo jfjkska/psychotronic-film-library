@@ -24,8 +24,10 @@ excerpt: >-
   piece, with Anouska Hempel as the sadistic Lady Susan and David Warbeck
   undercover. A departure that bombed on both sides of the Atlantic.
 imdb: tt0069796
-posters: [/assets/img/posters/black-snake-alt-1.jpg, /assets/img/posters/black-snake-alt-2.jpg, /assets/img/posters/black-snake-alt-3.jpg]
+posters: [/assets/img/posters/black-snake-alt-2.jpg, /assets/img/posters/black-snake-alt-3.jpg]
 image: /assets/img/cards/black-snake.jpg
+stills: [/assets/img/stills/black-snake-1.jpg, /assets/img/stills/black-snake-2.jpg, /assets/img/stills/black-snake-3.jpg, /assets/img/stills/black-snake-4.jpg]
+keep_alts: true
 ---
 
 Black Snake (1973) is Russ Meyer's return to independent filmmaking after his two-picture sojourn with 20th Century Fox. He wanted to make a different film to the ones that people would expect. He opted to write a period set slave plantation, filming in Barbados. The cast includes David Warbeck (The Last Hunter), Anouska Hempel, Percy Herbert, Thomas Baptiste and David Prowse.
