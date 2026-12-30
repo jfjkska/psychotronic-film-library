@@ -1,0 +1,14 @@
+1	/kLReiTohttxm8oYJ6sdBIo4trNb.jpg	en	1000x1500	votes=8
+2	/a9TEsOIljW3RBt2HScE3NXNUQTB.jpg	en	960x1440	votes=2
+3	/2i4FEPsJRlyjSpjmtZEAPPqIfek.jpg	en	500x750	votes=2
+4	/hs40xeqkHVs3AhXjx4HGehDogZo.jpg	en	600x900	votes=2
+5	/xurbX2XwKcChGifAMeG7Jr54CsS.jpg	es	605x811	votes=1
+6	/v0d251PoATpBQnS2DJqSof3YMp8.jpg	it	1365x2047	votes=1
+7	/epeTHvGepUyvx2iwNPADbPWL1GN.jpg	it	1000x1500	votes=1
+8	/qOrGnD1W7Et5Wb8Inl1F4KzW208.jpg	en	1500x2124	votes=0
+9	/t6vdEWq710s01GU6JqUrb5NAZKl.jpg	en	2000x2667	votes=0
+10	/b4pHBP7fX4lLKISQPyMStUI8PA5.jpg	it	1000x1400	votes=0
+11	/f97yvDGZepQEqXN4TI5gIiPEOEO.jpg	tr	1000x1425	votes=0
+12	/39F4oVC5Mgqxsk3uHHS0fV0oIYd.jpg	--	1500x2152	votes=0
+13	/q72nNKYiD9UDcErgCcneC6fL8l5.jpg	en	2000x2826	votes=0
+14	/w5oRj5ew5TBbmNoOoa5xrv4Jxvu.jpg	en	960x1440	votes=0
