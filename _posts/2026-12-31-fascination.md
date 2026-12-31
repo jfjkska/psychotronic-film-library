@@ -31,6 +31,8 @@ excerpt: >-
   chateau with two mysterious maids, Brigitte Lahaie picks up a scythe, and a
   dreamlike trap of death and madness closes.
 imdb: tt0079135
+posters: [/assets/img/posters/fascination-alt-1.jpg, /assets/img/posters/fascination-alt-2.jpg, /assets/img/posters/fascination-alt-3.jpg]
+image: /assets/img/cards/fascination.jpg
 ---
 
 Fascination (1979). Directed by French master of the surreal horror, Jean Rollin. Starring Rollin regular Brigitte Lahaie and Franca Maï as mysterious maids in a lavish chateau.
