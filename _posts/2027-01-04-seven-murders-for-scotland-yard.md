@@ -1,7 +1,7 @@
 ---
 title: "Seven Murders for Scotland Yard"
 aka: "Jack el destripador de Londres / Sette cadaveri per Scotland Yard / Jack the Ripper of London"
-date: 2027-01-02 12:00:00 +0000
+date: 2027-01-04 12:00:00 +0000
 year: 1971
 tmdb: 28402
 tmdb_poster: /cj42wifChorRBVeNRq2ITzUSgmg.jpg
