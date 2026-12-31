@@ -33,14 +33,14 @@ imdb: tt0091560
 
 Mountaintop Motel Massacre (1983) is produced and directed by Jim McCullough and written by Jim McCullough Jr. The plot centres on Evelyn, a woman who accidentally kills her daughter Lorie in a fit of anger with her hand scythe. The police believe Evelyn that it was just an accident and no charges are brought. She returns to her rundown mountaintop motel and checks in an unfeasible number of guests for such a remote location. Losing her grip on reality, she releases a collection of roaches, rats and a snake on her guests. She cuts down one victim with her trusty scythe and uses a series of under-the-motel tunnels to escape capture by her now suspicious guests.
 
-“Do you know who’s doing it?” “I think it’s the old lady.”
+"Do you know who's doing it?" "I think it's the old lady."
 
-Yes, a crazy old lady with an axe or scythe to grind in this case and she aren’t giving up until all the guests have permanently checked out. Originally released as Mountaintop Motel, the massacre and extra gore was added when New World Pictures took ownership in 1985.
+Yes, a crazy old lady with an axe or scythe to grind in this case and she aren't giving up until all the guests have permanently checked out. Originally released as Mountaintop Motel, the massacre and extra gore was added under Roger Corman when he took ownership under New World Pictures in 1985.
 
 Mountaintop Motel Massacre is a very unconvincing rural slasher, this is no Bates Hotel, and the tension is absent, pacing is slack and the characters are flat.
 
-The music by Ron DiIulio has a spooky ethereal sound that fights to add some atmosphere but can’t fill the void left by McCullough’s directing.
+The music by Ron DiIulio has a spooky ethereal sound that fights to add some atmosphere but can't fill the void left by McCullough's directing.
 
-The critics panned it describing it thus “the story is too silly, the murders too predictable and unimaginative. The chief vacancy here we’re afraid is between McCullough’s ears.”
+The critics panned it describing it thus "the story is too silly, the murders too predictable and unimaginative. The chief vacancy here we're afraid is between McCullough's ears."
 
 I have to agree with the above scathing remark, it stands as a byline in the history of the American slasher but really does not warrant its own page in any nook on the genre.
