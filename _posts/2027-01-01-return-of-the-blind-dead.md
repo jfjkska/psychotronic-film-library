@@ -24,6 +24,8 @@ excerpt: >-
 imdb: tt0068232
 posters: [/assets/img/posters/return-of-the-blind-dead-alt-1.jpg, /assets/img/posters/return-of-the-blind-dead-alt-2.jpg, /assets/img/posters/return-of-the-blind-dead-alt-3.jpg]
 image: /assets/img/cards/return-of-the-blind-dead.jpg
+stills: [/assets/img/stills/return-of-the-blind-dead-1.jpg, /assets/img/stills/return-of-the-blind-dead-2.jpg, /assets/img/stills/return-of-the-blind-dead-3.jpg, /assets/img/stills/return-of-the-blind-dead-4.jpg, /assets/img/stills/return-of-the-blind-dead-5.jpg, /assets/img/stills/return-of-the-blind-dead-6.jpg]
+keep_alts: true
 ---
 
 We come to chapter two with Amando de Ossorio writing and directing Return of the Blind Dead (1973). Lone Fleming returns in a completely new character alongside Tony Kendall as Jack and Esperanza Roy as Vivian. Ossorio rewrites history by having the Knights Templar's eyes being burnt out by villagers before being burnt alive.

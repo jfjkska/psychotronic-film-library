@@ -28,6 +28,8 @@ excerpt: >-
 imdb: tt0067500
 posters: [/assets/img/posters/tombs-of-the-blind-dead-alt-1.jpg, /assets/img/posters/tombs-of-the-blind-dead-alt-2.jpg, /assets/img/posters/tombs-of-the-blind-dead-alt-3.jpg]
 image: /assets/img/cards/tombs-of-the-blind-dead.jpg
+stills: [/assets/img/stills/tombs-of-the-blind-dead-1.jpg, /assets/img/stills/tombs-of-the-blind-dead-2.jpg, /assets/img/stills/tombs-of-the-blind-dead-3.jpg, /assets/img/stills/tombs-of-the-blind-dead-4.jpg, /assets/img/stills/tombs-of-the-blind-dead-5.jpg, /assets/img/stills/tombs-of-the-blind-dead-6.jpg]
+keep_alts: true
 ---
 
 Tombs of the Blind Dead (1972) is a Spanish-Portuguese gothic horror written and directed by Amando de Ossorio, it stars Lone Fleming as Beth, María Elena Arpón as Virginia and César Burner as Roger.
