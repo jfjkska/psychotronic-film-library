@@ -26,6 +26,8 @@ tracks:
 excerpt: >-
   Amando de Ossorio's eyeless satanic knights rise up, mount dead horses and carry out bloody carnage, to Antón García Abril's unsettling Gregorian choir.
 imdb: tt0067500
+posters: [/assets/img/posters/tombs-of-the-blind-dead-alt-1.jpg, /assets/img/posters/tombs-of-the-blind-dead-alt-2.jpg, /assets/img/posters/tombs-of-the-blind-dead-alt-3.jpg]
+image: /assets/img/cards/tombs-of-the-blind-dead.jpg
 ---
 
 Tombs of the Blind Dead (1972) is a Spanish-Portuguese gothic horror written and directed by Amando de Ossorio, it stars Lone Fleming as Beth, María Elena Arpón as Virginia and César Burner as Roger.
