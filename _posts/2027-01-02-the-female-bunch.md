@@ -30,6 +30,8 @@ excerpt: >-
   torment any man unlucky enough to cross them. Shot at the Spahn Ranch while
   the Manson family were living there.
 imdb: tt0064321
+posters: [/assets/img/posters/the-female-bunch-alt-1.jpg, /assets/img/posters/the-female-bunch-alt-2.jpg, /assets/img/posters/the-female-bunch-alt-3.jpg]
+image: /assets/img/cards/the-female-bunch.jpg
 ---
 
 The Female Bunch (1969) is directed by Al Adamson and stars Russ Tamblyn and Jennifer Bishop as Grace, the leader of an all-women outlaw gang. After an unsuccessful suicide attempt, Sandy (Nesa Renet) joins the gang at their secluded ranch. Her initiation is being buried in a coffin until Grace decides it's time to dig her up.
