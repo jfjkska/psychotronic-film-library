@@ -30,7 +30,7 @@ excerpt: >-
   torment any man unlucky enough to cross them. Shot at the Spahn Ranch while
   the Manson family were living there.
 imdb: tt0064321
-posters: [/assets/img/posters/the-female-bunch-alt-1.jpg, /assets/img/posters/the-female-bunch-alt-2.jpg, /assets/img/posters/the-female-bunch-alt-3.jpg]
+posters: [/assets/img/posters/the-female-bunch-alt-1.jpg, /assets/img/posters/the-female-bunch-alt-2.jpg]
 image: /assets/img/cards/the-female-bunch.jpg
 stills: [/assets/img/stills/the-female-bunch-1.jpg, /assets/img/stills/the-female-bunch-2.jpg, /assets/img/stills/the-female-bunch-3.jpg, /assets/img/stills/the-female-bunch-4.jpg, /assets/img/stills/the-female-bunch-5.jpg, /assets/img/stills/the-female-bunch-6.jpg]
 keep_alts: true
