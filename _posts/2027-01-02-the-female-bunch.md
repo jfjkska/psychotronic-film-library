@@ -32,6 +32,8 @@ excerpt: >-
 imdb: tt0064321
 posters: [/assets/img/posters/the-female-bunch-alt-1.jpg, /assets/img/posters/the-female-bunch-alt-2.jpg, /assets/img/posters/the-female-bunch-alt-3.jpg]
 image: /assets/img/cards/the-female-bunch.jpg
+stills: [/assets/img/stills/the-female-bunch-1.jpg, /assets/img/stills/the-female-bunch-2.jpg, /assets/img/stills/the-female-bunch-3.jpg, /assets/img/stills/the-female-bunch-4.jpg, /assets/img/stills/the-female-bunch-5.jpg, /assets/img/stills/the-female-bunch-6.jpg]
+keep_alts: true
 ---
 
 The Female Bunch (1969) is directed by Al Adamson and stars Russ Tamblyn and Jennifer Bishop as Grace, the leader of an all-women outlaw gang. After an unsuccessful suicide attempt, Sandy (Nesa Renet) joins the gang at their secluded ranch. Her initiation is being buried in a coffin until Grace decides it's time to dig her up.
